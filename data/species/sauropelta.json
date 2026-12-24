@@ -1,0 +1,235 @@
+{
+  "slug": "sauropelta",
+  "scientificName": "Sauropelta edwardsorum",
+  "genus": "Sauropelta",
+  "nameMeaning": {
+    "text": {
+      "en": "lizard shield",
+      "pl": "jaszczurza tarcza"
+    },
+    "sourceIds": ["nhm-sauropelta"]
+  },
+  "group": "ankylosauria",
+  "groupSourceIds": ["pbdb-taxa", "nhm-sauropelta", "madzia-2021"],
+  "isDinosaur": true,
+  "taxonomy": {
+    "status": "valid",
+    "note": {
+      "en": "A nodosaurid ankylosaur. The species was first spelled S. edwardsi. PBDB, the NHM and Arbour and Currie (2015) use S. edwardsorum, while some papers, such as Madzia et al. (2021), keep S. edwardsi. Both spellings mean the same species.",
+      "pl": "Ankylozaur z rodziny nodozaurów. Nazwę gatunku zapisywano pierwotnie S. edwardsi. PBDB, NHM oraz Arbour i Currie (2015) używają formy S. edwardsorum, a niektóre prace, np. Madzia i in. (2021), pozostają przy S. edwardsi. Obie pisownie oznaczają ten sam gatunek."
+    },
+    "sourceIds": ["pbdb-taxa", "pbdb-occs", "nhm-sauropelta", "arbour-currie-2015", "madzia-2021"]
+  },
+  "diet": {
+    "value": "herbivore",
+    "confidence": "established",
+    "sourceIds": ["nhm-sauropelta", "pbdb-taxa", "ballell-2023"],
+    "note": {
+      "en": "Ballell et al. (2023) describe full contact between its upper and lower teeth and a complex jaw mechanism, as in its later relatives Panoplosaurus and Edmontonia.",
+      "pl": "Ballell i in. (2023) opisują pełny kontakt zębów górnych i dolnych oraz złożony mechanizm pracy szczęk, jak u jego późniejszych krewnych Panoplosaurus i Edmontonia."
+    }
+  },
+  "timeRange": {
+    "startMa": 124,
+    "endMa": 98,
+    "sourceIds": ["demic-2019", "pbdb-occs", "kirkland-2013", "nhm-sauropelta"],
+    "note": {
+      "en": "PBDB lists the species from the Little Sheep Mudstone and Himes members of the Cloverly Formation. D'Emic et al. (2019) date the first to about 124–109 Ma and the second to the mid-late Albian to early Cenomanian, with the formation ending about 98 Ma. These are the ages of the rocks, not of individual fossils. Kirkland et al. (2013) place its oldest fossils in the early Albian, which would make the start younger. The NHM gives 121–94 Ma.",
+      "pl": "PBDB wymienia ten gatunek z ogniw Little Sheep Mudstone i Himes formacji Cloverly. D'Emic i in. (2019) datują pierwsze na około 124–109 mln lat temu, a drugie na okres od środkowego–późnego albu do wczesnego cenomanu, przy czym formacja kończy się około 98 mln lat temu. Jest to wiek skał, a nie poszczególnych skamieniałości. Kirkland i in. (2013) umieszczają najstarsze skamieniałości we wczesnym albie, co oznaczałoby młodszy początek. NHM podaje 121–94 mln lat temu."
+    }
+  },
+  "periods": ["cretaceous"],
+  "size": {
+    "lengthM": {
+      "value": [6.5, 6.5],
+      "sourceIds": ["nhm-sauropelta"],
+      "note": {
+        "en": "Single museum estimate (NHM Dino Directory); the page does not say what it is based on.",
+        "pl": "Jedyne oszacowanie muzealne (NHM Dino Directory); strona nie podaje, na czym się opiera."
+      }
+    },
+    "massKg": {
+      "value": [903, 3010],
+      "sourceIds": ["ogorman-hone-2012", "benson-2014"],
+      "note": {
+        "en": "The two published estimates differ more than threefold and come from different specimens: 903 kg for AMNH 3036, listed by O'Gorman and Hone (2012), and about 3,010 kg for AMNH 3032, worked out by Benson et al. (2014) from the thickness of its limb bones.",
+        "pl": "Dwa opublikowane oszacowania różnią się ponad trzykrotnie i dotyczą różnych okazów: 903 kg dla AMNH 3036, według zestawienia O'Gormana i Hone'a (2012), oraz około 3010 kg dla AMNH 3032, wyliczone przez Bensona i in. (2014) na podstawie grubości kości kończyn."
+      }
+    }
+  },
+  "locations": [
+    {
+      "continent": "north-america",
+      "countryCode": "US",
+      "formation": "Cloverly",
+      "sourceIds": ["pbdb-occs", "kirkland-2013"]
+    }
+  ],
+  "discovery": {
+    "describedBy": "Ostrom",
+    "year": 1970,
+    "note": {
+      "en": "The holotype, the specimen that defines the species, is AMNH 3032.",
+      "pl": "Holotyp, czyli okaz definiujący gatunek, to AMNH 3032."
+    },
+    "sourceIds": ["pbdb-taxa", "nhm-sauropelta", "kirkland-2013"]
+  },
+  "summary": {
+    "text": {
+      "en": "Sauropelta was an armoured plant eater, about 6.5 metres long, that lived in what is now Montana and Wyoming in the Cretaceous. It was a nodosaurid, a cousin of Ankylosaurus. Bony armour covered its body, with spines on its neck and large ones at its shoulders. Unlike Ankylosaurus, it had no tail club, and the bones near the end of its tail were not locked into a stiff handle.",
+      "pl": "Sauropelta był opancerzonym roślinożercą o długości około 6,5 metra, który żył w kredzie na terenach dzisiejszej Montany i Wyomingu. Należał do nodozaurów, kuzynów Ankylosaurus. Jego ciało okrywał kostny pancerz, z kolcami na szyi i dużymi kolcami na barkach. W odróżnieniu od Ankylosaurus nie miał buławy na ogonie, a kości w pobliżu jego końca nie były zablokowane w sztywny trzonek."
+    },
+    "sourceIds": ["nhm-sauropelta", "pbdb-taxa", "pbdb-occs", "kirkland-2013", "arbour-currie-2015"]
+  },
+  "funFacts": [
+    {
+      "text": {
+        "en": "Its ribs carry rough scars much like those in birds, where small bony struts called uncinate processes attach. In birds these struts strengthen the ribcage and probably help with breathing.",
+        "pl": "Na jego żebrach widać szorstkie ślady bardzo podobne do tych u ptaków, w miejscach przyczepu małych kostnych wyrostków haczykowatych. U ptaków wyrostki te wzmacniają klatkę piersiową i prawdopodobnie pomagają w oddychaniu."
+      },
+      "sourceIds": ["wang-2023"]
+    }
+  ],
+  "famous": false,
+  "images": [
+    {
+      "commonsFile": "File:Sauropelta armor.jpg",
+      "kind": "fossil",
+      "alt": {
+        "en": "Rows of bony armour plates from the back of Sauropelta, laid out flat in a museum case.",
+        "pl": "Rzędy kostnych płyt pancerza z grzbietu Sauropelta, ułożone płasko w muzealnej gablocie."
+      },
+      "note": {
+        "en": "Only the armour is shown, seen from above, at the American Museum of Natural History in New York.",
+        "pl": "Widać tylko pancerz, od góry; eksponat w American Museum of Natural History w Nowym Jorku."
+      }
+    }
+  ],
+  "uncertain": [
+    {
+      "field": "timeRange",
+      "note": {
+        "en": "The range is the age of the rock members it comes from, so the animal itself may have lived for a shorter time within it.",
+        "pl": "Zakres to wiek ogniw skalnych, z których pochodzi, więc samo zwierzę mogło żyć krócej w jego obrębie."
+      }
+    },
+    {
+      "field": "size.lengthM",
+      "note": {
+        "en": "Only one museum figure could be verified, and its basis is not given.",
+        "pl": "Udało się zweryfikować tylko jedną wartość muzealną, a jej podstawy nie podano."
+      }
+    },
+    {
+      "field": "size.massKg",
+      "note": {
+        "en": "Two estimates, made with different methods on different specimens, differ more than threefold.",
+        "pl": "Dwa oszacowania, uzyskane różnymi metodami dla różnych okazów, różnią się ponad trzykrotnie."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "nhm-sauropelta",
+      "title": "Sauropelta | Dino Directory",
+      "publisher": "Natural History Museum, London",
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/sauropelta.html",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-taxa",
+      "title": "Sauropelta and Sauropelta edwardsorum (taxa 38827 and 52789): classification and ecology",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/taxa/list.json?name=Sauropelta&rel=all_children&show=attr,class,ecospace,app,refattr",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-occs",
+      "title": "Occurrences of Sauropelta (stratigraphy and location)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Sauropelta&show=strat,loc,ident,ref",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "demic-2019",
+      "title": "Chronostratigraphic revision of the Cloverly Formation (Lower Cretaceous, Western Interior, USA)",
+      "authors": "D'Emic, M. D.; Foreman, B. Z.; Jud, N. A.; Britt, B. B.; Schmitz, M.; Crowley, J. L.",
+      "year": 2019,
+      "publisher": "Bulletin of the Peabody Museum of Natural History 60: 3-40",
+      "doi": "10.3374/014.060.0101",
+      "url": "https://doi.org/10.3374/014.060.0101",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "kirkland-2013",
+      "title": "The basal nodosaurid ankylosaur Europelta carbonensis n. gen., n. sp. from the Lower Cretaceous (lower Albian) Escucha Formation of northeastern Spain",
+      "authors": "Kirkland, J. I.; Alcalá, L.; Loewen, M. A.; Espílez, E.; Mampel, L.; Wiersma, J. P.",
+      "year": 2013,
+      "publisher": "PLoS ONE 8(12): e80405",
+      "doi": "10.1371/journal.pone.0080405",
+      "url": "https://doi.org/10.1371/journal.pone.0080405",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "arbour-currie-2015",
+      "title": "Ankylosaurid dinosaur tail clubs evolved through stepwise acquisition of key features",
+      "authors": "Arbour, V. M.; Currie, P. J.",
+      "year": 2015,
+      "publisher": "Journal of Anatomy 227(4): 514-523",
+      "doi": "10.1111/joa.12363",
+      "url": "https://doi.org/10.1111/joa.12363",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "madzia-2021",
+      "title": "The phylogenetic nomenclature of ornithischian dinosaurs",
+      "authors": "Madzia, D.; Arbour, V. M.; Boyd, C. A.; Farke, A. A.; Cruzado-Caballero, P.; Evans, D. C.",
+      "year": 2021,
+      "publisher": "PeerJ 9: e12362",
+      "doi": "10.7717/peerj.12362",
+      "url": "https://doi.org/10.7717/peerj.12362",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "ballell-2023",
+      "title": "Divergent strategies in cranial biomechanics and feeding ecology of the ankylosaurian dinosaurs",
+      "authors": "Ballell, A.; Mai, B.; Benton, M. J.",
+      "year": 2023,
+      "publisher": "Scientific Reports 13(1): 18242",
+      "doi": "10.1038/s41598-023-45444-1",
+      "url": "https://doi.org/10.1038/s41598-023-45444-1",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "ogorman-hone-2012",
+      "title": "Body size distribution of the dinosaurs",
+      "authors": "O'Gorman, E. J.; Hone, D. W. E.",
+      "year": 2012,
+      "publisher": "PLoS ONE 7(12): e51925",
+      "doi": "10.1371/journal.pone.0051925",
+      "url": "https://doi.org/10.1371/journal.pone.0051925",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "wang-2023",
+      "title": "Deep reptilian evolutionary roots of a major avian respiratory adaptation",
+      "authors": "Wang, Y. Y.; Claessens, L. P. A. M.; Sullivan, C.",
+      "year": 2023,
+      "publisher": "Communications Biology 6(1): 3",
+      "doi": "10.1038/s42003-022-04301-z",
+      "url": "https://doi.org/10.1038/s42003-022-04301-z",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "benson-2014",
+      "title": "Rates of dinosaur body mass evolution indicate 170 million years of sustained ecological innovation on the avian stem lineage",
+      "authors": "Benson, R. B. J.; Campione, N. E.; Carrano, M. T.; Mannion, P. D.; Sullivan, C.; Upchurch, P.; Evans, D. C.",
+      "year": 2014,
+      "publisher": "PLOS Biology 12(5): e1001853",
+      "doi": "10.1371/journal.pbio.1001853",
+      "url": "https://doi.org/10.1371/journal.pbio.1001853",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "lastReviewed": "2026-12-24"
+}

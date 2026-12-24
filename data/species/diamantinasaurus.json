@@ -1,0 +1,282 @@
+{
+  "slug": "diamantinasaurus",
+  "scientificName": "Diamantinasaurus matildae",
+  "genus": "Diamantinasaurus",
+  "nameMeaning": {
+    "text": {
+      "en": "Diamantina River lizard",
+      "pl": "jaszczur znad rzeki Diamantina"
+    },
+    "sourceIds": ["hocknull-2009"]
+  },
+  "group": "sauropoda",
+  "groupSourceIds": ["poropat-2023", "beeston-2024", "poropat-2016", "hocknull-2009"],
+  "isDinosaur": true,
+  "taxonomy": {
+    "status": "valid",
+    "note": {
+      "en": "Beeston et al. (2024) think that Australotitan cooperensis, another sauropod from the Winton Formation, is probably the same species as Diamantinasaurus matildae, but cautiously treat it as an unidentified close relative.",
+      "pl": "Beeston i in. (2024) uważają, że Australotitan cooperensis, inny zauropod z formacji Winton, to prawdopodobnie ten sam gatunek co Diamantinasaurus matildae, ale ostrożnie traktują go jako nieoznaczonego bliskiego krewnego."
+    },
+    "sourceIds": ["beeston-2024"]
+  },
+  "diet": {
+    "value": "herbivore",
+    "confidence": "established",
+    "sourceIds": ["poropat-2025", "curtin-2025", "abc-2025"],
+    "note": {
+      "en": "Based on fossilised gut contents: conifer foliage, seed-fern fruiting bodies and leaves of flowering plants. Poropat et al. (2025) call this the first direct evidence that sauropods ate plants. It comes from one animal that was not fully grown, so the diet of adults may have differed.",
+      "pl": "Na podstawie skamieniałej treści przewodu pokarmowego: ulistnienia drzew iglastych, struktur owocowania paproci nasiennych i liści roślin kwiatowych. Poropat i in. (2025) nazywają to pierwszym bezpośrednim dowodem na to, że zauropody jadły rośliny. Pochodzi on od jednego, nie w pełni wyrośniętego zwierzęcia, więc dieta dorosłych mogła być inna."
+    }
+  },
+  "timeRange": {
+    "startMa": 95,
+    "endMa": 93,
+    "sourceIds": [
+      "white-2013",
+      "tucker-2013",
+      "wa-museum",
+      "poropat-2023",
+      "poropat-2025",
+      "hocknull-2009",
+      "pbdb-occs"
+    ],
+    "note": {
+      "en": "The range used is that of Australovenator, found at the same site. White et al. (2013) give about 95 Ma for the site, from zircon dating. Tucker et al. (2013) found that the fossil-rich upper Winton Formation was laid down near or after the Cenomanian–Turonian boundary (93.9 Ma), and the Western Australian Museum gives about 93 Ma for Australovenator. Other sources are broader: Cenomanian–earliest Turonian (Poropat et al. 2023), about 101–94 Ma for the formation (Poropat et al. 2025) and 100.5–89.8 Ma (PBDB). The original description called the beds latest Albian.",
+      "pl": "Przyjęto taki sam zakres jak dla Australovenator, znalezionego w tym samym miejscu. White i in. (2013) podają dla tego stanowiska około 95 mln lat temu na podstawie datowania cyrkonów. Tucker i in. (2013) ustalili, że bogata w skamieniałości górna część formacji Winton powstała w pobliżu granicy cenomanu i turonu (93,9 mln lat temu) lub później, a Western Australian Museum podaje dla Australovenator około 93 mln lat temu. Inne źródła podają szersze zakresy: cenoman–najwcześniejszy turon (Poropat i in. 2023), około 101–94 mln lat temu dla całej formacji (Poropat i in. 2025) oraz 100,5–89,8 mln lat temu (PBDB). Pierwotny opis określał te warstwy jako najpóźniejszy alb."
+    }
+  },
+  "periods": ["cretaceous"],
+  "size": {
+    "lengthM": {
+      "value": [15, 16],
+      "sourceIds": ["australian-museum", "abc-2025"],
+      "note": {
+        "en": "Museum figure (Australian Museum); method not stated. An ABC News report also gives about 16 m for a fully grown adult. The skeleton is incomplete, so the length is an estimate.",
+        "pl": "Wartość muzealna (Australian Museum); metody nie podano. ABC News również podaje około 16 m dla w pełni wyrośniętego osobnika. Szkielet jest niekompletny, więc długość jest szacunkowa."
+      }
+    },
+    "massKg": {
+      "value": [15000, 23100],
+      "sourceIds": ["australian-museum", "benson-2014"],
+      "note": {
+        "en": "The Australian Museum gives 15 to 20 tonnes without a method. Benson et al. (2014) calculate about 23,100 kg from the thickness of the limb bones of the first skeleton, AODF 603.",
+        "pl": "Australian Museum podaje 15–20 ton, bez metody. Benson i in. (2014) wyliczają około 23 100 kg na podstawie grubości kości kończyn pierwszego szkieletu, AODF 603."
+      }
+    }
+  },
+  "locations": [
+    {
+      "continent": "australia",
+      "countryCode": "AU",
+      "formation": "Winton",
+      "sourceIds": ["hocknull-2009", "poropat-2023", "pbdb-occs"]
+    }
+  ],
+  "discovery": {
+    "describedBy": "Hocknull et al.",
+    "year": 2009,
+    "note": {
+      "en": "Described by Scott Hocknull and six co-authors, in the same paper as Australovenator. The holotype comes from the 'Matilda Site' on Elderslie Station, about 60 km north-west of Winton in Queensland. The species name matildae refers to the song 'Waltzing Matilda', written in Winton in 1895.",
+      "pl": "Opisany przez Scotta Hocknulla i sześciu współautorów w tej samej pracy co Australovenator. Holotyp pochodzi ze stanowiska „Matilda” na farmie Elderslie, około 60 km na północny zachód od Winton w Queenslandzie. Nazwa gatunkowa matildae nawiązuje do piosenki „Waltzing Matilda”, napisanej w Winton w 1895 roku."
+    },
+    "sourceIds": ["hocknull-2009"]
+  },
+  "summary": {
+    "text": {
+      "en": "Diamantinasaurus was a long-necked plant-eater from what is now Queensland, Australia. It lived about 95 to 93 million years ago and was roughly 15 to 16 metres long. In 2025 scientists described the fossilised gut contents of a young, still-growing animal nicknamed Judy: bits of conifers, seed ferns and flowering plants. This was the first direct evidence that sauropods ate plants. Diamantinasaurus was either an early titanosaur or a very close relative of that group.",
+      "pl": "Diamantinasaurus był długoszyim roślinożercą z terenu dzisiejszego Queenslandu w Australii. Żył około 95–93 milionów lat temu i miał mniej więcej 15–16 metrów długości. W 2025 roku naukowcy opisali skamieniałą treść przewodu pokarmowego młodego, wciąż rosnącego zwierzęcia o przydomku Judy: szczątki drzew iglastych, paproci nasiennych i roślin kwiatowych. Był to pierwszy bezpośredni dowód na to, że zauropody jadły rośliny. Diamantinasaurus był wczesnym tytanozaurem albo bardzo bliskim krewnym tej grupy."
+    },
+    "sourceIds": [
+      "poropat-2025",
+      "curtin-2025",
+      "poropat-2023",
+      "beeston-2024",
+      "australian-museum",
+      "white-2013",
+      "tucker-2013",
+      "wa-museum"
+    ]
+  },
+  "funFacts": [
+    {
+      "text": {
+        "en": "The first skeleton was found mixed with the bones of a meat-eater, Australovenator, in the mud of an old river channel or oxbow lake.",
+        "pl": "Pierwszy szkielet znaleziono wymieszany z kośćmi mięsożercy, Australovenator, w mule dawnego koryta rzeki lub starorzecza."
+      },
+      "sourceIds": ["white-2013", "hocknull-2009"]
+    },
+    {
+      "text": {
+        "en": "A skull described in 2023, from an animal nicknamed Ann, is nearly complete. Pieced together, it is only about 50 centimetres long.",
+        "pl": "Czaszka opisana w 2023 roku, należąca do zwierzęcia o przydomku Ann, jest niemal kompletna. Po zrekonstruowaniu ma zaledwie około 50 centymetrów długości."
+      },
+      "sourceIds": ["poropat-2023"]
+    }
+  ],
+  "famous": false,
+  "images": [
+    {
+      "commonsFile": "File:Diamantinasaurus reconstruction. 2021.jpg",
+      "kind": "life-reconstruction",
+      "alt": {
+        "en": "Drawing of the long-necked Diamantinasaurus from the side, with a human silhouette for scale.",
+        "pl": "Rysunek długoszyjego Diamantinasaurus z boku, z sylwetką człowieka dla porównania wielkości."
+      },
+      "note": {
+        "en": "An artist's reconstruction from 2021, made before the nearly complete skull was described in 2023. The colours and skin pattern are guesses.",
+        "pl": "Rekonstrukcja artystyczna z 2021 roku, sprzed opisania niemal kompletnej czaszki w 2023 roku. Kolory i wzór skóry są domysłem."
+      }
+    }
+  ],
+  "uncertain": [
+    {
+      "field": "group",
+      "note": {
+        "en": "Its exact place is unsettled. Hocknull et al. (2009) called it an advanced titanosaur and Poropat et al. (2016) an earlier-branching one. In Poropat et al. (2023) its group, Diamantinasauria, falls just inside or just outside Titanosauria depending on the method, and in the analyses of Beeston et al. (2024) it falls outside, with low support. It is filed under Sauropoda, which covers these options.",
+        "pl": "Jego dokładne miejsce nie jest ustalone. Hocknull i in. (2009) uznali go za zaawansowanego tytanozaura, a Poropat i in. (2016) za tytanozaura z wcześniejszego odgałęzienia. W pracy Poropata i in. (2023) jego grupa, Diamantinasauria, wypada tuż wewnątrz Titanosauria albo tuż poza nimi, zależnie od metody, a w analizach Beeston i in. (2024) znajduje się poza nimi, przy słabym wsparciu. Zaliczono go do zauropodów, które obejmują wszystkie te możliwości."
+      }
+    },
+    {
+      "field": "timeRange",
+      "note": {
+        "en": "Estimates for the Winton Formation fossils range from latest Albian to early Turonian; the range used follows the zircon-based dates (about 95 Ma; near or after 93.9 Ma).",
+        "pl": "Oszacowania wieku skamieniałości z formacji Winton wahają się od najpóźniejszego albu do wczesnego turonu; przyjęty zakres opiera się na datowaniach cyrkonów (około 95 mln lat temu; w pobliżu 93,9 mln lat temu lub później)."
+      }
+    },
+    {
+      "field": "size.lengthM",
+      "note": {
+        "en": "Only museum and press figures were found; no peer-reviewed length was verified.",
+        "pl": "Znaleziono jedynie wartości muzealne i prasowe; nie zweryfikowano żadnej recenzowanej długości."
+      }
+    },
+    {
+      "field": "size.massKg",
+      "note": {
+        "en": "The two sources differ, and the museum page does not say how its figure was estimated.",
+        "pl": "Oba źródła się różnią, a strona muzeum nie podaje, jak oszacowano jej wartość."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "hocknull-2009",
+      "title": "New mid-Cretaceous (latest Albian) dinosaurs from Winton, Queensland, Australia",
+      "authors": "Hocknull, S. A.; White, M. A.; Tischler, T. R.; Cook, A. G.; Calleja, N. D.; Sloan, T.; Elliott, D. A.",
+      "year": 2009,
+      "publisher": "PLoS ONE 4(7): e6190",
+      "doi": "10.1371/journal.pone.0006190",
+      "url": "https://doi.org/10.1371/journal.pone.0006190",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "white-2013",
+      "title": "New Australovenator hind limb elements pertaining to the holotype reveal the most complete neovenatorid leg",
+      "authors": "White, M. A.; Benson, R. B. J.; Tischler, T. R.; Hocknull, S. A.; Cook, A. G.; Barnes, D. G.; Poropat, S. F.; Wooldridge, S. J.; Sloan, T.; Sinapius, G. H. K.; Elliott, D. A.",
+      "year": 2013,
+      "publisher": "PLoS ONE 8(7): e68649",
+      "doi": "10.1371/journal.pone.0068649",
+      "url": "https://doi.org/10.1371/journal.pone.0068649",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "tucker-2013",
+      "title": "Detrital zircon age constraints for the Winton Formation, Queensland: contextualizing Australia's Late Cretaceous dinosaur faunas",
+      "authors": "Tucker, R. T.; Roberts, E. M.; Hu, Y.; Kemp, A. I. S.; Salisbury, S. W.",
+      "year": 2013,
+      "publisher": "Gondwana Research 24(2): 767-779",
+      "doi": "10.1016/j.gr.2012.12.009",
+      "url": "https://doi.org/10.1016/j.gr.2012.12.009",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "poropat-2016",
+      "title": "New Australian sauropods shed light on Cretaceous dinosaur palaeobiogeography",
+      "authors": "Poropat, S. F.; Mannion, P. D.; Upchurch, P.; Hocknull, S. A.; Kear, B. P.; Kundrát, M.; Tischler, T. R.; Sloan, T.; Sinapius, G. H. K.; Elliott, J. A.; Elliott, D. A.",
+      "year": 2016,
+      "publisher": "Scientific Reports 6: 34467",
+      "doi": "10.1038/srep34467",
+      "url": "https://doi.org/10.1038/srep34467",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "poropat-2023",
+      "title": "A nearly complete skull of the sauropod dinosaur Diamantinasaurus matildae from the Upper Cretaceous Winton Formation of Australia and implications for the early evolution of titanosaurs",
+      "authors": "Poropat, S. F.; Mannion, P. D.; Rigby, S. L.; Duncan, R. J.; Pentland, A. H.; Bevitt, J. J.; Sloan, T.; Elliott, D. A.",
+      "year": 2023,
+      "publisher": "Royal Society Open Science 10(4): 221618",
+      "doi": "10.1098/rsos.221618",
+      "url": "https://doi.org/10.1098/rsos.221618",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "beeston-2024",
+      "title": "Reappraisal of sauropod dinosaur diversity in the Upper Cretaceous Winton Formation of Queensland, Australia, through 3D digitisation and description of new specimens",
+      "authors": "Beeston, S. L.; Poropat, S. F.; Mannion, P. D.; Pentland, A. H.; Enchelmaier, M. J.; Sloan, T.; Elliott, D. A.",
+      "year": 2024,
+      "publisher": "PeerJ 12: e17180",
+      "doi": "10.7717/peerj.17180",
+      "url": "https://doi.org/10.7717/peerj.17180",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "poropat-2025",
+      "title": "Fossilized gut contents elucidate the feeding habits of sauropod dinosaurs",
+      "authors": "Poropat, S. F.; Tosolini, A. P.; Beeston, S. L.; Enchelmaier, M. J.; Pentland, A. H.; Mannion, P. D.; Upchurch, P.; Chin, K.; Korasidis, V. A.; Bell, P. R.; Enriquez, N. J.; Holman, A. I.; Brosnan, L. M.; Elson, A. L.; Tripp, M.; Scarlett, A. G.; Godel, B.; Madden, R. H. C.; Rickard, W. D. A.; Bevitt, J. J.; Tischler, T. R.; Croxford, T. L. M.; Sloan, T.; Elliott, D. A.; Grice, K.",
+      "year": 2025,
+      "publisher": "Current Biology 35(11): 2597-2613.e7",
+      "doi": "10.1016/j.cub.2025.04.053",
+      "url": "https://doi.org/10.1016/j.cub.2025.04.053",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "curtin-2025",
+      "title": "What Judy ate: unveiling a sauropod dinosaur's last meal for the first time",
+      "year": 2025,
+      "publisher": "Curtin University",
+      "url": "https://www.curtin.edu.au/news/media-release/what-judy-ate-unveiling-a-sauropod-dinosaurs-last-meal-for-the-first-time/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "abc-2025",
+      "title": "First reported sauropod fossil stomach contents show the dinosaurs were 'bulk feeders' of plants",
+      "year": 2025,
+      "publisher": "ABC News (Australia)",
+      "url": "https://www.abc.net.au/news/science/2025-06-10/sauropod-fossil-stomach-contents-plants-diamantinasaurus-judy/105385422",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "australian-museum",
+      "title": "Diamantinasaurus matildae",
+      "publisher": "Australian Museum",
+      "url": "https://australian.museum/learn/dinosaurs/fact-sheets/diamantinasaurus-matildae/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "wa-museum",
+      "title": "Australovenator | Dinosaur Discovery",
+      "publisher": "Western Australian Museum",
+      "url": "https://museum.wa.gov.au/explore/dinosaur-discovery/australovenator/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-occs",
+      "title": "Occurrences of Diamantinasaurus (stratigraphy and location)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Diamantinasaurus&show=strat,loc",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "benson-2014",
+      "title": "Rates of dinosaur body mass evolution indicate 170 million years of sustained ecological innovation on the avian stem lineage",
+      "authors": "Benson, R. B. J.; Campione, N. E.; Carrano, M. T.; Mannion, P. D.; Sullivan, C.; Upchurch, P.; Evans, D. C.",
+      "year": 2014,
+      "publisher": "PLOS Biology 12(5): e1001853",
+      "doi": "10.1371/journal.pbio.1001853",
+      "url": "https://doi.org/10.1371/journal.pbio.1001853",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "lastReviewed": "2026-12-24"
+}

@@ -1,0 +1,257 @@
+{
+  "slug": "megaraptor",
+  "scientificName": "Megaraptor namunhuaiquii",
+  "genus": "Megaraptor",
+  "nameMeaning": {
+    "text": {
+      "en": "big thief with daggers on its foot",
+      "pl": "wielki złodziej ze sztyletami na stopie"
+    },
+    "sourceIds": ["porfiri-2008"]
+  },
+  "group": "tetanurae",
+  "groupSourceIds": [
+    "ibiricu-2025",
+    "aranciaga-rolando-2022",
+    "calvo-2004",
+    "paulina-carabajal-2025",
+    "pbdb-taxon"
+  ],
+  "isDinosaur": true,
+  "taxonomy": {
+    "status": "valid"
+  },
+  "diet": {
+    "value": "carnivore",
+    "confidence": "established",
+    "sourceIds": ["porfiri-2007", "ibiricu-2025", "pbdb-taxon"],
+    "note": {
+      "en": "Porfiri et al. (2007) see the sharp-edged hand claw as a tool for seizing prey and suppose that Megaraptor was a hunter, though they say diet is hard to infer from such bones alone. No stomach contents are known to us. In a relative, Joaquinraptor, a crocodile-like reptile's arm bone lay between the jaws; Ibiricu et al. (2025) think it may show what megaraptorids ate, but do not rule out coincidence.",
+      "pl": "Porfiri i in. (2007) uważają pazur dłoni o ostrej dolnej krawędzi za narzędzie do chwytania ofiar i przypuszczają, że Megaraptor był łowcą, choć zaznaczają, że z samych takich kości trudno odczytać dietę. Nie znamy żadnych doniesień o zawartości żołądka. U krewnego, Joaquinraptor, między szczękami leżała kość ramienna gada podobnego do krokodyla; według Ibiricu i in. (2025) może ona wskazywać, co jadły megaraptorydy, ale autorzy nie wykluczają przypadku."
+    }
+  },
+  "timeRange": {
+    "startMa": 93.9,
+    "endMa": 85.7,
+    "sourceIds": ["pbdb-occs", "calvo-2004", "meso-2024", "porfiri-2008"],
+    "note": {
+      "en": "The described skeletons come from the Portezuelo Formation; Porfiri et al. (2008) also list finds from the Bajo Barreal Formation, which are not used here. Calvo et al. (2004) and PBDB give it as late Turonian–early Coniacian. The Ma values are those in PBDB and span both whole stages, so the true range is probably shorter. Meso et al. (2024) give a middle Turonian–late Coniacian age and note that the rocks have no absolute date.",
+      "pl": "Opisane szkielety pochodzą z formacji Portezuelo; Porfiri i in. (2008) wymieniają też znaleziska z formacji Bajo Barreal, których tu nie uwzględniono. Calvo i in. (2004) oraz PBDB określają jej wiek na późny turon–wczesny koniak. Wartości w mln lat pochodzą z PBDB i obejmują oba piętra w całości, więc rzeczywisty przedział jest prawdopodobnie krótszy. Meso i in. (2024) podają wiek od środkowego turonu do późnego koniaku i zaznaczają, że skały te nie mają datowania bezwzględnego."
+    }
+  },
+  "periods": ["cretaceous"],
+  "size": {
+    "lengthM": {
+      "value": [7, 8],
+      "sourceIds": ["ibiricu-2025", "aranciaga-rolando-2022", "porfiri-2008"],
+      "note": {
+        "en": "Rough estimates, not measurements: no complete skeleton is known. Ibiricu et al. (2025) put Megaraptor in a group whose members all reach or exceed about 7 m, and Aranciaga Rolando et al. (2022) say that it and its closest relatives exceed 6 or 7 m. Porfiri et al. (2008) give 8 m without saying how it was worked out.",
+        "pl": "To przybliżone oszacowania, a nie pomiary: nie znamy kompletnego szkieletu. Ibiricu i in. (2025) umieszczają Megaraptor w grupie, której wszyscy przedstawiciele osiągają lub przekraczają około 7 m, a Aranciaga Rolando i in. (2022) piszą, że on i jego najbliżsi krewni przekraczają 6 lub 7 m. Porfiri i in. (2008) podają 8 m, nie wyjaśniając, jak to obliczono."
+      }
+    },
+    "massKg": {
+      "value": [2500, 2500],
+      "sourceIds": ["porfiri-2008"],
+      "note": {
+        "en": "Porfiri et al. (2008) give 2.5 tonnes in a fact box, without saying how it was estimated.",
+        "pl": "Porfiri i in. (2008) podają 2,5 tony w ramce z danymi, bez wyjaśnienia, jak to oszacowano."
+      }
+    }
+  },
+  "locations": [
+    {
+      "continent": "south-america",
+      "countryCode": "AR",
+      "formation": "Portezuelo",
+      "sourceIds": ["pbdb-occs", "calvo-2004"]
+    }
+  ],
+  "discovery": {
+    "describedBy": "Novas",
+    "year": 1998,
+    "note": {
+      "en": "Described by Fernando Novas from bones found at Sierra del Portezuelo in Neuquén Province. The big claw was first assigned to the second toe. Calvo et al. (2004) described a second specimen, with a complete hand, from the shore of Lake Barreales, and the claw is now placed on the first finger.",
+      "pl": "Opisany przez Fernanda Novasa na podstawie kości z Sierra del Portezuelo w prowincji Neuquén. Wielki pazur przypisano początkowo drugiemu palcowi stopy. Calvo i in. (2004) opisali drugi okaz, z kompletną dłonią, znaleziony na brzegu jeziora Barreales, i dziś pazur umieszcza się na pierwszym palcu dłoni."
+    },
+    "sourceIds": ["pbdb-taxon", "pbdb-occs", "porfiri-2007", "calvo-2004"]
+  },
+  "summary": {
+    "text": {
+      "en": "Megaraptor was a meat-eating dinosaur from Late Cretaceous Patagonia, Argentina, probably 7 to 8 metres long. Its giant claw was first thought to come from the foot. Then a second specimen turned up with a complete hand, and the claw turned out to belong on the first finger. Despite its name, Megaraptor was not a close relative of Velociraptor. It belongs to the megaraptorans, big-clawed hunters whose exact place in the dinosaur family tree is still debated.",
+      "pl": "Megaraptor był mięsożernym dinozaurem z późnej kredy, żył w Patagonii w Argentynie i miał prawdopodobnie 7–8 metrów długości. Jego olbrzymi pazur uznano najpierw za pazur stopy. Potem znaleziono drugi okaz z kompletną dłonią i okazało się, że pazur należał do pierwszego palca dłoni. Mimo nazwy Megaraptor nie był bliskim krewnym Velociraptor. Należy do megaraptorów – łowców z wielkimi pazurami, których dokładne miejsce na drzewie rodowym dinozaurów wciąż jest sporne."
+    },
+    "sourceIds": [
+      "porfiri-2007",
+      "calvo-2004",
+      "ibiricu-2025",
+      "aranciaga-rolando-2022",
+      "pbdb-occs",
+      "porfiri-2008"
+    ]
+  },
+  "funFacts": [
+    {
+      "text": {
+        "en": "The bone inside its thumb claw is listed as 42 centimetres long; the study does not say how it was measured. That claw was about as long as the ulna, one of the two forearm bones.",
+        "pl": "Kość wewnątrz pazura kciuka ma według opisu 42 centymetry długości; w pracy nie podano, jak ją zmierzono. Pazur ten był mniej więcej tak długi jak kość łokciowa, jedna z dwóch kości przedramienia."
+      },
+      "sourceIds": ["porfiri-2007", "novas-2016"]
+    },
+    {
+      "text": {
+        "en": "Parts of the skull are known from a young Megaraptor. Going by its upper jaw, it would have had about 80 teeth in total.",
+        "pl": "Części czaszki znamy u młodego osobnika Megaraptor. Sądząc po górnej szczęce, miałby on łącznie około 80 zębów."
+      },
+      "sourceIds": ["coria-currie-2016"]
+    }
+  ],
+  "famous": false,
+  "images": [
+    {
+      "commonsFile": "File:Megaraptor whole body skeleton.jpg",
+      "kind": "skeleton-mount",
+      "alt": {
+        "en": "Mounted skeleton reconstruction of Megaraptor with a long, low skull and very large curved claws on its hands.",
+        "pl": "Zmontowana rekonstrukcja szkieletu Megaraptor z długą, niską czaszką i bardzo dużymi, zakrzywionymi pazurami na dłoniach."
+      },
+      "note": {
+        "en": "A reconstruction: no complete skeleton is known, so many of the bones here are filled in by comparison with other dinosaurs.",
+        "pl": "To rekonstrukcja: nie znamy kompletnego szkieletu, więc wiele kości uzupełniono na podstawie innych dinozaurów."
+      }
+    }
+  ],
+  "uncertain": [
+    {
+      "field": "group",
+      "note": {
+        "en": "The place of megaraptorans within Tetanurae is debated: they have been classed as carcharodontosaurian allosauroids or as early coelurosaurs. Aranciaga Rolando et al. (2022) and Ibiricu et al. (2025) both find them to be coelurosaurs, the sister group of Tyrannosauroidea, and Paulina-Carabajal & Porfiri (2025) say the braincase supports a close relationship with early coelurosaurs. It is filed under Tetanurae, which covers these options.",
+        "pl": "Miejsce megaraptorów wśród tetanurów jest sporne: zaliczano je do allozauroidów z grupy Carcharodontosauria albo do wczesnych celurozaurów. Zarówno Aranciaga Rolando i in. (2022), jak i Ibiricu i in. (2025) uznają je za celurozaury, grupę siostrzaną Tyrannosauroidea, a według Paulina-Carabajal i Porfiriego (2025) budowa puszki mózgowej przemawia za bliskim pokrewieństwem z wczesnymi celurozaurami. Zaliczono go do tetanurów, które obejmują te możliwości."
+      }
+    },
+    {
+      "field": "timeRange",
+      "note": {
+        "en": "The Portezuelo Formation has no absolute date, and sources differ on how much of the Turonian and Coniacian it covers; the range used is both whole stages, as in PBDB.",
+        "pl": "Formacja Portezuelo nie ma datowania bezwzględnego, a źródła różnią się co do tego, jaką część turonu i koniaku obejmuje; przyjęty zakres to oba piętra w całości, jak w PBDB."
+      }
+    },
+    {
+      "field": "size.lengthM",
+      "note": {
+        "en": "Based on an incomplete skeleton: a rough minimum for a group of related species and one figure given without a method.",
+        "pl": "Na podstawie niekompletnego szkieletu: przybliżone minimum dla grupy spokrewnionych gatunków i jedna wartość podana bez metody."
+      }
+    },
+    {
+      "field": "size.massKg",
+      "note": {
+        "en": "A single figure, given without a method.",
+        "pl": "Pojedyncza wartość podana bez metody."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "calvo-2004",
+      "title": "Phylogenetic status of Megaraptor namunhuaiquii Novas based on a new specimen from Neuquén, Patagonia, Argentina",
+      "authors": "Calvo, J. O.; Porfiri, J. D.; Veralli, C.; Novas, F.; Poblete, F.",
+      "year": 2004,
+      "publisher": "Ameghiniana 41(4): 565-575",
+      "url": "https://www.ameghiniana.org.ar/index.php/ameghiniana/article/view/853",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "porfiri-2007",
+      "title": "New information on Megaraptor namunhuaiquii (Theropoda: Tetanurae), Patagonia: considerations on paleoecological aspects",
+      "authors": "Porfiri, J. D.; dos Santos, D.; Calvo, J. O.",
+      "year": 2007,
+      "publisher": "Arquivos do Museu Nacional 65(4): 545-550",
+      "url": "https://archive.org/details/biostor-248730",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "porfiri-2008",
+      "title": "Megaraptor namunhuaiquii, un enigmático dinosaurio del Cretácico de Patagonia",
+      "authors": "Porfiri, J. D.; Calvo, J. O.; dos Santos, D.",
+      "year": 2008,
+      "publisher": "Investigación y Ciencia (Universidad Autónoma de Aguascalientes) 40: 33-37",
+      "url": "https://www.redalyc.org/articulo.oa?id=67404006",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "novas-2016",
+      "title": "Phylogenetic relationships of the Cretaceous Gondwanan theropods Megaraptor and Australovenator: the evidence afforded by their manual anatomy",
+      "authors": "Novas, F. E.; Aranciaga Rolando, A. M.; Agnolín, F. L.",
+      "year": 2016,
+      "publisher": "Memoirs of Museum Victoria 74: 49-61",
+      "doi": "10.24199/j.mmv.2016.74.05",
+      "url": "https://doi.org/10.24199/j.mmv.2016.74.05",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "coria-currie-2016",
+      "title": "A New Megaraptoran Dinosaur (Dinosauria, Theropoda, Megaraptoridae) from the Late Cretaceous of Patagonia",
+      "authors": "Coria, R. A.; Currie, P. J.",
+      "year": 2016,
+      "publisher": "PLoS ONE 11(7): e0157973",
+      "doi": "10.1371/journal.pone.0157973",
+      "url": "https://doi.org/10.1371/journal.pone.0157973",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "aranciaga-rolando-2022",
+      "title": "A large Megaraptoridae (Theropoda: Coelurosauria) from Upper Cretaceous (Maastrichtian) of Patagonia, Argentina",
+      "authors": "Aranciaga Rolando, A. M.; Motta, M. J.; Agnolín, F. L.; Manabe, M.; Tsuihiji, T.; Novas, F. E.",
+      "year": 2022,
+      "publisher": "Scientific Reports 12: 6318",
+      "doi": "10.1038/s41598-022-09272-z",
+      "url": "https://doi.org/10.1038/s41598-022-09272-z",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "meso-2024",
+      "title": "Shed teeth from Portezuelo formation at Sierra del Portezuelo reveal a higher diversity of predator theropods during Turonian-Coniacian times in northern Patagonia",
+      "authors": "Meso, J. G.; Gianechini, F.; Gomez, K. L.; Muci, L.; Baiano, M. A.; Pol, D.; Kaluza, J.; Garrido, A.; Pittman, M.",
+      "year": 2024,
+      "publisher": "BMC Ecology and Evolution 24: 59",
+      "doi": "10.1186/s12862-024-02249-8",
+      "url": "https://doi.org/10.1186/s12862-024-02249-8",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "ibiricu-2025",
+      "title": "Latest Cretaceous megaraptorid theropod dinosaur sheds light on megaraptoran evolution and palaeobiology",
+      "authors": "Ibiricu, L. M.; Lamanna, M. C.; Alvarez, B. N.; Cerda, I. A.; Caglianone, J. L.; Cardozo, N. V.; Luna, M.; Martínez, R. D.",
+      "year": 2025,
+      "publisher": "Nature Communications 16: 8298",
+      "doi": "10.1038/s41467-025-63793-5",
+      "url": "https://doi.org/10.1038/s41467-025-63793-5",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "paulina-carabajal-2025",
+      "title": "Novel Information on the Braincase of Megaraptor namunhuaiquii (Dinosauria: Theropoda) Using X-Ray Tomography: Pneumaticity, Paleoneurology, and Their Paleobiological Implications",
+      "authors": "Paulina-Carabajal, A.; Porfiri, J. D.",
+      "year": 2025,
+      "publisher": "Ameghiniana 63(1): 16-32",
+      "doi": "10.5710/amgh.18.10.2025.3657",
+      "url": "https://doi.org/10.5710/amgh.18.10.2025.3657",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-taxon",
+      "title": "Megaraptor namunhuaiquii (taxon 65425)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Megaraptor%20namunhuaiquii&show=attr,app,parent,class,ecospace",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-occs",
+      "title": "Occurrences of Megaraptor (stratigraphy and location)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Megaraptor&show=strat,loc",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "lastReviewed": "2026-12-24"
+}

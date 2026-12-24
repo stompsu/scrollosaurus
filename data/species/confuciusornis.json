@@ -1,0 +1,370 @@
+{
+  "slug": "confuciusornis",
+  "scientificName": "Confuciusornis sanctus",
+  "genus": "Confuciusornis",
+  "nameMeaning": {
+    "text": {
+      "en": "Confucius bird",
+      "pl": "ptak Konfucjusza"
+    },
+    "sourceIds": ["nhm-confuciusornis"]
+  },
+  "group": "avialae",
+  "groupSourceIds": ["wang-2022", "pbdb-confuciusornis"],
+  "isDinosaur": true,
+  "taxonomy": {
+    "status": "valid",
+    "note": {
+      "en": "C. sanctus is the best-known species. PBDB also lists C. dui and C. shifan as separate species, and treats C. suniae, C. feducciai, C. jianchangensis and both species of Jinzhouornis as synonyms of C. sanctus. Wang et al. (2022) say that the validity of some species in the family is questionable and that the genus has never been well diagnosed.",
+      "pl": "C. sanctus to najlepiej poznany gatunek. PBDB wymienia jako osobne gatunki także C. dui i C. shifan, a C. suniae, C. feducciai, C. jianchangensis oraz oba gatunki Jinzhouornis uznaje za synonimy C. sanctus. Wang i in. (2022) piszą, że ważność niektórych gatunków z tej rodziny jest wątpliwa, a sam rodzaj nigdy nie został dobrze zdefiniowany."
+    },
+    "sourceIds": ["pbdb-confuciusornis", "wang-2022"]
+  },
+  "diet": {
+    "value": "uncertain",
+    "confidence": "debated",
+    "sourceIds": [
+      "dalsatt-2006",
+      "pittman-2022",
+      "miller-2020",
+      "miller-2021",
+      "nhm-confuciusornis",
+      "pbdb-confuciusornis"
+    ],
+    "note": {
+      "en": "Dalsätt et al. (2006) reported fish remains in the digestive tract of one specimen, but said it was unknown how common fish was in the diet. Pittman et al. (2022) note that this find has been brought into doubt and favour a generalist lifestyle. Jaw studies tentatively suggest soft food, but could not tell a hunter of flying insects from a plant-eater (Miller et al. 2020); a later review says the jaws point to plant-eating, while a study of the feet and the body mass fit a meat-eater (Miller and Pittman 2021). NHM and PBDB list it as a carnivore.",
+      "pl": "Dalsätt i in. (2006) opisali szczątki ryb w przewodzie pokarmowym jednego okazu, ale zaznaczyli, że nie wiadomo, jak częstym pokarmem były ryby. Pittman i in. (2022) zauważają, że znalezisko to podano w wątpliwość, i skłaniają się ku temu, że był generalistą. Badania szczęk ostrożnie wskazują na miękki pokarm, ale nie pozwoliły odróżnić łowcy latających owadów od roślinożercy (Miller i in. 2020); według późniejszego przeglądu szczęki wskazują na roślinożerność, a badanie stóp i masa ciała pasują do mięsożercy (Miller i Pittman 2021). NHM i PBDB określają go jako mięsożercę."
+    }
+  },
+  "timeRange": {
+    "startMa": 125.755,
+    "startUncertaintyMa": 0.061,
+    "endMa": 121.09,
+    "sourceIds": [
+      "zhong-2021",
+      "zhong-2025",
+      "yu-2021",
+      "maclennan-2024",
+      "pbdb-confuciusornis-occs",
+      "dalsatt-2006"
+    ],
+    "note": {
+      "en": "PBDB records C. sanctus from two rock units, the Yixian Formation and the younger Jiufotang Formation; Dalsätt et al. (2006) also describe a specimen from the Jiufotang. The start is the older U-Pb limit of the Yixian Formation in the Jin-Yang basin (Zhong et al. 2021). The end is the U-Pb age of fossil-bearing Jiufotang layers at Shangheshou, 121.09 (+0.18/−0.75) Ma (Zhong et al. 2025). Yu et al. (2021) date fossil-bearing Jiufotang layers in the Jianchang Basin to about 122.0–118.9 Ma, so the end could be younger. PBDB's stage-based range is wider (125.77–113.2 Ma).",
+      "pl": "PBDB odnotowuje C. sanctus w dwóch jednostkach skalnych: formacji Yixian i młodszej formacji Jiufotang; Dalsätt i in. (2006) również opisują okaz z formacji Jiufotang. Początek to starsza granica datowania U-Pb formacji Yixian w basenie Jin-Yang (Zhong i in. 2021). Koniec to wiek U-Pb warstw ze skamieniałościami formacji Jiufotang w Shangheshou, 121,09 (+0,18/−0,75) mln lat temu (Zhong i in. 2025). Yu i in. (2021) datują warstwy ze skamieniałościami formacji Jiufotang w basenie Jianchang na około 122,0–118,9 mln lat temu, więc koniec może być młodszy. Zakres w PBDB, oparty na piętrach, jest szerszy (125,77–113,2 mln lat temu)."
+    }
+  },
+  "periods": ["cretaceous"],
+  "size": {
+    "lengthM": {
+      "value": [0.3, 0.3],
+      "sourceIds": ["nhm-confuciusornis", "dececchi-2016"],
+      "note": {
+        "en": "Museum figure for the genus; the page does not say whether it includes the tail feathers. Dececchi et al. (2016) use a wingspan of about 0.67 m in their flight calculations.",
+        "pl": "Wartość muzealna dla całego rodzaju; strona nie podaje, czy obejmuje ona pióra ogona. Dececchi i in. (2016) przyjmują w obliczeniach dotyczących lotu rozpiętość skrzydeł około 0,67 m."
+      }
+    },
+    "massKg": {
+      "value": [0.14, 0.801],
+      "sourceIds": ["zhou-2024", "dececchi-2016", "wang-2022", "benson-2014"],
+      "note": {
+        "en": "Zhou et al. (2024) estimate averages of about 189 g for presumed males and 174 g for presumed females of C. sanctus. Dececchi et al. (2016) use 140 and 190 g for the genus. Benson et al. (2014) calculate about 0.47 kg for a large C. sanctus, with one bone measurement itself estimated. The upper value, 801 g, is the largest known Confuciusornis individual in Wang et al. (2022), who do not name its species in that passage.",
+        "pl": "Zhou i in. (2024) szacują średnią masę na około 189 g dla przypuszczalnych samców i 174 g dla przypuszczalnych samic C. sanctus. Dececchi i in. (2016) przyjmują dla rodzaju 140 i 190 g. Benson i in. (2014) wyliczają około 0,47 kg dla dużego osobnika C. sanctus, przy czym jeden z wymiarów kości sam jest oszacowany. Górna wartość, 801 g, dotyczy największego znanego osobnika Confuciusornis w pracy Wang i in. (2022), którzy w tym fragmencie nie podają jego gatunku."
+      }
+    }
+  },
+  "locations": [
+    {
+      "continent": "asia",
+      "countryCode": "CN",
+      "formation": "Yixian",
+      "sourceIds": ["pbdb-confuciusornis-occs"]
+    },
+    {
+      "continent": "asia",
+      "countryCode": "CN",
+      "formation": "Jiufotang",
+      "sourceIds": ["pbdb-confuciusornis-occs", "dalsatt-2006"]
+    }
+  ],
+  "discovery": {
+    "describedBy": "Hou et al.",
+    "year": 1995,
+    "sourceIds": ["nhm-confuciusornis", "pbdb-confuciusornis"]
+  },
+  "summary": {
+    "text": {
+      "en": "Confuciusornis was an early bird that lived about 125–121 million years ago in what is now north-eastern China. Birds are living dinosaurs, so it counts as a dinosaur too. It had a beak instead of teeth: its family includes the earliest known toothless, beaked birds. Some individuals trailed a pair of long tail streamers, while others had none. Confuciusornis and its close relatives are known from thousands of beautifully preserved skeletons.",
+      "pl": "Confuciusornis był wczesnym ptakiem, który żył około 125–121 milionów lat temu na terenie dzisiejszych północno-wschodnich Chin. Ptaki to żyjące dinozaury, więc on też się do nich zalicza. Zamiast zębów miał dziób: do jego rodziny należą najwcześniejsze znane bezzębne ptaki z dziobem. Niektóre osobniki miały parę długich, wstęgowatych piór ogonowych, a inne były ich pozbawione. Confuciusornis i jego bliscy krewni są znani z tysięcy pięknie zachowanych szkieletów."
+    },
+    "sourceIds": [
+      "wang-2022",
+      "zhou-2024",
+      "benson-2014",
+      "zhong-2021",
+      "zhong-2025",
+      "pbdb-confuciusornis-occs"
+    ]
+  },
+  "funFacts": [
+    {
+      "text": {
+        "en": "Were the birds with tail streamers males? In 2013, scientists found medullary bone, a tissue made only by female birds ready to breed, in a Confuciusornis without streamers. A 2024 study of 315 specimens also supports the idea that streamers belonged to males.",
+        "pl": "Czy ptaki ze wstęgami w ogonie były samcami? W 2013 roku naukowcy znaleźli u Confuciusornis bez wstęg kość szpikową – tkankę, którą wytwarzają tylko samice ptaków gotowe do rozrodu. Badanie 315 okazów z 2024 roku także wspiera pogląd, że wstęgi miały samce."
+      },
+      "sourceIds": ["chinsamy-2013", "zhou-2024"]
+    },
+    {
+      "text": {
+        "en": "How well could it fly? A 2010 study argued that its feather shafts were too weak for flapping flight, but a 2017 study concluded that shaft width alone cannot settle the question. A 2023 study suggests it could stay in the air for longer periods by mixing flapping with gliding.",
+        "pl": "Jak dobrze latał? Autorzy badania z 2010 roku twierdzili, że stosiny jego piór były za słabe do lotu trzepoczącego, ale według badania z 2017 roku sama grubość stosiny nie rozstrzyga tej kwestii. Badanie z 2023 roku sugeruje, że mógł dłużej utrzymywać się w powietrzu, łącząc trzepotanie skrzydłami z szybowaniem."
+      },
+      "sourceIds": ["nudds-dyke-2010", "lees-2017", "chiappe-2023"]
+    },
+    {
+      "text": {
+        "en": "One specimen has dark spots on its wing and dark markings on its crown. The scientists who studied it think the pattern probably worked as camouflage, but they do not rule out showing off to mates.",
+        "pl": "Jeden z okazów ma ciemne plamki na skrzydle i ciemne znaki na wierzchu głowy. Badający go naukowcy uważają, że wzór ten prawdopodobnie służył jako kamuflaż, ale nie wykluczają, że pomagał też wabić partnerów."
+      },
+      "sourceIds": ["li-2018"]
+    }
+  ],
+  "famous": false,
+  "images": [
+    {
+      "commonsFile": "File:Confuciusornis snctus - Liaoning - Naturhistorisches Museum Bern.jpg",
+      "kind": "fossil",
+      "alt": {
+        "en": "Fossil skeleton of Confuciusornis spread out on a pale stone slab, with dark traces of feathers around the bones.",
+        "pl": "Skamieniały szkielet Confuciusornis rozpostarty na jasnej płycie skalnej, z ciemnymi śladami piór wokół kości."
+      },
+      "note": {
+        "en": "On display at the Natural History Museum in Bern; we could not check whether it is an original or a cast.",
+        "pl": "Eksponat w Muzeum Historii Naturalnej w Bernie; nie udało nam się sprawdzić, czy to oryginał, czy odlew."
+      }
+    }
+  ],
+  "uncertain": [
+    {
+      "field": "diet",
+      "note": {
+        "en": "The only reported meal, fish in one specimen, has been questioned, and studies of the jaws and feet do not point to a single diet.",
+        "pl": "Jedyny opisany posiłek, ryby u jednego okazu, został zakwestionowany, a badania szczęk i stóp nie wskazują jednoznacznie na jeden rodzaj diety."
+      }
+    },
+    {
+      "field": "timeRange",
+      "note": {
+        "en": "The limits date rock layers, not individual C. sanctus fossils. Few Jiufotang fossils are identified as C. sanctus itself. Published ages for the youngest fossil-bearing layers differ by about 2 million years, and MacLennan et al. (2024) argue that the Yixian beds they studied formed much faster than usually thought.",
+        "pl": "Granice dotyczą wieku warstw skalnych, a nie poszczególnych skamieniałości C. sanctus. Niewiele skamieniałości z formacji Jiufotang oznaczono jako samego C. sanctus. Publikowane daty najmłodszych warstw ze skamieniałościami różnią się o około 2 miliony lat, a MacLennan i in. (2024) uważają, że zbadane przez nich warstwy Yixian powstały znacznie szybciej, niż zwykle sądzono."
+      }
+    },
+    {
+      "field": "size.lengthM",
+      "note": {
+        "en": "Only a museum figure was found. It is not stated how it was measured or whether it includes the tail feathers.",
+        "pl": "Znaleziono tylko wartość muzealną. Nie podano, jak ją zmierzono ani czy obejmuje pióra ogona."
+      }
+    },
+    {
+      "field": "size.massKg",
+      "note": {
+        "en": "Estimates differ more than fivefold, depending on the method and the size of the individual. The highest value may not belong to C. sanctus.",
+        "pl": "Oszacowania różnią się ponad pięciokrotnie, zależnie od metody i wielkości osobnika. Najwyższa wartość może nie dotyczyć C. sanctus."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "wang-2022",
+      "title": "A new confuciusornithid bird with a secondary epiphyseal ossification reveals phylogenetic changes in confuciusornithid flight mode",
+      "authors": "Wang R., Hu D., Zhang M., Wang S., Zhao Q., Sullivan C., Xu X.",
+      "year": 2022,
+      "publisher": "Communications Biology 5: 1398",
+      "doi": "10.1038/s42003-022-04316-6",
+      "url": "https://doi.org/10.1038/s42003-022-04316-6",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "zhou-2024",
+      "title": "Fossil evidence sheds light on sexual selection during the early evolution of birds",
+      "authors": "Zhou Y., Pan Y., Wang M., Wang X., Zheng X., Zhou Z.",
+      "year": 2024,
+      "publisher": "PNAS 121(3): e2309825120",
+      "doi": "10.1073/pnas.2309825120",
+      "url": "https://doi.org/10.1073/pnas.2309825120",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "chinsamy-2013",
+      "title": "Gender identification of the Mesozoic bird Confuciusornis sanctus",
+      "authors": "Chinsamy A., Chiappe L.M., Marugán-Lobón J., Gao C., Zhang F.",
+      "year": 2013,
+      "publisher": "Nature Communications 4: 1381",
+      "doi": "10.1038/ncomms2377",
+      "url": "https://doi.org/10.1038/ncomms2377",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "dalsatt-2006",
+      "title": "Food remains in Confuciusornis sanctus suggest a fish diet",
+      "authors": "Dalsätt J., Zhou Z., Zhang F., Ericson P.G.P.",
+      "year": 2006,
+      "publisher": "Naturwissenschaften 93(9): 444-446",
+      "doi": "10.1007/s00114-006-0125-y",
+      "url": "https://doi.org/10.1007/s00114-006-0125-y",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pittman-2022",
+      "title": "Exceptional preservation and foot structure reveal ecological transitions and lifestyles of early theropod flyers",
+      "authors": "Pittman M., Bell P.R., Miller C.V., Enriquez N.J., Wang X., Zheng X., Tsang L.R., Tse Y.T., Landes M., Kaye T.G.",
+      "year": 2022,
+      "publisher": "Nature Communications 13: 7684",
+      "doi": "10.1038/s41467-022-35039-1",
+      "url": "https://doi.org/10.1038/s41467-022-35039-1",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "miller-2020",
+      "title": "Disassociated rhamphotheca of fossil bird Confuciusornis informs early beak reconstruction, stress regime, and developmental patterns",
+      "authors": "Miller C.V., Pittman M., Kaye T.G., Wang X., Bright J.A., Zheng X.",
+      "year": 2020,
+      "publisher": "Communications Biology 3: 519",
+      "doi": "10.1038/s42003-020-01252-1",
+      "url": "https://doi.org/10.1038/s42003-020-01252-1",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "miller-2021",
+      "title": "The diet of early birds based on modern and fossil evidence and a new framework for its reconstruction",
+      "authors": "Miller C.V., Pittman M.",
+      "year": 2021,
+      "publisher": "Biological Reviews 96(5): 2058-2112",
+      "doi": "10.1111/brv.12743",
+      "url": "https://doi.org/10.1111/brv.12743",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "li-2018",
+      "title": "Elaborate plumage patterning in a Cretaceous bird",
+      "authors": "Li Q., Clarke J.A., Gao K.-Q., Peteya J.A., Shawkey M.D.",
+      "year": 2018,
+      "publisher": "PeerJ 6: e5831",
+      "doi": "10.7717/peerj.5831",
+      "url": "https://doi.org/10.7717/peerj.5831",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "nudds-dyke-2010",
+      "title": "Narrow primary feather rachises in Confuciusornis and Archaeopteryx suggest poor flight ability",
+      "authors": "Nudds R.L., Dyke G.J.",
+      "year": 2010,
+      "publisher": "Science 328(5980): 887-889",
+      "doi": "10.1126/science.1188895",
+      "url": "https://doi.org/10.1126/science.1188895",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "lees-2017",
+      "title": "Rachis morphology cannot accurately predict the mechanical performance of primary feathers in extant (and therefore fossil) feathered flyers",
+      "authors": "Lees J., Garner T., Cooper G., Nudds R.",
+      "year": 2017,
+      "publisher": "Royal Society Open Science 4(2): 160927",
+      "doi": "10.1098/rsos.160927",
+      "url": "https://doi.org/10.1098/rsos.160927",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "chiappe-2023",
+      "title": "Flight Performance of the Early Cretaceous Bird Confuciusornis sanctus: Evidence from an Exceptionally Preserved Fossil",
+      "authors": "Chiappe L.M., Serrano F.J., Abramowicz S., Göhlich U.B.",
+      "year": 2023,
+      "publisher": "Spanish Journal of Palaeontology 38(2): 101-122",
+      "doi": "10.7203/sjp.27543",
+      "url": "https://doi.org/10.7203/sjp.27543",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "dececchi-2016",
+      "title": "The wings before the bird: an evaluation of flapping-based locomotory hypotheses in bird antecedents",
+      "authors": "Dececchi T.A., Larsson H.C.E., Habib M.B.",
+      "year": 2016,
+      "publisher": "PeerJ 4: e2159",
+      "doi": "10.7717/peerj.2159",
+      "url": "https://doi.org/10.7717/peerj.2159",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "benson-2014",
+      "title": "Rates of dinosaur body mass evolution indicate 170 million years of sustained ecological innovation on the avian stem lineage",
+      "authors": "Benson R.B.J., Campione N.E., Carrano M.T., Mannion P.D., Sullivan C., Upchurch P., Evans D.C.",
+      "year": 2014,
+      "publisher": "PLOS Biology 12(5): e1001853",
+      "doi": "10.1371/journal.pbio.1001853",
+      "url": "https://doi.org/10.1371/journal.pbio.1001853",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "zhong-2021",
+      "title": "High-precision geochronological constraints on the duration of 'Dinosaur Pompeii' and the Yixian Formation",
+      "authors": "Zhong Y., Huyskens M.H., Yin Q.-Z., Wang Y., Ma Q., Xu Y.-G.",
+      "year": 2021,
+      "publisher": "National Science Review 8(6): nwab063",
+      "doi": "10.1093/nsr/nwab063",
+      "url": "https://doi.org/10.1093/nsr/nwab063",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "zhong-2025",
+      "title": "High-precision geochronology of the Early Cretaceous Jiufotang Formation: Temporal constraints on the late phase of the Jehol Biota",
+      "authors": "Zhong Y.-T., Huyskens M.H., Chu R.-J., Yang H.-Q., Hu J.-F., Wang Y.-Q., Cai S.-X., Wu Q., Ma Q., Wu H.-C., Yin Q.-Z., Xu Y.-G.",
+      "year": 2025,
+      "publisher": "Earth and Planetary Science Letters 671: 119688",
+      "doi": "10.1016/j.epsl.2025.119688",
+      "url": "https://doi.org/10.1016/j.epsl.2025.119688",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "maclennan-2024",
+      "title": "Extremely rapid, yet noncatastrophic, preservation of the flattened-feathered and 3D dinosaurs of the Early Cretaceous of China",
+      "authors": "MacLennan S.A., Sha J., Olsen P.E., Kinney S.T., Chang C., Fang Y., Liu J., Slibeck B.B., Chen E., Schoene B.",
+      "year": 2024,
+      "publisher": "PNAS 121(47): e2322875121",
+      "doi": "10.1073/pnas.2322875121",
+      "url": "https://doi.org/10.1073/pnas.2322875121",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "yu-2021",
+      "title": "New geochronological constraints for the Lower Cretaceous Jiufotang Formation in Jianchang Basin, NE China, and their implications for the late Jehol Biota",
+      "authors": "Yu Z., Wang M., Li Y., Deng C., He H.",
+      "year": 2021,
+      "publisher": "Palaeogeography, Palaeoclimatology, Palaeoecology 583: 110657",
+      "doi": "10.1016/j.palaeo.2021.110657",
+      "url": "https://doi.org/10.1016/j.palaeo.2021.110657",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "nhm-confuciusornis",
+      "title": "Confuciusornis | Dino Directory",
+      "publisher": "Natural History Museum, London",
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/confuciusornis.html",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-confuciusornis",
+      "title": "Confuciusornis (taxon 67260) and its species",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/taxa/list.json?name=Confuciusornis&rel=all_children&show=attr,app,parent,ecospace,class",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-confuciusornis-occs",
+      "title": "Confuciusornis occurrences (taxon 67260)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Confuciusornis&show=loc,strat,time,attr,ref",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "lastReviewed": "2026-12-24"
+}
