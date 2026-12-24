@@ -49,7 +49,7 @@ stays at 211 kB. See ADR-0003.
 
 ## Species batch 5 measurement (107 species)
 
-The entry is 210.7 kB by the test's count: +1.6 kB for four species, about 0.4 kB each. Older species
+The entry is 210.8 kB by the test's count: +1.7 kB for four species, about 0.4 kB each. Older species
 average about 0.25 kB; image notes, which the index also carries, account for part of the difference.
-That leaves about 0.3 kB, so **the next species will not fit** until the entry shrinks. The owner's first
+That leaves about 0.2 kB, so **the next species will not fit** until the entry shrinks. The owner's first
 option is moving image credits out of the index (see "Options not taken").

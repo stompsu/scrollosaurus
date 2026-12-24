@@ -22,8 +22,8 @@ match Crossref; every link opens except six publisher pages that refuse automate
 - **Sinornithosaurus:** the venomous bite (Gong et al. 2010) is given as disputed, with the reply by
   Gianechini et al. (2011). The length spans two figures that disagree (Xing et al. 2012; NHM). Benson et
   al. 2014's dataset has bone measurements for it but no mass, so mass stays empty.
-- **Zupaysaurus:** the "crests" first described are crushed skull bone, and the summary says so. Four
-  studies place it in four positions, so it sits under the broad Theropoda. Kent et al. 2014's narrower
+- **Zupaysaurus:** the "crests" first described are crushed skull bone, and the summary says so. Three
+  studies place it in three positions and a fourth leaves it unresolved, so it sits under the broad Theropoda. Kent et al. 2014's narrower
   dates are disputed by Desojo et al. 2020, so the whole Norian is used. No body length could be
   verified: it shows as "size unknown" in the size filter.
 - **Supersaurus:** 33–34 m (Lovelace et al. 2007) to 35 m (NHM). The claim of more than 39 m comes from a
@@ -31,7 +31,7 @@ match Crossref; every link opens except six publisher pages that refuse automate
   (Foster 2007 in Sander et al. 2011). The Portuguese _S. lourinhanensis_ is a separate species.
 - **Maip:** length and ribcage width checked against the paper's text. The often-quoted 5 tonnes is not in
   the paper's main text, so mass stays empty. Filed under Tetanurae, like Australovenator.
-- **Claims resting only on abstracts:** Xu et al. 1999 and 2001, Zhang et al. 2010, Gong et al. 2010,
+- **Claims resting only on abstracts:** Xu et al. 1999 and 2001,
   Gianechini et al. 2011, Ezcurra & Novas 2007, Kent et al. 2014.
 
 ## Images
@@ -43,5 +43,11 @@ the "Jimbo" mount (Supersaurus) and the original bones, some shown as replicas (
 
 - The default-view snapshot changed: Sinornithosaurus now has a row next to Sinosauropteryx.
 - Searching "Chinese lizard" now finds two species; the unit test expects both.
-- The entry chunk is 210.7 kB of its 211 kB budget. See `docs/perf/bundle.md`: the next species need
+- The entry chunk is 210.8 kB of its 211 kB budget. See `docs/perf/bundle.md`: the next species need
   room made first.
+
+## Reviews
+
+`code-reviewer`: no blockers; its wording and sourcing findings are fixed. `qa-a11y-perf`: no blockers, no
+axe violations on the four pages in both languages, on desktop and mobile. Lighthouse Performance is 90–96
+on them (threshold 90); Sinornithosaurus sits exactly at 90 in English.
