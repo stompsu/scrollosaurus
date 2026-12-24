@@ -287,6 +287,23 @@
     "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAA0AA4BaJaQAAuQ5I7VlRAD++LGcV382+UeQ3VsSh5IIns0OPEVQaP1E8YByRX3tAAAA",
     "fetched": "2026-11-22"
   },
+  "File:BuitreraptorROM.JPG": {
+    "author": "Eduard Solà",
+    "license": "CC BY-SA 3.0",
+    "licenseFamily": "cc-by-sa",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BuitreraptorROM.JPG",
+    "width": 1280,
+    "height": 690,
+    "widths": [
+      320,
+      640,
+      1280
+    ],
+    "basename": "images/221fcc195fed",
+    "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAQAgCdASoQAAkAA4BaJYgCdAERHZcKvJ3gAP70nQaiyMjUTYSnxlzmFJ2HPif6OP51Ob/z1W9OxIAA",
+    "fetched": "2026-12-24"
+  },
   "File:CCM Suchomimus 2018.jpg": {
     "author": "Zissoudisctrucker",
     "license": "CC BY-SA 4.0",
@@ -491,6 +508,23 @@
     "placeholder": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAsAA4BaJbACdAEOiG1L30AA/vMiHa9M+iYPa7JZ+9uLVwRhqTJ/EWWkbVMJv/QeR+BIAAA=",
     "fetched": "2026-11-22"
   },
+  "File:Confuciusornis snctus - Liaoning - Naturhistorisches Museum Bern.jpg": {
+    "author": "DagdaMor",
+    "license": "CC BY 4.0",
+    "licenseFamily": "cc-by",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Confuciusornis_snctus_-_Liaoning_-_Naturhistorisches_Museum_Bern.jpg",
+    "width": 1280,
+    "height": 976,
+    "widths": [
+      320,
+      640,
+      1280
+    ],
+    "basename": "images/615223e8c7c8",
+    "placeholder": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAAAwAgCdASoQAAwAA4BaJYwCdADwZlUBP1FoAAD+QJcKbIgesJI5Jebj3VGUV4TLEeSZbg7pYAAAAA==",
+    "fetched": "2026-12-24"
+  },
   "File:Corythosaurus intermedius ROM.jpg": {
     "author": "IJReid",
     "license": "CC BY 4.0",
@@ -558,6 +592,23 @@
     "basename": "images/3e918d1bdeac",
     "placeholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAsAA4BaJQBOgCP6gTwp5AAA/uzbq3GzX30X6OvHA5KE1/nrD8/1QYIsk1eFaBkxUWqBkrw8e9S8jFAAAA==",
     "fetched": "2026-11-22"
+  },
+  "File:Diamantinasaurus reconstruction. 2021.jpg": {
+    "author": "Mario Lanzas",
+    "license": "CC BY-SA 4.0",
+    "licenseFamily": "cc-by-sa",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diamantinasaurus_reconstruction._2021.jpg",
+    "width": 1239,
+    "height": 756,
+    "widths": [
+      320,
+      640,
+      1239
+    ],
+    "basename": "images/603cfc179d29",
+    "placeholder": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAADQAQCdASoQAAoAA4BaJZwAAubeKuH6AAD+qYrgQeU9UwrCrvLHigAA",
+    "fetched": "2026-12-24"
   },
   "File:Dicraeosaurus MfN 2018 1.jpg": {
     "author": "Etemenanki3",
@@ -1325,6 +1376,23 @@
     "placeholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAwAA4BaJaACdAEekOZR25AAAP7ZRzfuFqHbZViEmLPL+yVG6+Ez5AePW3tQiS0uMKkOeMeLkL3UUAA=",
     "fetched": "2026-11-22"
   },
+  "File:Megaraptor whole body skeleton.jpg": {
+    "author": "ケケケノケ",
+    "license": "CC0",
+    "licenseFamily": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Megaraptor_whole_body_skeleton.jpg",
+    "width": 1280,
+    "height": 960,
+    "widths": [
+      320,
+      640,
+      1280
+    ],
+    "basename": "images/e6d92fc73dcc",
+    "placeholder": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQAAwAA4BaJaQAAgSK6jxMAAD+wGRm8xlZ8EohOUwWGKkKfgjG8MY6ncAAAA==",
+    "fetched": "2026-12-24"
+  },
   "File:Mei long holotype (cropped).jpg": {
     "author": "纳瓦拉的亨利",
     "license": "CC BY-SA 4.0",
@@ -1665,6 +1733,23 @@
     "basename": "images/74558e9f5a1b",
     "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAoAA4BaJZwAAui9/+hYAAD+6zZXiJFdieBq1EZKIPVsZGNrAjjSqkYKBy72GkOcIAAA",
     "fetched": "2026-11-22"
+  },
+  "File:Sauropelta armor.jpg": {
+    "author": "Christophe Hendrickx",
+    "license": "CC BY-SA 3.0",
+    "licenseFamily": "cc-by-sa",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sauropelta_armor.jpg",
+    "width": 1280,
+    "height": 960,
+    "widths": [
+      320,
+      640,
+      1280
+    ],
+    "basename": "images/1f7bce98ca14",
+    "placeholder": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACwAQCdASoQAAwAA4BaJYgAAbflbK4AAP5baI66xAOjZ+mxsGOacy0lCM+UGpSDH/pOICgEAAA=",
+    "fetched": "2026-12-24"
   },
   "File:Shuvuuia.jpg": {
     "author": "FunkMonk",

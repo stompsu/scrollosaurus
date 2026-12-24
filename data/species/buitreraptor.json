@@ -1,0 +1,276 @@
+{
+  "slug": "buitreraptor",
+  "scientificName": "Buitreraptor gonzalezorum",
+  "genus": "Buitreraptor",
+  "nameMeaning": {
+    "text": {
+      "en": "vulture roost plunderer",
+      "pl": "grabieżca z siedliska sępów"
+    },
+    "sourceIds": ["nhm-buitreraptor"]
+  },
+  "group": "maniraptora",
+  "groupSourceIds": [
+    "gianechini-2018",
+    "porfiri-2024",
+    "agnolin-novas-2011",
+    "novas-2021",
+    "lo-coco-2025"
+  ],
+  "isDinosaur": true,
+  "taxonomy": {
+    "status": "valid"
+  },
+  "diet": {
+    "value": "carnivore",
+    "confidence": "probable",
+    "sourceIds": ["nhm-buitreraptor", "field-museum-2005", "gianechini-2020", "porfiri-2024"],
+    "note": {
+      "en": "Listed as carnivorous by the NHM. None of the sources read for this record reports stomach contents. Some studies suggested that unenlagiines, the group Buitreraptor belongs to, ate fish (reviewed by Porfiri et al. 2024). Gianechini et al. (2020) concluded from their legs and feet that they were probably good runners that may have caught small, elusive prey.",
+      "pl": "NHM podaje, że był mięsożerny. Żadne ze źródeł przeczytanych na potrzeby tego wpisu nie informuje o zawartości żołądka. Niektóre badania sugerowały, że unenlaginy, czyli grupa, do której należy Buitreraptor, jadły ryby (przegląd w: Porfiri i in. 2024). Gianechini i in. (2020) na podstawie budowy nóg i stóp uznali, że były to prawdopodobnie dobrzy biegacze, którzy mogli chwytać małą, zwinną zdobycz."
+    }
+  },
+  "timeRange": {
+    "startMa": 111.4,
+    "startUncertaintyMa": 1.1,
+    "endMa": 106.8,
+    "endUncertaintyMa": 2.2,
+    "sourceIds": ["maniel-2026", "pbdb-buitreraptor-occs", "gianechini-2018", "nhm-buitreraptor"],
+    "note": {
+      "en": "A bracket for the rock layers, not for the animal itself: U-Pb ages of volcanic ash beds in the Candeleros Formation (111.4 Ma) and in the Huincul Formation above it (106.8 Ma), from Maniel et al. (2026). PBDB also places the fossils in the Albian (113.2–110.1 Ma). Older sources give younger, Late Cretaceous ages: about 95–92 Ma for La Buitrera (cited in Gianechini et al. 2018) and 99–90 Ma (NHM).",
+      "pl": "To przedział dla warstw skalnych, a nie dla samego zwierzęcia: wiek U-Pb warstw popiołu wulkanicznego z formacji Candeleros (111,4 mln lat temu) i z leżącej nad nią formacji Huincul (106,8 mln lat temu) według Maniela i in. (2026). PBDB również umieszcza skamieniałości w albie (113,2–110,1 mln lat temu). Starsze źródła podają młodszy, późnokredowy wiek: około 95–92 mln lat temu dla La Buitrera (cytowane w: Gianechini i in. 2018) i 99–90 mln lat temu (NHM)."
+    }
+  },
+  "periods": ["cretaceous"],
+  "size": {
+    "lengthM": {
+      "value": [1.3, 1.3],
+      "sourceIds": ["nhm-buitreraptor"],
+      "note": {
+        "en": "Single museum figure (NHM Dino Directory); the page does not say how it was estimated.",
+        "pl": "Pojedyncza wartość muzealna (NHM Dino Directory); strona nie podaje, jak ją oszacowano."
+      }
+    },
+    "massKg": {
+      "value": [3.3, 3.3],
+      "sourceIds": ["benson-2014", "gianechini-2018"],
+      "note": {
+        "en": "Estimate of Benson et al. (2014), from the thickness of the thigh bone of specimen MPCA 245. That animal was not fully grown (Gianechini et al. 2018), so adults were probably heavier.",
+        "pl": "Oszacowanie Bensona i in. (2014) na podstawie grubości kości udowej okazu MPCA 245. Zwierzę to nie było w pełni wyrośnięte (Gianechini i in. 2018), więc dorosłe osobniki były prawdopodobnie cięższe."
+      }
+    }
+  },
+  "locations": [
+    {
+      "continent": "south-america",
+      "countryCode": "AR",
+      "formation": "Candeleros",
+      "sourceIds": ["gianechini-2018", "pbdb-buitreraptor-occs"]
+    }
+  ],
+  "discovery": {
+    "describedBy": "Makovicky, Apesteguía & Agnolín",
+    "year": 2005,
+    "note": {
+      "en": "The original skeleton, from the La Buitrera fossil area in Río Negro Province, was excavated in 2004.",
+      "pl": "Pierwotny szkielet, pochodzący z obszaru La Buitrera w prowincji Río Negro, wydobyto w 2004 roku."
+    },
+    "sourceIds": ["makovicky-2005", "gianechini-2018", "field-museum-2005"]
+  },
+  "summary": {
+    "text": {
+      "en": "Buitreraptor was a small hunter from Patagonia, Argentina. It was about 1.3 metres long, with a long, slender snout and many small teeth that had no saw-like edges. Its long legs suggest it was a fast runner that may have chased small, quick prey. New dating of its rock formation suggests an age of about 110 million years, older than long thought. Scientists disagree about whether it belongs with the dromaeosaurids, the family of Velociraptor, or closer to birds.",
+      "pl": "Buitreraptor był małym drapieżnikiem z argentyńskiej Patagonii. Miał około 1,3 metra długości, długi, smukły pysk i wiele drobnych zębów bez piłkowanych krawędzi. Długie nogi sugerują, że był szybkim biegaczem, który mógł ścigać małą, zwinną zdobycz. Nowe datowanie formacji skalnej, z której pochodzi, wskazuje na wiek około 110 milionów lat, czyli większy, niż długo sądzono. Naukowcy nie są zgodni, czy należy do dromeozaurów, rodziny Velociraptor, czy też stoi bliżej ptaków."
+    },
+    "sourceIds": [
+      "nhm-buitreraptor",
+      "field-museum-2005",
+      "gianechini-2011",
+      "gianechini-2020",
+      "maniel-2026",
+      "gianechini-2018",
+      "agnolin-novas-2011",
+      "novas-2021",
+      "lo-coco-2025"
+    ]
+  },
+  "funFacts": [
+    {
+      "text": {
+        "en": "Growth marks inside its bones show that the first Buitreraptor skeleton belonged to an animal at least in its fourth year of life. It was not yet fully grown.",
+        "pl": "Ślady wzrostu wewnątrz kości pokazują, że pierwszy szkielet Buitreraptor należał do zwierzęcia, które było co najmniej w czwartym roku życia. Nie było jeszcze w pełni wyrośnięte."
+      },
+      "sourceIds": ["gianechini-2018"]
+    },
+    {
+      "text": {
+        "en": "Buitreraptor had enormous hands for its size: each one was about 17% longer than its thigh bone.",
+        "pl": "Buitreraptor miał ogromne dłonie jak na swoje rozmiary: każda była o około 17% dłuższa od kości udowej."
+      },
+      "sourceIds": ["gianechini-2018"]
+    }
+  ],
+  "famous": false,
+  "images": [
+    {
+      "commonsFile": "File:BuitreraptorROM.JPG",
+      "kind": "skeleton-mount",
+      "alt": {
+        "en": "Mounted skeleton of Buitreraptor in side view, with a long narrow snout, slender legs and a long tail.",
+        "pl": "Zmontowany szkielet Buitreraptor widziany z boku: długi, wąski pysk, smukłe nogi i długi ogon."
+      },
+      "note": {
+        "en": "On display at the Royal Ontario Museum in Toronto. The bones behind it belong to other animals.",
+        "pl": "Eksponat w Royal Ontario Museum w Toronto. Kości w tle należą do innych zwierząt."
+      }
+    }
+  ],
+  "uncertain": [
+    {
+      "field": "group",
+      "note": {
+        "en": "Buitreraptor is an unenlagiine. Gianechini et al. (2018) and Porfiri et al. (2024) place this group inside Dromaeosauridae, the most common view. Agnolín & Novas (2011) and Novas et al. (2021) place it on the line leading to birds, and Lo Coco et al. (2025) treat it as a separate family, closer to birds than Velociraptor-like dromaeosaurids are. We use the broader group Maniraptora, which fits all of these views.",
+        "pl": "Buitreraptor należy do unenlaginów. Gianechini i in. (2018) oraz Porfiri i in. (2024) umieszczają tę grupę w obrębie Dromaeosauridae, co jest najczęstszym poglądem. Agnolín i Novas (2011) oraz Novas i in. (2021) umieszczają ją na linii prowadzącej do ptaków, a Lo Coco i in. (2025) traktują ją jako odrębną rodzinę, bliższą ptakom niż dromeozaury podobne do Velociraptor. Używamy szerszej grupy Maniraptora, zgodnej ze wszystkimi tymi poglądami."
+      }
+    },
+    {
+      "field": "timeRange",
+      "note": {
+        "en": "The Albian dates come from a single 2026 study, which we could read only as an abstract, and we could not confirm that ash from La Buitrera itself was dated. Earlier studies placed the formation in the Cenomanian (early Late Cretaceous).",
+        "pl": "Daty albskie pochodzą z jednego badania z 2026 roku, które mogliśmy przeczytać tylko w formie streszczenia, i nie udało się potwierdzić, że datowano popiół z samej La Buitrera. Wcześniejsze badania zaliczały formację do cenomanu (początek późnej kredy)."
+      }
+    },
+    {
+      "field": "size.massKg",
+      "note": {
+        "en": "A single estimate, from an animal that was not fully grown.",
+        "pl": "Pojedyncze oszacowanie, oparte na zwierzęciu, które nie było w pełni wyrośnięte."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "makovicky-2005",
+      "title": "The earliest dromaeosaurid theropod from South America",
+      "authors": "Makovicky P.J., Apesteguía S., Agnolín F.L.",
+      "year": 2005,
+      "publisher": "Nature 437: 1007-1011",
+      "doi": "10.1038/nature03996",
+      "url": "https://doi.org/10.1038/nature03996",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "gianechini-2011",
+      "title": "The Teeth of the Unenlagiine Theropod Buitreraptor from the Cretaceous of Patagonia, Argentina, and the Unusual Dentition of the Gondwanan Dromaeosaurids",
+      "authors": "Gianechini F.A., Makovicky P.J., Apesteguía S.",
+      "year": 2011,
+      "publisher": "Acta Palaeontologica Polonica 56(2): 279-290",
+      "doi": "10.4202/app.2009.0127",
+      "url": "https://doi.org/10.4202/app.2009.0127",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "agnolin-novas-2011",
+      "title": "Unenlagiid theropods: are they members of the Dromaeosauridae (Theropoda, Maniraptora)?",
+      "authors": "Agnolín F.L., Novas F.E.",
+      "year": 2011,
+      "publisher": "Anais da Academia Brasileira de Ciências 83(1): 117-162",
+      "doi": "10.1590/s0001-37652011000100008",
+      "url": "https://doi.org/10.1590/s0001-37652011000100008",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "gianechini-2018",
+      "title": "Postcranial skeletal anatomy of the holotype and referred specimens of Buitreraptor gonzalezorum Makovicky, Apesteguía and Agnolín 2005 (Theropoda, Dromaeosauridae), from the Late Cretaceous of Patagonia",
+      "authors": "Gianechini F.A., Makovicky P.J., Apesteguía S., Cerda I.",
+      "year": 2018,
+      "publisher": "PeerJ 6: e4558",
+      "doi": "10.7717/peerj.4558",
+      "url": "https://doi.org/10.7717/peerj.4558",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "gianechini-2020",
+      "title": "Differential locomotor and predatory strategies of Gondwanan and derived Laurasian dromaeosaurids (Dinosauria, Theropoda, Paraves): Inferences from morphometric and comparative anatomical studies",
+      "authors": "Gianechini F.A., Ercoli M.D., Díaz-Martínez I.",
+      "year": 2020,
+      "publisher": "Journal of Anatomy 236(5): 772-797",
+      "doi": "10.1111/joa.13153",
+      "url": "https://doi.org/10.1111/joa.13153",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "novas-2021",
+      "title": "Osteology of Unenlagia comahuensis (Theropoda, Paraves, Unenlagiidae) from the Late Cretaceous of Patagonia",
+      "authors": "Novas F.E., Agnolín F.L., Motta M.J., Brissón Egli F.",
+      "year": 2021,
+      "publisher": "The Anatomical Record 304(12): 2741-2788",
+      "doi": "10.1002/ar.24641",
+      "url": "https://doi.org/10.1002/ar.24641",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "porfiri-2024",
+      "title": "Diuqin lechiguanae gen. et sp. nov., a new unenlagiine (Theropoda: Paraves) from the Bajo de la Carpa Formation (Neuquén Group, Upper Cretaceous) of Neuquén Province, Patagonia, Argentina",
+      "authors": "Porfiri J.D., Baiano M.A., Dos Santos D.D., Gianechini F.A., Pittman M., Lamanna M.C.",
+      "year": 2024,
+      "publisher": "BMC Ecology and Evolution 24: 77",
+      "doi": "10.1186/s12862-024-02247-w",
+      "url": "https://doi.org/10.1186/s12862-024-02247-w",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "lo-coco-2025",
+      "title": "Reconstruction of pectoral musculature in non-avialan paravians and basal birds: implications in the acquisition of flapping flight",
+      "authors": "Lo Coco G.E., Motta M.J., Agnolín F.L., Novas F.E.",
+      "year": 2025,
+      "publisher": "BMC Ecology and Evolution 25: 113",
+      "doi": "10.1186/s12862-025-02454-z",
+      "url": "https://doi.org/10.1186/s12862-025-02454-z",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "maniel-2026",
+      "title": "Albian zircon U-Pb crystallization ages from tuff beds in the Candeleros and Huincul formations, Neuquén Basin, Argentina",
+      "authors": "Maniel I.J., Almeida R., Kimbrough D.L., de la Puente G.S., Garrido A.C., Bellardini F., Mahoney J.B.",
+      "year": 2026,
+      "publisher": "Gondwana Research 159: 193-204",
+      "doi": "10.1016/j.gr.2026.06.020",
+      "url": "https://doi.org/10.1016/j.gr.2026.06.020",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "field-museum-2005",
+      "title": "Newly discovered birdlike dinosaur is oldest raptor ever found in South America",
+      "year": 2005,
+      "publisher": "Field Museum, via EurekAlert!",
+      "url": "https://www.eurekalert.org/news-releases/636616",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "nhm-buitreraptor",
+      "title": "Buitreraptor | Dino Directory",
+      "publisher": "Natural History Museum, London",
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/buitreraptor.html",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-buitreraptor-occs",
+      "title": "Buitreraptor occurrences (taxon 68202)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Buitreraptor&show=strat,loc,ref",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "benson-2014",
+      "title": "Rates of dinosaur body mass evolution indicate 170 million years of sustained ecological innovation on the avian stem lineage",
+      "authors": "Benson, R. B. J.; Campione, N. E.; Carrano, M. T.; Mannion, P. D.; Sullivan, C.; Upchurch, P.; Evans, D. C.",
+      "year": 2014,
+      "publisher": "PLOS Biology 12(5): e1001853",
+      "doi": "10.1371/journal.pbio.1001853",
+      "url": "https://doi.org/10.1371/journal.pbio.1001853",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "lastReviewed": "2026-12-24"
+}
