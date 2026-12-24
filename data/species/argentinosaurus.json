@@ -21,12 +21,12 @@
     "sourceIds": ["nhm", "pbdb-taxon"]
   },
   "timeRange": {
-    "startMa": 100.5,
-    "endMa": 89.8,
-    "sourceIds": ["garrido-2010", "pbdb-occs"],
+    "startMa": 110.1,
+    "endMa": 106.3,
+    "sourceIds": ["pbdb-occs", "maniel-2026", "garrido-2010", "nhm"],
     "note": {
-      "en": "Argentinosaurus comes from the Huincul Formation (PBDB), which Garrido 2010 tentatively dates to the late Cenomanian-Turonian; the Ma values are the ICS v2024/12 Cenomanian base and Turonian top, because the chart has no late-Cenomanian boundary. The original description gave Albian-Cenomanian, and PBDB still lists Middle Albian. NHM gives about 90 Ma.",
-      "pl": "Argentinosaurus pochodzi z formacji Huincul (PBDB), którą Garrido 2010 ostrożnie datuje na późny cenoman–turon; wartości w mln lat to dolna granica cenomanu i górna granica turonu według ICS v2024/12, ponieważ tabela nie wyznacza granicy późnego cenomanu. W pierwotnym opisie podano alb–cenoman, a PBDB nadal wymienia środkowy alb. NHM podaje około 90 mln lat temu."
+      "en": "Argentinosaurus comes from the Huincul Formation. The range is the Middle Albian age that PBDB gives for it. Maniel et al. (2026) support an Albian age: they dated volcanic ash in the formation to 106.8 ± 2.2 Ma. Garrido (2010) had tentatively placed the formation in the late Cenomanian–Turonian, millions of years later, and NHM still gives about 90 Ma.",
+      "pl": "Argentinosaurus pochodzi z formacji Huincul. Podany zakres to środkowy alb, na który PBDB datuje to znalezisko. Za wiekiem albskim przemawiają też wyniki Maniela i in. (2026), którzy datowali popiół wulkaniczny z tej formacji na 106,8 ± 2,2 mln lat temu. Garrido (2010) ostrożnie umieszczał formację w późnym cenomanie–turonie, czyli miliony lat później, a NHM nadal podaje około 90 mln lat temu."
     }
   },
   "periods": ["cretaceous"],
@@ -63,10 +63,10 @@
   },
   "summary": {
     "text": {
-      "en": "Argentinosaurus was a gigantic long-necked plant eater from Argentina, one of the largest land animals ever found. It lived in the Late Cretaceous, roughly 100 to 90 million years ago. It is known only from fragmentary bones, including vertebrae and a leg bone, so its size is hard to pin down: estimates range from about 60 to 90 tonnes and around 35 to 40 metres long.",
-      "pl": "Argentinosaurus był gigantycznym długoszyim roślinożercą z Argentyny, jednym z największych zwierząt lądowych, jakie kiedykolwiek znaleziono. Żył w późnej kredzie, mniej więcej 100–90 milionów lat temu. Znany jest tylko z fragmentarycznych kości, w tym kręgów i kości nogi, więc trudno ustalić jego rozmiary: szacunki wahają się od około 60 do 90 ton i od około 35 do 40 metrów długości."
+      "en": "Argentinosaurus was a gigantic long-necked plant eater from Argentina, one of the largest land animals ever found. It is thought to have lived about 110–106 million years ago; new dating of its rocks supports an age earlier than long thought. It is known only from fragmentary bones, including vertebrae and a leg bone, so its size is hard to pin down: estimates range from about 60 to 90 tonnes and around 35 to 40 metres long.",
+      "pl": "Argentinosaurus był gigantycznym długoszyim roślinożercą z Argentyny, jednym z największych zwierząt lądowych, jakie kiedykolwiek znaleziono. Przypuszcza się, że żył około 110–106 milionów lat temu; nowe datowanie skał, z których pochodzi, przemawia za wiekiem starszym, niż długo sądzono. Znany jest tylko z fragmentarycznych kości, w tym kręgów i kości nogi, więc trudno ustalić jego rozmiary: szacunki wahają się od około 60 do 90 ton i od około 35 do 40 metrów długości."
     },
-    "sourceIds": ["nhm", "garrido-2010", "sellers-2013", "mazzetta-2004", "benson-2014"]
+    "sourceIds": ["nhm", "maniel-2026", "sellers-2013", "mazzetta-2004", "benson-2014", "pbdb-occs"]
   },
   "funFacts": [
     {
@@ -106,8 +106,8 @@
     {
       "field": "timeRange",
       "note": {
-        "en": "The Huincul Formation's age is not well established (Garrido 2010); PBDB still lists Middle Albian, from the original description.",
-        "pl": "Wiek formacji Huincul nie jest dobrze ustalony (Garrido 2010); PBDB nadal wymienia środkowy alb, za pierwotnym opisem."
+        "en": "The formation's age is disputed. The 2026 study, which we could read only as an abstract, makes it Albian. An earlier study dated ash at the base of the formation to 88 ± 3 Ma, which would make it much younger, but Garrido (2010) warns that this ash was altered. We could not check how close any dated ash is to the Argentinosaurus find.",
+        "pl": "Wiek formacji jest sporny. Badanie z 2026 roku, które mogliśmy przeczytać tylko w formie streszczenia, wskazuje na alb. Wcześniejsze datowanie popiołu z podstawy formacji na 88 ± 3 mln lat temu znacznie by ją odmłodziło, ale Garrido (2010) ostrzega, że popiół ten był przeobrażony. Nie udało się sprawdzić, jak blisko znaleziska Argentinosaurus leży którykolwiek z datowanych popiołów."
       }
     }
   ],
@@ -181,7 +181,17 @@
       "publisher": "The Paleobiology Database",
       "url": "https://paleobiodb.org/data1.2/occs/list.txt?base_name=Argentinosaurus%20huinculensis&show=strat,loc",
       "accessed": "2026-11-20"
+    },
+    {
+      "id": "maniel-2026",
+      "title": "Albian zircon U-Pb crystallization ages from tuff beds in the Candeleros and Huincul formations, Neuquén Basin, Argentina",
+      "authors": "Maniel I.J., Almeida R., Kimbrough D.L., de la Puente G.S., Garrido A.C., Bellardini F., Mahoney J.B.",
+      "year": 2026,
+      "publisher": "Gondwana Research 159: 193-204",
+      "doi": "10.1016/j.gr.2026.06.020",
+      "url": "https://doi.org/10.1016/j.gr.2026.06.020",
+      "accessed": "2026-12-24"
     }
   ],
-  "lastReviewed": "2026-11-22"
+  "lastReviewed": "2026-12-24"
 }
