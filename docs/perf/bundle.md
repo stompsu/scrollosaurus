@@ -90,6 +90,11 @@ The entry is 199.7 kB on macOS (about 200.2 kB on CI) after five more species, 0
 The entry is 200.7 kB on macOS (about 201.1 kB on CI) after five more species, 0.2 kB each. Entry plus
 credits: 215.6 kB (limit 225 kB).
 
+## Species batch 8 measurement (122 species)
+
+The entry is 201.6 kB on macOS (about 202.1 kB on CI) after five more species, 0.2 kB each. Entry plus
+credits: 217.8 kB (limit 225 kB).
+
 ## Polish letters in their own font files
 
 Since the credits chunk, `/pl/species/tyrannosaurus/` had scored 88 in CI's Lighthouse run (gate 90), on
