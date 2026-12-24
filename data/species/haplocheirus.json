@@ -1,0 +1,262 @@
+{
+  "slug": "haplocheirus",
+  "scientificName": "Haplocheirus sollers",
+  "genus": "Haplocheirus",
+  "nameMeaning": {
+    "text": {
+      "en": "simple, skilful hand",
+      "pl": "prosta, zręczna dłoń"
+    },
+    "sourceIds": ["gwu-2010"]
+  },
+  "group": "coelurosauria",
+  "groupSourceIds": ["choiniere-2010", "meso-2025", "kubo-2023", "agnolin-2022", "pbdb-taxon"],
+  "isDinosaur": true,
+  "taxonomy": {
+    "status": "valid",
+    "note": {
+      "en": "Haplocheirus was described as the earliest-branching alvarezsauroid (Choiniere et al. 2010), and PBDB files it under Alvarezsauroidea. It lies outside the family Alvarezsauridae itself: Kubo et al. (2023) call it a non-alvarezsaurid alvarezsauroid. The data set has no Alvarezsauroidea group, so it is filed under Coelurosauria.",
+      "pl": "Haplocheirus został opisany jako najwcześniej odgałęziający się alwarezzauroid (Choiniere i in. 2010), a PBDB umieszcza go w Alvarezsauroidea. Nie należy do samej rodziny Alvarezsauridae: Kubo i in. (2023) nazywają go alwarezzauroidem spoza alwarezzaurydów. W zbiorze danych nie ma grupy Alvarezsauroidea, więc umieszczono go w Coelurosauria."
+    },
+    "sourceIds": ["choiniere-2010", "kubo-2023", "pbdb-taxon"]
+  },
+  "diet": {
+    "value": "uncertain",
+    "confidence": "debated",
+    "sourceIds": ["qin-2019", "bristol-2021", "kubo-2023", "pbdb-taxon"],
+    "note": {
+      "en": "We found no direct evidence, such as gut contents. Qin et al. (2019) note that Haplocheirus has been suggested to be an omnivore, unlike later alvarezsaurians, for which insect-eating has been proposed. A 2021 University of Bristol release says its teeth, flexible forelimbs and big eyes suggest a mixed diet. Its teeth were serrated (Kubo et al. 2023), and PBDB lists it as a carnivore.",
+      "pl": "Nie znaleźliśmy bezpośrednich dowodów, takich jak zawartość przewodu pokarmowego. Qin i in. (2019) odnotowują, że według wcześniejszych sugestii Haplocheirus był wszystkożerny, w odróżnieniu od późniejszych alwarezzaurów, którym przypisywano owadożerność. Komunikat Uniwersytetu Bristolskiego z 2021 roku podaje, że zęby, giętkie przednie kończyny i duże oczy sugerują dietę mieszaną. Zęby były ząbkowane (Kubo i in. 2023), a PBDB wymienia go jako mięsożercę."
+    }
+  },
+  "timeRange": {
+    "startMa": 161.5,
+    "endMa": 154.8,
+    "sourceIds": ["choiniere-2014", "qin-2019", "pbdb-occs"],
+    "note": {
+      "en": "Stage-based: Choiniere et al. (2014) and PBDB give an Oxfordian age, and the Ma values are the ICS v2024/12 Oxfordian boundaries. The true age is probably near the older end. Volcanic tuffs below and above the find are dated to 162.2 ± 0.2 and 159.7 ± 0.3 Ma (Choiniere et al. 2014). Qin et al. (2019), using the older calibration of the same tuffs (161.2 and 158.7 Ma), put the Haplocheirus bed at about 160.1 Ma.",
+      "pl": "Na podstawie piętra: Choiniere i in. (2014) oraz PBDB podają oksford, a wartości w mln lat to granice oksfordu według ICS v2024/12. Rzeczywisty wiek jest prawdopodobnie bliższy starszej granicy. Tufy wulkaniczne poniżej i powyżej znaleziska datowano na 162,2 ± 0,2 i 159,7 ± 0,3 mln lat temu (Choiniere i in. 2014). Qin i in. (2019), korzystając ze starszej kalibracji tych samych tufów (161,2 i 158,7 mln lat temu), szacują wiek warstwy z Haplocheirus na około 160,1 mln lat."
+    }
+  },
+  "periods": ["jurassic"],
+  "size": {
+    "lengthM": {
+      "value": [2.4, 3],
+      "sourceIds": ["meso-2025", "gwu-2010", "choiniere-2014"],
+      "note": {
+        "en": "Meso et al. (2025) give 2.41 m; the 2010 George Washington University release says about ten feet (3 m). Both figures concern the only known skeleton, which was not fully grown and lacks the end of the tail, so adults were probably longer.",
+        "pl": "Meso i in. (2025) podają 2,41 m; komunikat George Washington University z 2010 roku mówi o około dziesięciu stopach (3 m). Obie wartości dotyczą jedynego znanego szkieletu, który należał do niewyrośniętego osobnika i nie ma końca ogona, więc dorosłe osobniki były prawdopodobnie dłuższe."
+      }
+    },
+    "massKg": {
+      "value": [17, 19],
+      "sourceIds": ["meso-2025", "qin-2019"],
+      "note": {
+        "en": "Meso et al. (2025) give 16.96 kg, rounded here to 17 kg; Qin et al. (2019) estimate about 19 kg. The only known skeleton was not fully grown, so an adult was probably heavier.",
+        "pl": "Meso i in. (2025) podają 16,96 kg, tu zaokrąglone do 17 kg; Qin i in. (2019) szacują masę na około 19 kg. Jedyny znany szkielet należał do niewyrośniętego osobnika, więc dorosły osobnik był prawdopodobnie cięższy."
+      }
+    }
+  },
+  "locations": [
+    {
+      "continent": "asia",
+      "countryCode": "CN",
+      "formation": "Shishugou",
+      "sourceIds": ["pbdb-occs", "choiniere-2014", "qin-2019"]
+    }
+  ],
+  "discovery": {
+    "describedBy": "Choiniere, Xu, Clark, Forster, Guo & Han",
+    "year": 2010,
+    "note": {
+      "en": "Described from one nearly complete skeleton, collected in 2004 in Xinjiang, north-western China.",
+      "pl": "Opisany na podstawie jednego niemal kompletnego szkieletu, znalezionego w 2004 roku w Sinciangu w północno-zachodnich Chinach."
+    },
+    "sourceIds": ["choiniere-2010", "choiniere-2014", "gwu-2010"]
+  },
+  "summary": {
+    "text": {
+      "en": "Haplocheirus lived in what is now north-western China about 160 million years ago. It was described as an early alvarezsauroid, a relative of small, short-armed dinosaurs such as Shuvuuia, and pushed the group's known history back by 63 million years. Some researchers doubt that it belongs there. The only known skeleton, 2.4–3 metres long, comes from an animal that was not fully grown. Its eyes suggest that it saw very well in the dark.",
+      "pl": "Haplocheirus żył około 160 milionów lat temu na terenie dzisiejszych północno-zachodnich Chin. Opisano go jako wczesnego alwarezzauroida, krewnego małych dinozaurów o krótkich przednich kończynach, takich jak Shuvuuia, a jego odkrycie wydłużyło znaną historię tej grupy o 63 miliony lat. Część badaczy wątpi, czy do niej należy. Jedyny znany szkielet, długości 2,4–3 metrów, należał do niewyrośniętego osobnika. Jego oczy sugerują, że bardzo dobrze widział w ciemności."
+    },
+    "sourceIds": [
+      "choiniere-2010",
+      "choiniere-2014",
+      "qin-2019",
+      "meso-2025",
+      "gwu-2010",
+      "agnolin-2022",
+      "qin-2023",
+      "wits-2021"
+    ]
+  },
+  "funFacts": [
+    {
+      "text": {
+        "en": "Relative to its eyes, Haplocheirus had some of the largest pupils among the theropods studied. Researchers put the chance that it was active at night at more than 90%.",
+        "pl": "Haplocheirus miał jedne z największych źrenic w stosunku do wielkości oka wśród zbadanych teropodów. Badacze ocenili prawdopodobieństwo, że był aktywny nocą, na ponad 90%."
+      },
+      "sourceIds": ["wits-2021"]
+    },
+    {
+      "text": {
+        "en": "The skeleton was not alone in the rock: the skeleton of a relative of crocodiles was preserved around its neck bones.",
+        "pl": "Szkielet nie był w skale sam: wokół kości jego szyi zachował się szkielet krewnego krokodyli."
+      },
+      "sourceIds": ["choiniere-2014"]
+    }
+  ],
+  "famous": false,
+  "images": [
+    {
+      "commonsFile": "File:Haplocheirus.jpg",
+      "kind": "fossil",
+      "alt": {
+        "en": "Haplocheirus skeleton lying in a slab of rock, seen from the side.",
+        "pl": "Szkielet Haplocheirus leżący w płycie skalnej, widziany z boku."
+      }
+    }
+  ],
+  "uncertain": [
+    {
+      "field": "group",
+      "note": {
+        "en": "Agnolín et al. (2022) doubt that Haplocheirus is an alvarezsaur, noting skull features that recall ornithomimosaurs. A later analysis by Meso et al. (2025) still places it near the base of the alvarezsaurs. Coelurosauria holds under either view.",
+        "pl": "Agnolín i in. (2022) wątpią, czy Haplocheirus jest alwarezzaurem, i wskazują cechy czaszki przypominające ornitomimozaury. Późniejsza analiza Meso i in. (2025) nadal umieszcza go blisko podstawy drzewa alwarezzaurów. Przypisanie do Coelurosauria jest zgodne z oboma poglądami."
+      }
+    },
+    {
+      "field": "diet",
+      "note": {
+        "en": "Inferred from anatomy only; the sources disagree between a mixed diet and meat-eating.",
+        "pl": "Dieta wywnioskowana wyłącznie z anatomii; źródła są rozbieżne: dieta mieszana albo mięsożerność."
+      }
+    },
+    {
+      "field": "size.lengthM",
+      "note": {
+        "en": "The two figures differ by about 60 cm, the 3 m comes only from a press release, and the skeleton is not an adult.",
+        "pl": "Obie wartości różnią się o około 60 cm, 3 m pochodzi wyłącznie z komunikatu prasowego, a szkielet nie należał do dorosłego osobnika."
+      }
+    },
+    {
+      "field": "size.massKg",
+      "note": {
+        "en": "Both estimates are for an animal that was not fully grown; we could not verify an adult mass.",
+        "pl": "Oba szacunki dotyczą niewyrośniętego osobnika; nie udało nam się zweryfikować masy dorosłego zwierzęcia."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "choiniere-2010",
+      "title": "A basal alvarezsauroid theropod from the early Late Jurassic of Xinjiang, China",
+      "authors": "Choiniere, J. N.; Xu, X.; Clark, J. M.; Forster, C. A.; Guo, Y.; Han, F.",
+      "year": 2010,
+      "publisher": "Science 327(5965): 571-574",
+      "doi": "10.1126/science.1182143",
+      "url": "https://doi.org/10.1126/science.1182143",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "choiniere-2014",
+      "title": "Cranial Osteology of Haplocheirus sollers Choiniere et al., 2010 (Theropoda: Alvarezsauroidea)",
+      "authors": "Choiniere, J. N.; Clark, J. M.; Norell, M. A.; Xu, X.",
+      "year": 2014,
+      "publisher": "American Museum Novitates 3816: 1-44",
+      "doi": "10.1206/3816.1",
+      "url": "https://doi.org/10.1206/3816.1",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "qin-2019",
+      "title": "A new alvarezsaurian theropod from the Upper Jurassic Shishugou Formation of western China",
+      "authors": "Qin, Z.; Clark, J.; Choiniere, J.; Xu, X.",
+      "year": 2019,
+      "publisher": "Scientific Reports 9: 11727",
+      "doi": "10.1038/s41598-019-48148-7",
+      "url": "https://doi.org/10.1038/s41598-019-48148-7",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "meso-2025",
+      "title": "Body size and evolutionary rate analyses reveal complex evolutionary history of Alvarezsauria",
+      "authors": "Meso, J. G.; Pol, D.; Chiappe, L.; Qin, Z.; Díaz-Martínez, I.; Gianechini, F.; Apesteguía, S.; Makovicky, P. J.; Pittman, M.",
+      "year": 2025,
+      "publisher": "Cladistics 41(1): 135-155",
+      "doi": "10.1111/cla.12600",
+      "url": "https://doi.org/10.1111/cla.12600",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "kubo-2023",
+      "title": "A new alvarezsaurid dinosaur (Theropoda, Alvarezsauria) from the Upper Cretaceous Baruungoyot Formation of Mongolia provides insights for bird-like sleeping behavior in non-avian dinosaurs",
+      "authors": "Kubo, K.; Kobayashi, Y.; Chinzorig, T.; Tsogtbaatar, K.",
+      "year": 2023,
+      "publisher": "PLOS ONE 18(11): e0293801",
+      "doi": "10.1371/journal.pone.0293801",
+      "url": "https://doi.org/10.1371/journal.pone.0293801",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "agnolin-2022",
+      "title": "Alvarezsaurid osteology: new data on cranial anatomy",
+      "authors": "Agnolín, F. L.; Lu, J.-C.; Kundrát, M.; Xu, L.",
+      "year": 2022,
+      "publisher": "Historical Biology 34(3): 443-452 (online 2021)",
+      "doi": "10.1080/08912963.2021.1929203",
+      "url": "https://doi.org/10.1080/08912963.2021.1929203",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "qin-2023",
+      "title": "Functional space analyses reveal the function and evolution of the most bizarre theropod manual unguals",
+      "authors": "Qin, Z.; Liao, C.-C.; Benton, M. J.; Rayfield, E. J.",
+      "year": 2023,
+      "publisher": "Communications Biology 6: 181",
+      "doi": "10.1038/s42003-023-04552-4",
+      "url": "https://doi.org/10.1038/s42003-023-04552-4",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "wits-2021",
+      "title": "Nocturnal dinosaurs: Night vision and superb hearing suggest moonlight predator",
+      "authors": "Schmitz, L.; Choiniere, J.; Benson, R.",
+      "year": 2021,
+      "publisher": "University of the Witwatersrand, Johannesburg",
+      "url": "https://www.wits.ac.za/news/latest-news/opinion/2021/2021-05/nocturnal-dinosaurs-night-vision-and-superb-hearing-suggest-moonlight-predator.html",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "bristol-2021",
+      "title": "Sharp size reduction in dinosaurs that changed diet to termites",
+      "year": 2021,
+      "publisher": "University of Bristol",
+      "url": "https://www.bristol.ac.uk/news/2021/july/termite-eating-dinosaurs.html",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "gwu-2010",
+      "title": "GW research team's dinosaur discovery helps solve piece of evolutionary puzzle",
+      "year": 2010,
+      "publisher": "George Washington University, via EurekAlert!",
+      "url": "https://www.eurekalert.org/news-releases/648411",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-taxon",
+      "title": "Haplocheirus (taxon 162352)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Haplocheirus&show=attr,app,parent,class,ecospace",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-occs",
+      "title": "Occurrences of Haplocheirus (stratigraphy and location)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Haplocheirus&show=strat,loc",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "lastReviewed": "2026-12-24"
+}

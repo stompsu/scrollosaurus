@@ -202,6 +202,23 @@
     "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAwAA4BaJZQAAu1/hOXmeoAA/vnFT4QQVJhsIsQ3Sui05PUrTaeD5zf+xNarbHRvwUAA",
     "fetched": "2026-11-22"
   },
+  "File:Barapasaurus TD.png": {
+    "author": "TotalDino",
+    "license": "CC BY-SA 4.0",
+    "licenseFamily": "cc-by-sa",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barapasaurus_TD.png",
+    "width": 1280,
+    "height": 549,
+    "widths": [
+      320,
+      640,
+      1280
+    ],
+    "basename": "images/526e543d3ee4",
+    "placeholder": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAQCdASoQAAcAA4BaJZQAAu19wEnGv8AA/vV5si/TBSzXIxihn4OaYDeLgAAA",
+    "fetched": "2026-12-24"
+  },
   "File:Baryonyx NHM.jpg": {
     "author": "Ripton Scott from Wimbledon, United Kingdom",
     "license": "CC BY-SA 2.0",
@@ -542,6 +559,23 @@
     "placeholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAsAA4BaJQBOgCP6gTwp5AAA/uzbq3GzX30X6OvHA5KE1/nrD8/1QYIsk1eFaBkxUWqBkrw8e9S8jFAAAA==",
     "fetched": "2026-11-22"
   },
+  "File:Dicraeosaurus MfN 2018 1.jpg": {
+    "author": "Etemenanki3",
+    "license": "CC BY-SA 4.0",
+    "licenseFamily": "cc-by-sa",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dicraeosaurus_MfN_2018_1.jpg",
+    "width": 1280,
+    "height": 977,
+    "widths": [
+      320,
+      640,
+      1280
+    ],
+    "basename": "images/eed339ce6ddd",
+    "placeholder": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADwAQCdASoQAAwAA4BaJZQCdACqkNHhmAAA/eNEesl/hPFcom/X5Zjp0STi6pGKs07WVcfEAAA=",
+    "fetched": "2026-12-24"
+  },
   "File:Dilophosaurus 2020.jpg": {
     "author": "Petr Menshikov",
     "license": "CC BY-SA 4.0",
@@ -763,6 +797,23 @@
     "placeholder": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAACwAQCdASoQAAUAA4BaJaQAAp0YR5MAAP709BMKQpXMT4NNhV+AAAAA",
     "fetched": "2026-11-22"
   },
+  "File:Falcarius salt lake city.jpg": {
+    "author": "Jens Lallensack",
+    "license": "CC BY-SA 4.0",
+    "licenseFamily": "cc-by-sa",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Falcarius_salt_lake_city.jpg",
+    "width": 1280,
+    "height": 853,
+    "widths": [
+      320,
+      640,
+      1280
+    ],
+    "basename": "images/3ec6bd2b3aef",
+    "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAsAA4BaJQBOgBslhcvIAAD+0eUqlrTO67j/h2ppRfwMs21XcqyRm8JwGforfQD2AAAA",
+    "fetched": "2026-12-24"
+  },
   "File:Gallimimus 0495.JPG": {
     "author": "Conty",
     "license": "CC BY 3.0",
@@ -830,6 +881,23 @@
     "basename": "images/e2e52045e817",
     "placeholder": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACQAQCdASoQAA0AA4BaJYwAApxjd0wA/vaT2fUMjgnDvp5kV7E6D6rt/zpAM67XOfRFYdPi8DwAAA==",
     "fetched": "2026-11-22"
+  },
+  "File:Haplocheirus.jpg": {
+    "author": "ssr ist4u from Ibaraki, Japan",
+    "license": "CC BY-SA 2.0",
+    "licenseFamily": "cc-by-sa",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haplocheirus.jpg",
+    "width": 1280,
+    "height": 465,
+    "widths": [
+      320,
+      640,
+      1280
+    ],
+    "basename": "images/3e93aaccb7de",
+    "placeholder": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACwAQCdASoQAAYAA4BaJQBOgBZNgQeAAP6qGsuA37ws+zLCnlCI+ggjOt+KYwZMr5wyc4YQAAA=",
+    "fetched": "2026-12-24"
   },
   "File:Hatzegopteryx.png": {
     "author": "Mark Witton",
@@ -1051,6 +1119,23 @@
     "basename": "images/6690d98dd527",
     "placeholder": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAQCdASoQAAwAA4BaJYwCdAEOxPyF8wAA/pgiuheyybICvgFBSmtBtP6ZnCsD0AA=",
     "fetched": "2026-11-22"
+  },
+  "File:Lesothosaurus diagnosticus skull 5.JPG": {
+    "author": "Ghedoghedo",
+    "license": "CC BY-SA 4.0",
+    "licenseFamily": "cc-by-sa",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lesothosaurus_diagnosticus_skull_5.JPG",
+    "width": 1280,
+    "height": 1089,
+    "widths": [
+      320,
+      640,
+      1280
+    ],
+    "basename": "images/4543539d7091",
+    "placeholder": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQAA4AA4BaJQBOgB4l9E1MAAD+QBq9qHM54VbZu7pAB1v2MQha2p/UNIAAAA==",
+    "fetched": "2026-12-24"
   },
   "File:Life reconstruction of Magyarosaurus dacus.jpg": {
     "author": "Anonymous Dinonerd",

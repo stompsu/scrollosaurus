@@ -1,0 +1,313 @@
+{
+  "slug": "lesothosaurus",
+  "scientificName": "Lesothosaurus diagnosticus",
+  "genus": "Lesothosaurus",
+  "nameMeaning": {
+    "text": {
+      "en": "Lesotho lizard",
+      "pl": "jaszczur z Lesotho"
+    },
+    "sourceIds": ["nhm", "nhm-news-2022"]
+  },
+  "group": "ornithischia",
+  "groupSourceIds": ["nhm", "baron-2017", "boyd-2015", "yao-2025", "pbdb-taxon"],
+  "isDinosaur": true,
+  "taxonomy": {
+    "status": "valid",
+    "note": {
+      "en": "Baron et al. (2017) conclude that Stormbergia dangershoeki, a larger dinosaur from the same rocks, is almost certainly the same animal, and that the differences probably reflect growth. PBDB follows this. Sciscio et al. (2017) note that an earlier study rejected the idea.",
+      "pl": "Baron i in. (2017) stwierdzają, że Stormbergia dangershoeki, większy dinozaur z tych samych skał, to niemal na pewno to samo zwierzę, a różnice wynikają prawdopodobnie ze wzrostu. PBDB przyjmuje to stanowisko. Sciscio i in. (2017) odnotowują, że we wcześniejszej pracy odrzucono ten pogląd."
+    },
+    "sourceIds": ["baron-2017", "barrett-2016", "sciscio-2017", "pbdb-taxon"]
+  },
+  "diet": {
+    "value": "omnivore",
+    "confidence": "debated",
+    "sourceIds": ["sciscio-2017", "nhm-press-2022", "nhm", "pbdb-ecospace"],
+    "note": {
+      "en": "Sciscio et al. (2017) found little tooth wear and suggest that it was a facultative omnivore, eating what each season offered; they note that an earlier study proposed only soft, nutritious plant parts. A 2022 NHM press release calls it an omnivore, while the NHM Dino Directory and PBDB list it as a herbivore.",
+      "pl": "Sciscio i in. (2017) stwierdzili niewielkie starcie zębów i sugerują, że był fakultatywnym wszystkożercą, jedzącym to, co było dostępne w danej porze roku; odnotowują, że we wcześniejszej pracy proponowano wyłącznie miękkie, pożywne części roślin. Komunikat prasowy NHM z 2022 roku nazywa go wszystkożercą, a Dino Directory muzeum NHM i PBDB podają, że był roślinożercą."
+    }
+  },
+  "timeRange": {
+    "startMa": 201.4,
+    "endMa": 192.9,
+    "sourceIds": ["bordy-2020", "pbdb-occs", "nhm"],
+    "note": {
+      "en": "Stage-based: Bordy et al. (2020) date the upper Elliot Formation to the Hettangian–Sinemurian, and PBDB dates all records to the same interval. The Ma values are ICS v2024/12 stage boundaries. The NHM Dino Directory gives 213–200 Ma, which would lie mostly in the Triassic, and is not used.",
+      "pl": "Na podstawie pięter: Bordy i in. (2020) datują górną część formacji Elliot na hettang–synemur, a PBDB datuje wszystkie rekordy na ten sam przedział. Wartości w mln lat to granice pięter według ICS v2024/12. Dino Directory muzeum NHM podaje 213–200 mln lat temu, co przypadałoby głównie na trias, więc tej wartości nie użyto."
+    }
+  },
+  "periods": ["jurassic"],
+  "size": {
+    "lengthM": {
+      "value": [1, 2],
+      "sourceIds": ["nhm", "nhm-news-2022", "baron-blog-2016", "baron-2017"],
+      "note": {
+        "en": "Rounded figures: 1 m in the NHM Dino Directory, around 2 m in a 2022 NHM article, and around 1–2 m in a 2016 popular article by Matt Baron, first author of Baron et al. (2017). None says how it was measured.",
+        "pl": "Wartości zaokrąglone: 1 m w Dino Directory muzeum NHM, około 2 m w artykule NHM z 2022 roku i około 1–2 m w popularnonaukowym artykule z 2016 roku, który napisał Matt Baron, pierwszy autor pracy Baron i in. (2017). Żadne źródło nie podaje sposobu pomiaru."
+      }
+    },
+    "massKg": {
+      "value": [5, 10],
+      "sourceIds": ["pontzer-2009", "nhm", "porro-2015", "barrett-2016"],
+      "note": {
+        "en": "Pontzer et al. (2009) estimate 5 kg from a digital body model based on specimen NHMUK RU B17; the NHM Dino Directory gives 10 kg for a 1 m animal. Larger individuals are known (Barrett et al. 2016), so big adults were probably heavier.",
+        "pl": "Pontzer i in. (2009) szacują masę na 5 kg na podstawie cyfrowego modelu ciała opartego na okazie NHMUK RU B17; Dino Directory muzeum NHM podaje 10 kg dla zwierzęcia o długości 1 m. Znane są większe osobniki (Barrett i in. 2016), więc duże dorosłe były prawdopodobnie cięższe."
+      }
+    }
+  },
+  "locations": [
+    {
+      "continent": "africa",
+      "countryCode": "LS",
+      "formation": "Elliot",
+      "sourceIds": ["pbdb-occs", "sciscio-2017"]
+    },
+    {
+      "continent": "africa",
+      "countryCode": "ZA",
+      "formation": "Elliot",
+      "sourceIds": ["pbdb-occs", "barrett-2016", "sciscio-2017"]
+    }
+  ],
+  "discovery": {
+    "describedBy": "Galton",
+    "year": 1978,
+    "note": {
+      "en": "Galton based the name on two skulls from Lesotho that Thulborn had described in 1970 as Fabrosaurus australis.",
+      "pl": "Galton oparł nazwę na dwóch czaszkach z Lesotho, które Thulborn opisał w 1970 roku jako Fabrosaurus australis."
+    },
+    "sourceIds": ["pbdb-taxon", "nhm", "porro-2015"]
+  },
+  "summary": {
+    "text": {
+      "en": "Lesothosaurus was a small dinosaur, about 1 to 2 metres long, that walked on two legs. It lived in southern Africa in the Early Jurassic, about 201 to 193 million years ago, and is named after the country of Lesotho. It was one of the earliest known ornithischians, the group that later included Triceratops. Some scientists think it ate animals as well as plants. The remains of 17 animals found buried together suggest that it lived in herds.",
+      "pl": "Lesothosaurus był małym dinozaurem o długości około 1–2 metrów, który chodził na dwóch nogach. Żył w południowej Afryce we wczesnej jurze, około 201–193 milionów lat temu, a nazwano go od państwa Lesotho. Był jednym z najwcześniejszych znanych dinozaurów ptasiomiednicznych, czyli grupy, do której później należał Triceratops. Część naukowców uważa, że oprócz roślin jadł też zwierzęta. Szczątki 17 osobników pogrzebanych razem sugerują, że żył w stadach."
+    },
+    "sourceIds": [
+      "nhm",
+      "nhm-news-2022",
+      "nhm-press-2022",
+      "baron-blog-2016",
+      "bordy-2020",
+      "pbdb-occs",
+      "sciscio-2017",
+      "botha-2022"
+    ]
+  },
+  "funFacts": [
+    {
+      "text": {
+        "en": "Bones cut into thin slices show how Lesothosaurus grew: fast at first, then more slowly from about two to four years of age. Even at about six years old, the animals studied were still not fully grown.",
+        "pl": "Cienkie przekroje kości pokazują, jak rósł Lesothosaurus: najpierw szybko, a od około drugiego do czwartego roku życia wolniej. Nawet w wieku około sześciu lat badane zwierzęta nie były jeszcze w pełni wyrośnięte."
+      },
+      "sourceIds": ["botha-2022"]
+    }
+  ],
+  "famous": false,
+  "images": [
+    {
+      "commonsFile": "File:Lesothosaurus diagnosticus skull 5.JPG",
+      "kind": "skull",
+      "alt": {
+        "en": "Brown Lesothosaurus skull and lower jaw, seen from the side.",
+        "pl": "Brązowa czaszka i żuchwa Lesothosaurus widziane z boku."
+      },
+      "note": {
+        "en": "On display at the Royal Belgian Institute of Natural Sciences in Brussels; we could not check whether it is an original or a cast.",
+        "pl": "Eksponat w Królewskim Belgijskim Instytucie Nauk Przyrodniczych w Brukseli; nie udało nam się sprawdzić, czy to oryginał, czy odlew."
+      }
+    }
+  ],
+  "uncertain": [
+    {
+      "field": "group",
+      "note": {
+        "en": "Its place among the ornithischians is debated. Boyd (2015) and Yao et al. (2025) recover it as an early thyreophoran, the group of armoured dinosaurs, while Baron et al. (2017) recover it as the earliest-branching neornithischian. Boyd calls its position contentious. It is filed under the broader Ornithischia.",
+        "pl": "Jego miejsce wśród dinozaurów ptasiomiednicznych jest sporne. Boyd (2015) oraz Yao i in. (2025) uzyskują pozycję wczesnego tyreofora, czyli przedstawiciela grupy dinozaurów opancerzonych, a Baron i in. (2017) – najwcześniej oddzielonego przedstawiciela Neornithischia. Boyd nazywa jego pozycję sporną. Przypisano go do szerszej grupy Ornithischia."
+      }
+    },
+    {
+      "field": "taxonomy",
+      "note": {
+        "en": "Whether Stormbergia is the adult form of Lesothosaurus has been disputed; the most recent detailed study we found, Baron et al. (2017), supports it.",
+        "pl": "To, czy Stormbergia jest dorosłą formą Lesothosaurus, było przedmiotem sporu; najnowsza szczegółowa praca, jaką znaleźliśmy, Baron i in. (2017), to potwierdza."
+      }
+    },
+    {
+      "field": "diet",
+      "note": {
+        "en": "Sources disagree on whether it was a herbivore or an omnivore; no direct evidence such as gut contents was found in the sources checked.",
+        "pl": "Źródła nie są zgodne, czy był roślinożercą, czy wszystkożercą; w sprawdzonych źródłach nie znaleziono bezpośrednich dowodów, takich jak treść żołądkowa."
+      }
+    },
+    {
+      "field": "size.lengthM",
+      "note": {
+        "en": "Rests on rounded museum and popular-science figures; no measured or calculated length in a scientific paper could be checked.",
+        "pl": "Opiera się na zaokrąglonych wartościach muzealnych i popularnonaukowych; nie udało się sprawdzić zmierzonej ani obliczonej długości w publikacji naukowej."
+      }
+    },
+    {
+      "field": "size.massKg",
+      "note": {
+        "en": "The published figures are for small individuals; no estimate for the largest adults could be verified.",
+        "pl": "Opublikowane wartości dotyczą małych osobników; nie udało się zweryfikować oszacowania dla największych dorosłych."
+      }
+    },
+    {
+      "field": "locations",
+      "note": {
+        "en": "Porro et al. (2015) also list the overlying Clarens Formation, but Sciscio et al. (2017) state that it is found only in the upper Elliot Formation, and PBDB has no Clarens record, so Clarens is not listed.",
+        "pl": "Porro i in. (2015) wymieniają też wyżej leżącą formację Clarens, ale Sciscio i in. (2017) stwierdzają, że występuje wyłącznie w górnej części formacji Elliot, a PBDB nie zawiera rekordu z Clarens, więc jej nie podano."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "baron-2017",
+      "title": "Postcranial anatomy of Lesothosaurus diagnosticus (Dinosauria: Ornithischia) from the Lower Jurassic of southern Africa: implications for basal ornithischian taxonomy and systematics",
+      "authors": "Baron, M. G.; Norman, D. B.; Barrett, P. M.",
+      "year": 2017,
+      "publisher": "Zoological Journal of the Linnean Society 179(1): 125–168",
+      "doi": "10.1111/zoj.12434",
+      "url": "https://doi.org/10.1111/zoj.12434",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "barrett-2016",
+      "title": "New specimens of the basal ornithischian dinosaur Lesothosaurus diagnosticus Galton, 1978 from the Early Jurassic of South Africa",
+      "authors": "Barrett, P. M.; Butler, R. J.; Yates, A. M.; Baron, M. G.; Choiniere, J. N.",
+      "year": 2016,
+      "publisher": "Palaeontologia africana 50",
+      "url": "https://hdl.handle.net/10539/19886",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "sciscio-2017",
+      "title": "Digital reconstruction of the mandible of an adult Lesothosaurus diagnosticus with insight into the tooth replacement process and diet",
+      "authors": "Sciscio, L.; Knoll, F.; Bordy, E. M.; de Kock, M. O.; Redelstorff, R.",
+      "year": 2017,
+      "publisher": "PeerJ 5: e3054",
+      "doi": "10.7717/peerj.3054",
+      "url": "https://doi.org/10.7717/peerj.3054",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "porro-2015",
+      "title": "Digital preparation and osteology of the skull of Lesothosaurus diagnosticus (Ornithischia: Dinosauria)",
+      "authors": "Porro, L. B.; Witmer, L. M.; Barrett, P. M.",
+      "year": 2015,
+      "publisher": "PeerJ 3: e1494",
+      "doi": "10.7717/peerj.1494",
+      "url": "https://doi.org/10.7717/peerj.1494",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "boyd-2015",
+      "title": "The systematic relationships and biogeographic history of ornithischian dinosaurs",
+      "authors": "Boyd, C. A.",
+      "year": 2015,
+      "publisher": "PeerJ 3: e1523",
+      "doi": "10.7717/peerj.1523",
+      "url": "https://doi.org/10.7717/peerj.1523",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "yao-2025",
+      "title": "New evidence for the earliest ornithischian dinosaurs from Asia",
+      "authors": "Yao, X.; Zhao, Q.; Ren, T.; Wei, G.; Xu, X.",
+      "year": 2025,
+      "publisher": "iScience 28(1): 111641",
+      "doi": "10.1016/j.isci.2024.111641",
+      "url": "https://doi.org/10.1016/j.isci.2024.111641",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "botha-2022",
+      "title": "Osteohistology and taphonomy support social aggregation in the early ornithischian dinosaur Lesothosaurus diagnosticus",
+      "authors": "Botha, J.; Choiniere, J. N.; Barrett, P. M.",
+      "year": 2022,
+      "publisher": "Palaeontology 65(4): e12619",
+      "doi": "10.1111/pala.12619",
+      "url": "https://doi.org/10.1111/pala.12619",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pontzer-2009",
+      "title": "Biomechanics of running indicates endothermy in bipedal dinosaurs",
+      "authors": "Pontzer, H.; Allen, V.; Hutchinson, J. R.",
+      "year": 2009,
+      "publisher": "PLoS ONE 4(11): e7783",
+      "doi": "10.1371/journal.pone.0007783",
+      "url": "https://doi.org/10.1371/journal.pone.0007783",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "bordy-2020",
+      "title": "A chronostratigraphic framework for the upper Stormberg Group: Implications for the Triassic-Jurassic boundary in southern Africa",
+      "authors": "Bordy, E. M.; Abrahams, M.; Sharman, G. R.; Viglietti, P. A.; Benson, R. B. J.; McPhee, B. W.; Barrett, P. M.; Sciscio, L.; Condon, D.; Mundil, R.; Rademan, Z.; Jinnah, Z.; Clark, J. M.; Suarez, C. A.; Chapelle, K. E. J.; Choiniere, J. N.",
+      "year": 2020,
+      "publisher": "Earth-Science Reviews 203: 103120",
+      "doi": "10.1016/j.earscirev.2020.103120",
+      "url": "https://doi.org/10.1016/j.earscirev.2020.103120",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "nhm",
+      "title": "Lesothosaurus | Dino Directory",
+      "publisher": "Natural History Museum, London",
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/lesothosaurus.html",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "nhm-news-2022",
+      "title": "'Bird-hipped' Jurassic dinosaur was one of the first to live in herds",
+      "authors": "Ashworth, J.",
+      "year": 2022,
+      "publisher": "Natural History Museum, London",
+      "url": "https://www.nhm.ac.uk/discover/news/2022/august/bird-hipped-jurassic-dinosaur-one-first-live-herds.html",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "nhm-press-2022",
+      "title": "Lesothosaurus fossils provide new evidence for earliest social behaviour among bird-hipped dinosaurs",
+      "year": 2022,
+      "publisher": "Natural History Museum, London (press release)",
+      "url": "https://www.nhm.ac.uk/press-office/press-releases/Lesothosaurus-fossils-provide-new-evidence-for-earliest-social-behaviour-among-bird-hipped-dinosaurs.html",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "baron-blog-2016",
+      "title": "A busy year for a little dinosaur",
+      "authors": "Baron, M.",
+      "year": 2016,
+      "publisher": "PLOS Blogs, republished by Phys.org",
+      "url": "https://phys.org/news/2016-08-busy-year-dinosaur.html",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-taxon",
+      "title": "Lesothosaurus (taxon 57573) and its included taxa",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/taxa/list.json?name=Lesothosaurus&rel=all_children&show=attr,parent,class",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-ecospace",
+      "title": "Taxon record with ecospace for Lesothosaurus",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/taxa/list.json?name=Lesothosaurus&show=attr,ecospace,parent",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-occs",
+      "title": "Occurrences of Lesothosaurus (stratigraphy and location)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Lesothosaurus&show=strat,loc,ident",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "lastReviewed": "2026-12-24"
+}

@@ -1,0 +1,245 @@
+{
+  "slug": "dicraeosaurus",
+  "scientificName": "Dicraeosaurus hansemanni",
+  "genus": "Dicraeosaurus",
+  "nameMeaning": {
+    "text": {
+      "en": "forked lizard",
+      "pl": "rozwidlony jaszczur"
+    },
+    "sourceIds": ["nhm"]
+  },
+  "group": "sauropoda",
+  "groupSourceIds": ["pbdb-taxon", "gallina-2019", "nhm"],
+  "isDinosaur": true,
+  "taxonomy": {
+    "status": "valid",
+    "note": {
+      "en": "Dicraeosaurus is a dicraeosaurid, a member of a family of diplodocoid sauropods (PBDB; Gallina et al. 2019). It is filed here under Sauropoda because the group tree has no separate dicraeosaurid node. This record is about D. hansemanni. A second species, D. sattleri, comes mainly from younger layers; Schwarz-Wings & Böhm (2014) found that upper arm and thigh bones support keeping the two apart.",
+      "pl": "Dicraeosaurus jest dikreozaurydem – należy do rodziny zauropodów z grupy Diplodocoidea (PBDB; Gallina i in. 2019). Zaliczono go tu do zauropodów, ponieważ drzewo grup nie ma osobnej gałęzi dla dikreozaurydów. Ten opis dotyczy D. hansemanni. Drugi gatunek, D. sattleri, pochodzi głównie z młodszych warstw; Schwarz-Wings i Böhm (2014) stwierdzili, że kości ramienia i uda przemawiają za rozdzielaniem obu gatunków."
+    },
+    "sourceIds": ["pbdb-taxon", "pbdb-occs", "gallina-2019", "schwarz-wings-2014"]
+  },
+  "diet": {
+    "value": "herbivore",
+    "confidence": "established",
+    "sourceIds": ["nhm", "whitlock-2011"],
+    "note": {
+      "en": "Whitlock (2011) used snout shape and tooth wear to suggest that it picked its food selectively at mid-height (above 1 m), perhaps only in the lower part of that zone. The two worn teeth studied were only tentatively assigned to D. hansemanni.",
+      "pl": "Whitlock (2011) na podstawie kształtu pyska i śladów zużycia zębów zasugerował, że zwierzę wybiórczo zjadało rośliny na średniej wysokości (powyżej 1 m), być może tylko w dolnej części tej strefy. Dwa zbadane zęby przypisano do D. hansemanni jedynie wstępnie."
+    }
+  },
+  "timeRange": {
+    "startMa": 154.8,
+    "endMa": 149.2,
+    "sourceIds": ["schwarz-wings-2014", "pbdb-occs", "nhm"],
+    "note": {
+      "en": "Stage-based: Schwarz-Wings & Böhm (2014) state that D. hansemanni is found only in the Middle Dinosaur Member of the Tendaguru Formation, which is late Kimmeridgian. ICS has no late-Kimmeridgian boundary, so the range covers the whole Kimmeridgian (ICS v2024/12). PBDB also has one record each from the Lower (Oxfordian) and Upper (Tithonian) Dinosaur Member; they are not used. NHM gives 150–135 Ma.",
+      "pl": "Na podstawie pięter: według Schwarz-Wings i Böhma (2014) D. hansemanni występuje wyłącznie w środkowym ogniwie dinozaurowym formacji Tendaguru, czyli w późnym kimerydzie. ICS nie wyznacza granicy późnego kimerydu, więc zakres obejmuje cały kimeryd (ICS v2024/12). PBDB zawiera też po jednym rekordzie z dolnego (oksford) i górnego (tyton) ogniwa dinozaurowego; nie użyto ich. NHM podaje 150–135 mln lat temu."
+    }
+  },
+  "periods": ["jurassic"],
+  "size": {
+    "lengthM": {
+      "value": [12.1, 12.1],
+      "sourceIds": ["henderson-2013", "nhm"],
+      "note": {
+        "en": "Length of the digital body model in Henderson (2013), based on a published life restoration. The NHM Dino Directory gives 20 m without stating a method; that figure is not used.",
+        "pl": "Długość cyfrowego modelu ciała z pracy Hendersona (2013), opartego na opublikowanej rekonstrukcji. NHM Dino Directory podaje 20 m bez opisu metody; tej wartości nie użyto."
+      }
+    },
+    "massKg": {
+      "value": [4350, 12800],
+      "sourceIds": ["henderson-2013", "sander-2011", "benson-2014"],
+      "note": {
+        "en": "Published estimates differ almost threefold: 4,350 kg from a digital model (Henderson 2013); 5,400 and 5,700 kg from scale models and 12,800 kg from a scan of the mounted skeleton (all listed in Sander et al. 2011). For the related species D. sattleri, Benson et al. (2014) calculate about 10,200 kg from the thickness of its limb bones.",
+        "pl": "Opublikowane oszacowania różnią się niemal trzykrotnie: 4350 kg z modelu cyfrowego (Henderson 2013); 5400 i 5700 kg z modeli w skali oraz 12 800 kg ze skanowania zmontowanego szkieletu (wszystkie zestawione w pracy Sander i in. 2011). Dla spokrewnionego gatunku D. sattleri Benson i in. (2014) wyliczają około 10 200 kg na podstawie grubości kości kończyn."
+      }
+    }
+  },
+  "locations": [
+    {
+      "continent": "africa",
+      "countryCode": "TZ",
+      "formation": "Tendaguru",
+      "sourceIds": ["pbdb-occs", "nhm", "mfn"]
+    }
+  ],
+  "discovery": {
+    "describedBy": "Janensch",
+    "year": 1914,
+    "sourceIds": ["pbdb-taxon", "nhm"]
+  },
+  "summary": {
+    "text": {
+      "en": "Dicraeosaurus was a sauropod from the Late Jurassic of what is now Tanzania. At about 12 metres long it was small for a sauropod, and its neck was short for its body size. Its name means “forked lizard”, after the forked spines on its backbone. It shared its home with the giant Giraffatitan. Its snout shape and tooth wear suggest that it picked plants at mid-height, while Giraffatitan is thought to have fed high in the trees.",
+      "pl": "Dicraeosaurus był zauropodem z późnej jury, żyjącym na terenie dzisiejszej Tanzanii. Przy długości około 12 metrów był jak na zauropoda mały, a szyję miał krótką w stosunku do rozmiarów ciała. Jego nazwa znaczy „rozwidlony jaszczur” i pochodzi od rozwidlonych wyrostków kręgosłupa. Żył obok olbrzymiego Giraffatitan. Kształt pyska i ślady zużycia zębów sugerują, że zjadał rośliny na średniej wysokości, podczas gdy Giraffatitan, jak się uważa, żerował wysoko w koronach drzew."
+    },
+    "sourceIds": [
+      "nhm",
+      "henderson-2013",
+      "sander-2011",
+      "whitlock-2011",
+      "pbdb-occs",
+      "pbdb-giraffatitan-occs"
+    ]
+  },
+  "funFacts": [
+    {
+      "text": {
+        "en": "Complete sauropod necks are very rare, but one Dicraeosaurus skeleton has its neck bones well preserved from the second to the twelfth and last.",
+        "pl": "Kompletne szyje zauropodów to wielka rzadkość, ale u jednego szkieletu Dicraeosaurus dobrze zachowały się kręgi szyjne od drugiego do dwunastego, ostatniego."
+      },
+      "sourceIds": ["taylor-2022"]
+    },
+    {
+      "text": {
+        "en": "For about 70 years, the Dicraeosaurus fossils from Tendaguru were the only dicraeosaurid fossils known to science. The most complete one is on display as a mounted skeleton in Berlin.",
+        "pl": "Przez około 70 lat skamieniałości Dicraeosaurus z Tendaguru były jedynymi znanymi nauce szczątkami dikreozaurydów. Najbardziej kompletny okaz można oglądać w Berlinie jako zmontowany szkielet."
+      },
+      "sourceIds": ["mfn"]
+    }
+  ],
+  "famous": false,
+  "images": [
+    {
+      "commonsFile": "File:Dicraeosaurus MfN 2018 1.jpg",
+      "kind": "skeleton-mount",
+      "alt": {
+        "en": "Mounted Dicraeosaurus skeleton with tall neck spines and a lowered head, in a museum hall.",
+        "pl": "Zmontowany szkielet Dicraeosaurus z wysokimi wyrostkami na szyi i opuszczoną głową, w sali muzealnej."
+      }
+    }
+  ],
+  "uncertain": [
+    {
+      "field": "timeRange",
+      "note": {
+        "en": "The range is stage-based and mostly older than the NHM figure of 150–135 Ma, which runs into the Cretaceous; no radiometric age for the Tendaguru beds was used.",
+        "pl": "Zakres opiera się na piętrach i jest w większości starszy niż wartość NHM 150–135 mln lat temu, która sięga kredy; nie wykorzystano datowania radiometrycznego warstw Tendaguru."
+      }
+    },
+    {
+      "field": "size.lengthM",
+      "note": {
+        "en": "Sources disagree strongly: 12.1 m for a published digital model, 20 m in the NHM Dino Directory. No length measured directly on the skeleton could be checked.",
+        "pl": "Źródła bardzo się różnią: 12,1 m dla opublikowanego modelu cyfrowego, 20 m w NHM Dino Directory. Nie udało się sprawdzić długości zmierzonej bezpośrednio na szkielecie."
+      }
+    },
+    {
+      "field": "size.massKg",
+      "note": {
+        "en": "Estimates run from 4,350 to 12,800 kg, depending on the method. The figures of 5,400, 5,700 and 12,800 kg were read in a review, not in the original studies.",
+        "pl": "Oszacowania wahają się od 4350 do 12 800 kg, zależnie od metody. Wartości 5400, 5700 i 12 800 kg odczytano z pracy przeglądowej, a nie z oryginalnych badań."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "nhm",
+      "title": "Dicraeosaurus | Dino Directory",
+      "publisher": "Natural History Museum, London",
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/dicraeosaurus.html",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "mfn",
+      "title": "Dicraeosaurus: The story of “M” and “m”",
+      "publisher": "Museum für Naturkunde Berlin",
+      "url": "https://website-archiv.museumfuernaturkunde.berlin/en/research/dicraeosaurus-story-m-and-m",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "henderson-2013",
+      "title": "Sauropod necks: are they really for heat loss?",
+      "authors": "Henderson, D. M.",
+      "year": 2013,
+      "publisher": "PLOS ONE 8(10): e77108",
+      "doi": "10.1371/journal.pone.0077108",
+      "url": "https://doi.org/10.1371/journal.pone.0077108",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "sander-2011",
+      "title": "Biology of the sauropod dinosaurs: the evolution of gigantism",
+      "authors": "Sander P.M., Christian A., Clauss M., Fechner R., Gee C.T., Griebeler E.-M., Gunga H.-C., Hummel J., Mallison H., Perry S.F., Preuschoft H., Rauhut O.W.M., Remes K., Tütken T., Wings O., Witzel U.",
+      "year": 2011,
+      "publisher": "Biological Reviews 86(1): 117-155",
+      "doi": "10.1111/j.1469-185X.2010.00137.x",
+      "url": "https://doi.org/10.1111/j.1469-185X.2010.00137.x",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "benson-2014",
+      "title": "Rates of dinosaur body mass evolution indicate 170 million years of sustained ecological innovation on the avian stem lineage",
+      "authors": "Benson, R. B. J.; Campione, N. E.; Carrano, M. T.; Mannion, P. D.; Sullivan, C.; Upchurch, P.; Evans, D. C.",
+      "year": 2014,
+      "publisher": "PLOS Biology 12(5): e1001853",
+      "doi": "10.1371/journal.pbio.1001853",
+      "url": "https://doi.org/10.1371/journal.pbio.1001853",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "whitlock-2011",
+      "title": "Inferences of diplodocoid (Sauropoda: Dinosauria) feeding behavior from snout shape and microwear analyses",
+      "authors": "Whitlock, J. A.",
+      "year": 2011,
+      "publisher": "PLOS ONE 6(4): e18304",
+      "doi": "10.1371/journal.pone.0018304",
+      "url": "https://doi.org/10.1371/journal.pone.0018304",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "taylor-2022",
+      "title": "Almost all known sauropod necks are incomplete and distorted",
+      "authors": "Taylor, M. P.",
+      "year": 2022,
+      "publisher": "PeerJ 10: e12810",
+      "doi": "10.7717/peerj.12810",
+      "url": "https://doi.org/10.7717/peerj.12810",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "schwarz-wings-2014",
+      "title": "A morphometric approach to the specific separation of the humeri and femora of Dicraeosaurus from the Late Jurassic of Tendaguru, Tanzania",
+      "authors": "Schwarz-Wings, D.; Böhm, N.",
+      "year": 2014,
+      "publisher": "Acta Palaeontologica Polonica 59(1): 81-98",
+      "doi": "10.4202/app.2011.0095",
+      "url": "https://doi.org/10.4202/app.2011.0095",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "gallina-2019",
+      "title": "A new long-spined dinosaur from Patagonia sheds light on sauropod defense system",
+      "authors": "Gallina, P. A.; Apesteguía, S.; Canale, J. I.; Haluza, A.",
+      "year": 2019,
+      "publisher": "Scientific Reports 9: 1392",
+      "doi": "10.1038/s41598-018-37943-3",
+      "url": "https://doi.org/10.1038/s41598-018-37943-3",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-taxon",
+      "title": "Dicraeosaurus hansemanni (taxon 65941)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Dicraeosaurus%20hansemanni&show=attr,app,parent,class",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-occs",
+      "title": "Occurrences of Dicraeosaurus (stratigraphy and location)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Dicraeosaurus&show=strat,loc,ident",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-giraffatitan-occs",
+      "title": "Occurrences of Giraffatitan (stratigraphy and location)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Giraffatitan&show=strat,loc,ident",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "lastReviewed": "2026-12-24"
+}

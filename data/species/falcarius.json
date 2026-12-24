@@ -1,0 +1,249 @@
+{
+  "slug": "falcarius",
+  "scientificName": "Falcarius utahensis",
+  "genus": "Falcarius",
+  "nameMeaning": {
+    "text": {
+      "en": "sickle maker",
+      "pl": "wytwórca sierpów"
+    },
+    "sourceIds": ["ugs-falcarius"]
+  },
+  "group": "therizinosauria",
+  "groupSourceIds": ["kirkland-2005", "freimuth-zanno-2026", "freimuth-2026"],
+  "isDinosaur": true,
+  "taxonomy": {
+    "status": "valid",
+    "note": {
+      "en": "This record covers Falcarius utahensis. Freimuth et al. (2026) moved a second species into the genus: Falcarius suarezarum, first named Geminiraptor and thought to be a troodontid.",
+      "pl": "Ten opis dotyczy Falcarius utahensis. Freimuth i in. (2026) przenieśli do tego rodzaju drugi gatunek: Falcarius suarezarum, pierwotnie nazwany Geminiraptor i uważany za troodontyda."
+    },
+    "sourceIds": ["freimuth-2026"]
+  },
+  "diet": {
+    "value": "uncertain",
+    "confidence": "debated",
+    "sourceIds": [
+      "kirkland-2005",
+      "ugs-falcarius",
+      "nhmu-falcarius",
+      "button-2017",
+      "pbdb-falcarius"
+    ],
+    "note": {
+      "en": "Sources disagree. Kirkland et al. (2005) see Falcarius as the earliest known stage in the shift from meat-eating to plant-eating in its group. The Utah Geological Survey says it is not known whether it ate meat, plants or both; the Natural History Museum of Utah calls it a plant eater, and PBDB lists it as a carnivore. Button et al. (2017) write that therizinosaurs in general are widely regarded as omnivores or herbivores.",
+      "pl": "Źródła są rozbieżne. Kirkland i in. (2005) widzą w Falcarius najwcześniejszy znany etap przejścia od mięsożerności do roślinożerności w jego grupie. Służba geologiczna stanu Utah podaje, że nie wiadomo, czy jadł mięso, rośliny, czy jedno i drugie; Natural History Museum of Utah nazywa go roślinożercą, a PBDB wymienia go jako mięsożercę. Button i in. (2017) piszą, że terizinozaury ogólnie są powszechnie uważane za wszystkożerne lub roślinożerne."
+    }
+  },
+  "timeRange": {
+    "startMa": 143.1,
+    "endMa": 132.6,
+    "sourceIds": ["pbdb-falcarius-occs", "freimuth-zanno-2026", "freimuth-2026", "joeckel-2023"],
+    "note": {
+      "en": "Stage bounds, not a direct date: PBDB gives Berriasian–Valanginian for the Yellow Cat Member of the Cedar Mountain Formation, and the Ma values are the ICS v2024/12 stage boundaries. Joeckel et al. (2023) dated a level in the upper part of the member at another site to 135.10 Ma; Freimuth & Zanno (2026) and Freimuth et al. (2026) take this to mean that the Falcarius quarry, in the lower part, is probably Berriasian–Valanginian.",
+      "pl": "Granice pięter, a nie bezpośrednie datowanie: PBDB podaje berias–walanżyn dla ogniwa Yellow Cat formacji Cedar Mountain, a wartości w mln lat to granice pięter według ICS v2024/12. Joeckel i in. (2023) datowali poziom w górnej części ogniwa na innym stanowisku na 135,10 mln lat temu; Freimuth i Zanno (2026) oraz Freimuth i in. (2026) wnioskują z tego, że stanowisko z Falcarius, leżące w dolnej części, pochodzi prawdopodobnie z beriasu–walanżynu."
+    }
+  },
+  "periods": ["cretaceous"],
+  "size": {
+    "lengthM": {
+      "value": [4, 4],
+      "sourceIds": ["nhmu-falcarius", "ugs-falcarius"],
+      "note": {
+        "en": "About 13 feet (4 m) from head to tail, according to the Natural History Museum of Utah and the Utah Geological Survey; neither page says how it was estimated.",
+        "pl": "Około 13 stóp (4 m) od głowy do ogona według Natural History Museum of Utah i służby geologicznej stanu Utah; żadna ze stron nie podaje, jak to oszacowano."
+      }
+    },
+    "massKg": {
+      "value": [84, 100],
+      "sourceIds": ["benson-2014", "button-2017"],
+      "note": {
+        "en": "84 kg is the estimate of Benson et al. (2014), scaled from limb-bone circumference; its standard error is 0.135 log10(kg). Button et al. (2017) use 100 kg in a study of teeth, without clearly explaining where the figure comes from.",
+        "pl": "84 kg to oszacowanie Bensona i in. (2014), wyliczone na podstawie obwodu kości kończyn; jego błąd standardowy wynosi 0,135 log10(kg). Button i in. (2017) przyjmują 100 kg w badaniu zębów, nie wyjaśniając jasno, skąd pochodzi ta wartość."
+      }
+    },
+    "heightM": {
+      "value": [1.4, 1.4],
+      "sourceIds": ["nhmu-falcarius", "ugs-falcarius"],
+      "note": {
+        "en": "About 4.5 feet (1.4 m) tall; the pages do not say to which point of the body this was measured.",
+        "pl": "Około 4,5 stopy (1,4 m) wysokości; strony nie podają, do którego punktu ciała ją mierzono."
+      }
+    }
+  },
+  "locations": [
+    {
+      "continent": "north-america",
+      "countryCode": "US",
+      "formation": "Cedar Mountain",
+      "sourceIds": ["pbdb-falcarius-occs", "nhmu-falcarius", "freimuth-zanno-2026"]
+    }
+  ],
+  "discovery": {
+    "describedBy": "Kirkland et al.",
+    "year": 2005,
+    "note": {
+      "en": "Described by James Kirkland and four co-authors. Kirkland located the site, the Crystal Geyser Quarry in Utah, in 2001 with help from a commercial fossil collector who was later convicted of fossil theft.",
+      "pl": "Opisany przez Jamesa Kirklanda i czworo współautorów. Kirkland zlokalizował stanowisko, Crystal Geyser Quarry w Utah, w 2001 roku z pomocą komercyjnego zbieracza skamieniałości, skazanego później za kradzież skamieniałości."
+    },
+    "sourceIds": ["kirkland-2005", "ugs-falcarius"]
+  },
+  "summary": {
+    "text": {
+      "en": "Falcarius was a two-legged dinosaur about 4 metres long that lived in what is now Utah, USA, in the Early Cretaceous. It is one of the earliest members of the therizinosaurs, relatives of meat-eaters that turned towards plants. Its small, leaf-shaped teeth and long neck hint at that change, but scientists disagree about what it ate. Its bones come from a huge bonebed that may hold hundreds or even thousands of animals.",
+      "pl": "Falcarius był dwunożnym dinozaurem o długości około 4 metrów, żyjącym we wczesnej kredzie na terenie dzisiejszego stanu Utah w USA. To jeden z najwcześniejszych terizinozaurów, krewnych mięsożerców, które przestawiały się na rośliny. Wskazują na to jego małe, liściokształtne zęby i długa szyja, ale naukowcy nie są zgodni, co jadł. Jego kości pochodzą z ogromnego złoża, które może kryć szczątki setek, a nawet tysięcy zwierząt."
+    },
+    "sourceIds": [
+      "kirkland-2005",
+      "nhmu-falcarius",
+      "ugs-falcarius",
+      "freimuth-zanno-2026",
+      "pbdb-falcarius"
+    ]
+  },
+  "funFacts": [
+    {
+      "text": {
+        "en": "More than 4,500 Falcarius specimens have been collected at the Crystal Geyser Quarry. Most of the animals were not fully grown, and they may have died together in one or a few mass deaths.",
+        "pl": "W Crystal Geyser Quarry zebrano ponad 4500 okazów Falcarius. Większość zwierząt nie była w pełni wyrośnięta, a zginąć mogły razem, w jednym lub kilku masowych pomorach."
+      },
+      "sourceIds": ["freimuth-zanno-2026"]
+    },
+    {
+      "text": {
+        "en": "No feathers were found with Falcarius, but scientists presume it had them, because close relatives from China are preserved with feathers.",
+        "pl": "Przy Falcarius nie znaleziono piór, ale naukowcy przypuszczają, że je miał, bo u bliskich krewnych z Chin pióra się zachowały."
+      },
+      "sourceIds": ["ugs-falcarius", "nhmu-falcarius"]
+    }
+  ],
+  "famous": false,
+  "images": [
+    {
+      "commonsFile": "File:Falcarius salt lake city.jpg",
+      "kind": "skeleton-mount",
+      "alt": {
+        "en": "Mounted Falcarius skeleton with a long neck and clawed hands, in front of a grey wall; part of a larger skeleton is on the left.",
+        "pl": "Zmontowany szkielet Falcarius z długą szyją i szponiastymi dłońmi na tle szarej ściany; po lewej fragment większego szkieletu."
+      },
+      "note": {
+        "en": "A cast at the Natural History Museum of Utah. The larger skeleton on the left is Nothronychus.",
+        "pl": "Odlew w Natural History Museum of Utah. Większy szkielet po lewej to Nothronychus."
+      }
+    }
+  ],
+  "uncertain": [
+    {
+      "field": "diet",
+      "note": {
+        "en": "Inferred from teeth and skeleton; we found no direct evidence such as gut contents, and the sources disagree.",
+        "pl": "Dieta wywnioskowana z zębów i szkieletu; nie znaleźliśmy bezpośrednich dowodów, takich jak zawartość przewodu pokarmowego, a źródła są rozbieżne."
+      }
+    },
+    {
+      "field": "timeRange",
+      "note": {
+        "en": "The age of the quarry is not settled. An earlier zircon date of 121.8 Ma would make it much younger, but Freimuth et al. (2026) doubt it. Both Utah museum and survey pages still give about 125 Ma.",
+        "pl": "Wiek stanowiska nie jest rozstrzygnięty. Wcześniejsze datowanie cyrkonów na 121,8 mln lat temu znacznie by go odmłodziło, ale Freimuth i in. (2026) w nie wątpią. Strony muzeum i służby geologicznej stanu Utah nadal podają około 125 mln lat temu."
+      }
+    },
+    {
+      "field": "size.massKg",
+      "note": {
+        "en": "Two published figures; the basis of the higher one is unclear.",
+        "pl": "Dwie opublikowane wartości; podstawa wyższej jest niejasna."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "kirkland-2005",
+      "title": "A primitive therizinosauroid dinosaur from the Early Cretaceous of Utah",
+      "authors": "Kirkland, J. I.; Zanno, L. E.; Sampson, S. D.; Clark, J. M.; DeBlieux, D. D.",
+      "year": 2005,
+      "publisher": "Nature 435: 84-87",
+      "doi": "10.1038/nature03468",
+      "url": "https://doi.org/10.1038/nature03468",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "freimuth-zanno-2026",
+      "title": "New craniodental materials of Falcarius utahensis (Theropoda: Therizinosauria) reveal patterns of intraspecific variation and cranial evolution in early coelurosaurians",
+      "authors": "Freimuth, W. J.; Zanno, L. E.",
+      "year": 2026,
+      "publisher": "The Anatomical Record 309(8): 1995-2048 (online 2025)",
+      "doi": "10.1002/ar.70080",
+      "url": "https://doi.org/10.1002/ar.70080",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "freimuth-2026",
+      "title": "Reassessment of the Early Cretaceous North American \"troodontid\" Geminiraptor suarezarum as a therizinosaurian and mosaic evolution of coelurosaurian maxillae",
+      "authors": "Freimuth, W. J.; Lively, J. R.; Zanno, L. E.",
+      "year": 2026,
+      "publisher": "PLOS ONE 21(9): e0356471",
+      "doi": "10.1371/journal.pone.0356471",
+      "url": "https://doi.org/10.1371/journal.pone.0356471",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "joeckel-2023",
+      "title": "Berriasian–Valanginian Geochronology and Carbon-Isotope Stratigraphy of the Yellow Cat Member, Cedar Mountain Formation, Eastern Utah, USA",
+      "authors": "Joeckel, R. M.; Suarez, C. A.; McLean, N. M.; Möller, A.; Ludvigson, G. A.; Suarez, M. B.; Kirkland, J. I.; Andrew, J.; Kiessling, S.; Hatzell, G. A.",
+      "year": 2023,
+      "publisher": "Geosciences 13(2): 32",
+      "doi": "10.3390/geosciences13020032",
+      "url": "https://doi.org/10.3390/geosciences13020032",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "button-2017",
+      "title": "Incremental growth of therizinosaurian dental tissues: implications for dietary transitions in Theropoda",
+      "authors": "Button, K.; You, H.; Kirkland, J. I.; Zanno, L.",
+      "year": 2017,
+      "publisher": "PeerJ 5: e4129",
+      "doi": "10.7717/peerj.4129",
+      "url": "https://doi.org/10.7717/peerj.4129",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "benson-2014",
+      "title": "Rates of dinosaur body mass evolution indicate 170 million years of sustained ecological innovation on the avian stem lineage",
+      "authors": "Benson, R. B. J.; Campione, N. E.; Carrano, M. T.; Mannion, P. D.; Sullivan, C.; Upchurch, P.; Evans, D. C.",
+      "year": 2014,
+      "publisher": "PLOS Biology 12(5): e1001853",
+      "doi": "10.1371/journal.pbio.1001853",
+      "url": "https://doi.org/10.1371/journal.pbio.1001853",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "nhmu-falcarius",
+      "title": "Falcarius utahensis",
+      "publisher": "Natural History Museum of Utah",
+      "url": "https://nhmu.utah.edu/falcarius-utahensis",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "ugs-falcarius",
+      "title": "Falcarius Utahensis",
+      "publisher": "Utah Geological Survey",
+      "url": "https://geology.utah.gov/popular/dinosaurs-fossils/falcarius-utahensis/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-falcarius",
+      "title": "Falcarius utahensis (taxon 65780)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Falcarius%20utahensis&show=attr,app,parent,class,ecospace",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-falcarius-occs",
+      "title": "Occurrences of Falcarius (stratigraphy and location)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Falcarius&show=strat,loc",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "lastReviewed": "2026-12-24"
+}
