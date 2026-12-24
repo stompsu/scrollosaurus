@@ -3,7 +3,10 @@
   "scientificName": "Utahraptor ostrommaysi",
   "genus": "Utahraptor",
   "nameMeaning": {
-    "text": { "en": "Utah plunderer", "pl": "grabieżca z Utah" },
+    "text": {
+      "en": "Utah plunderer",
+      "pl": "grabieżca z Utah"
+    },
     "sourceIds": ["nhm-utahraptor"]
   },
   "group": "dromaeosauridae",
@@ -20,10 +23,15 @@
   "timeRange": {
     "startMa": 137.05,
     "endMa": 132.6,
-    "sourceIds": ["pbdb-utahraptor-ostrommaysi", "pbdb-utahraptor-occs", "nhm-utahraptor"],
+    "sourceIds": [
+      "pbdb-utahraptor-ostrommaysi",
+      "pbdb-utahraptor-occs",
+      "nhm-utahraptor",
+      "joeckel-2023"
+    ],
     "note": {
-      "en": "PBDB dates all occurrences, from the Yellow Cat Member of the Cedar Mountain Formation, to the Valanginian; the Ma values are the ICS v2024/12 stage boundaries. The NHM Dino Directory gives 139-135 Ma. No radiometric date for the Utahraptor sites was verified.",
-      "pl": "PBDB datuje wszystkie występowania, pochodzące z ogniwa Yellow Cat formacji Cedar Mountain, na walanżyn; wartości w mln lat to granice pięter według ICS v2024/12. Katalog Dino Directory muzeum NHM podaje 139–135 mln lat temu. Nie zweryfikowano datowania radiometrycznego stanowisk z Utahraptor."
+      "en": "PBDB dates all occurrences, from the Yellow Cat Member of the Cedar Mountain Formation, to the Valanginian; the Ma values are the ICS v2024/12 stage boundaries. The NHM Dino Directory gives 139-135 Ma. Joeckel et al. (2023) dated zircons from the same rock section as the Stikes Quarry, where Utahraptor was found, to 135.10 ± 0.30 Ma, which falls within the Valanginian.",
+      "pl": "PBDB datuje wszystkie występowania, pochodzące z ogniwa Yellow Cat formacji Cedar Mountain, na walanżyn; wartości w mln lat to granice pięter według ICS v2024/12. Katalog Dino Directory muzeum NHM podaje 139–135 mln lat temu. Joeckel i in. (2023) datowali cyrkony z tego samego profilu skalnego, w którym leży kamieniołom Stikes z Utahraptor, na 135,10 ± 0,30 mln lat temu, co przypada na walanżyn."
     }
   },
   "periods": ["cretaceous"],
@@ -120,7 +128,17 @@
       "publisher": "The Paleobiology Database",
       "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Utahraptor&show=strat,loc",
       "accessed": "2026-11-21"
+    },
+    {
+      "id": "joeckel-2023",
+      "title": "Berriasian–Valanginian Geochronology and Carbon-Isotope Stratigraphy of the Yellow Cat Member, Cedar Mountain Formation, Eastern Utah, USA",
+      "authors": "Joeckel, R. M.; Suarez, C. A.; McLean, N. M.; Möller, A.; Ludvigson, G. A.; Suarez, M. B.; Kirkland, J. I.; Andrew, J.; Kiessling, S.; Hatzell, G. A.",
+      "year": 2023,
+      "publisher": "Geosciences 13(2): 32",
+      "doi": "10.3390/geosciences13020032",
+      "url": "https://doi.org/10.3390/geosciences13020032",
+      "accessed": "2026-12-24"
     }
   ],
-  "lastReviewed": "2026-11-22"
+  "lastReviewed": "2026-12-24"
 }

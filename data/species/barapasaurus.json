@@ -1,0 +1,181 @@
+{
+  "slug": "barapasaurus",
+  "scientificName": "Barapasaurus tagorei",
+  "genus": "Barapasaurus",
+  "nameMeaning": {
+    "text": {
+      "en": "big leg lizard; tagorei honours the poet Rabindranath Tagore",
+      "pl": "jaszczur o wielkich nogach; tagorei upamiętnia poetę Rabindranatha Tagorego"
+    },
+    "sourceIds": ["nhm", "isi-museum"]
+  },
+  "group": "sauropoda",
+  "groupSourceIds": ["bandyopadhyay-2010", "mcphee-2016", "nhm", "pbdb-taxon"],
+  "isDinosaur": true,
+  "taxonomy": {
+    "status": "valid",
+    "note": {
+      "en": "An early-branching sauropod. Bandyopadhyay et al. (2010) found it outside Eusauropoda, while McPhee et al. (2016) refer to it as a eusauropod. Both views fit the broader group Sauropoda used here.",
+      "pl": "Zauropod z wcześnie oddzielonej linii. Według Bandyopadhyay i in. (2010) znajduje się poza grupą Eusauropoda, natomiast McPhee i in. (2016) zaliczają go do Eusauropoda. Oba ujęcia mieszczą się w użytej tu szerszej grupie Sauropoda."
+    },
+    "sourceIds": ["bandyopadhyay-2010", "mcphee-2016"]
+  },
+  "diet": {
+    "value": "herbivore",
+    "confidence": "established",
+    "sourceIds": ["nhm", "pbdb-taxon"]
+  },
+  "timeRange": {
+    "startMa": 199.5,
+    "endMa": 184.2,
+    "sourceIds": ["bandyopadhyay-2010", "joyce-bandyopadhyay-2020", "pbdb-occs", "nhm"],
+    "note": {
+      "en": "Stage bounds, not a measured date: the range covers the whole Sinemurian and Pliensbachian (ICS v2024/12), the age given by Bandyopadhyay et al. (2010) and PBDB. Joyce & Bandyopadhyay (2020) report the same age for the lower part of the Kota Formation, where Barapasaurus was found, and a younger one for the upper part. NHM gives 185–170 Ma.",
+      "pl": "Granice pięter, a nie zmierzona data: zakres obejmuje cały synemur i pliensbach (ICS v2024/12), czyli wiek podany przez Bandyopadhyay i in. (2010) oraz PBDB. Joyce i Bandyopadhyay (2020) przytaczają ten sam wiek dla dolnej części formacji Kota, w której znaleziono Barapasaurus, a młodszy dla części górnej. NHM podaje 185–170 mln lat temu."
+    }
+  },
+  "periods": ["jurassic"],
+  "size": {
+    "lengthM": {
+      "value": [14, 14.3],
+      "sourceIds": ["nhm", "isi-museum", "mcphee-2016"],
+      "note": {
+        "en": "Museum figures: NHM gives 14 m, and the Geology Museum of the Indian Statistical Institute gives about 47 feet (about 14.3 m). Neither page says how the length was worked out. The second figure is for the mounted skeleton in that museum, which McPhee et al. (2016) describe as a heavily reconstructed composite.",
+        "pl": "Dane muzealne: NHM podaje 14 m, a Muzeum Geologiczne Indyjskiego Instytutu Statystycznego około 47 stóp (około 14,3 m). Żadna z tych stron nie wyjaśnia, jak ustalono długość. Druga wartość dotyczy szkieletu zmontowanego w tym muzeum, który McPhee i in. (2016) opisują jako złożony z różnych kości i w dużej mierze zrekonstruowany."
+      }
+    }
+  },
+  "locations": [
+    {
+      "continent": "asia",
+      "countryCode": "IN",
+      "formation": "Kota",
+      "sourceIds": ["pbdb-occs", "bandyopadhyay-2010"]
+    }
+  ],
+  "discovery": {
+    "describedBy": "Jain et al.",
+    "year": 1975,
+    "note": {
+      "en": "According to the Geology Museum of the Indian Statistical Institute, the institute's geologists found the fossils in 1958 in the Pranhita–Godavari valley and excavated them in 1960–61. The museum links the species name to the centenary of Tagore's birth, which fell around that time.",
+      "pl": "Według Muzeum Geologicznego Indyjskiego Instytutu Statystycznego geolodzy instytutu znaleźli skamieniałości w 1958 roku w dolinie Pranhita–Godavari, a wydobyli je w latach 1960–61. Muzeum wiąże nazwę gatunkową z setną rocznicą urodzin Tagorego, która przypadała w tym okresie."
+    },
+    "sourceIds": ["jain-1975", "pbdb-taxon", "isi-museum"]
+  },
+  "summary": {
+    "text": {
+      "en": "Barapasaurus was a large, early long-necked plant-eater from India, about 14 metres long. It is known from around 300 bones, found with big fossil tree trunks. Most were scattered, but they include one partial skeleton and come from several animals. Its teeth were spoon-shaped. The name means \"big leg lizard\", and the species name honours the poet Rabindranath Tagore, because the hundredth anniversary of his birth fell around the time of the discovery.",
+      "pl": "Barapasaurus był dużym, wczesnym długoszyim roślinożercą z Indii, o długości około 14 metrów. Znamy go z około 300 kości, znalezionych razem z wielkimi skamieniałymi pniami drzew. Większość była rozproszona, ale jest wśród nich jeden częściowy szkielet, a kości należały do kilku zwierząt. Miał łyżkowate zęby. Nazwa oznacza „jaszczur o wielkich nogach”, a nazwa gatunkowa upamiętnia poetę Rabindranatha Tagorego, bo w okresie odkrycia przypadała setna rocznica jego urodzin."
+    },
+    "sourceIds": ["nhm", "bandyopadhyay-2010", "isi-museum"]
+  },
+  "famous": false,
+  "images": [
+    {
+      "commonsFile": "File:Barapasaurus TD.png",
+      "kind": "life-reconstruction",
+      "alt": {
+        "en": "Digital drawing of Barapasaurus from the side: a green, long-necked, four-legged dinosaur with its mouth open.",
+        "pl": "Cyfrowy rysunek Barapasaurus z boku: zielony, długoszyi, czworonożny dinozaur z otwartym pyskiem."
+      },
+      "note": {
+        "en": "The bones described in 2010 include teeth but no skull and no front part of the neck, so the head here is the artist's guess. The colours and the row of small spines are guesses too.",
+        "pl": "Wśród kości opisanych w 2010 roku są zęby, ale nie ma czaszki ani przedniej części szyi, więc głowa jest tu domysłem artysty. Domysłem są też kolory i rząd małych kolców."
+      }
+    }
+  ],
+  "uncertain": [
+    {
+      "field": "timeRange",
+      "note": {
+        "en": "The age of the Kota Formation is debated. Only stage-level ages are available for the Barapasaurus beds, and the NHM dates (185–170 Ma) are mostly younger than the range used here.",
+        "pl": "Wiek formacji Kota jest przedmiotem dyskusji. Dla warstw z Barapasaurus dostępny jest tylko wiek na poziomie pięter, a daty podane przez NHM (185–170 mln lat temu) są w większości młodsze niż przyjęty tu zakres."
+      }
+    },
+    {
+      "field": "size.massKg",
+      "note": {
+        "en": "No mass estimate found in a source we could verify.",
+        "pl": "Nie znaleziono oszacowania masy w źródle, które moglibyśmy zweryfikować."
+      }
+    },
+    {
+      "field": "size.lengthM",
+      "note": {
+        "en": "Museum figures only, without a method; no measured or calculated length in a scientific paper could be checked.",
+        "pl": "Tylko dane muzealne, bez opisu metody; nie udało się sprawdzić zmierzonej ani obliczonej długości w publikacji naukowej."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "bandyopadhyay-2010",
+      "title": "Osteology of Barapasaurus tagorei (Dinosauria: Sauropoda) from the Early Jurassic of India",
+      "authors": "Bandyopadhyay, S.; Gillette, D. D.; Ray, S.; Sengupta, D. P.",
+      "year": 2010,
+      "publisher": "Palaeontology 53(3): 533–569",
+      "doi": "10.1111/j.1475-4983.2010.00933.x",
+      "url": "https://doi.org/10.1111/j.1475-4983.2010.00933.x",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "jain-1975",
+      "title": "The sauropod dinosaur from the Lower Jurassic Kota formation of India",
+      "authors": "Jain, S. L.; Kutty, T. S.; Roy-Chowdhury, T.; Chatterjee, S.",
+      "year": 1975,
+      "publisher": "Proceedings of the Royal Society of London. Series B, Biological Sciences 188(1091): 221–228",
+      "doi": "10.1098/rspb.1975.0014",
+      "url": "https://doi.org/10.1098/rspb.1975.0014",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "joyce-bandyopadhyay-2020",
+      "title": "A reevaluation of the basal turtle Indochelys spatulata from the Early-Middle Jurassic (Toarcian-Aalenian) of India, with descriptions of new material",
+      "authors": "Joyce, W. G.; Bandyopadhyay, S.",
+      "year": 2020,
+      "publisher": "PeerJ 8: e8542",
+      "doi": "10.7717/peerj.8542",
+      "url": "https://doi.org/10.7717/peerj.8542",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "mcphee-2016",
+      "title": "A revision of Sanpasaurus yaoi Young, 1944 from the Early Jurassic of China, and its relevance to the early evolution of Sauropoda (Dinosauria)",
+      "authors": "McPhee, B. W.; Upchurch, P.; Mannion, P. D.; Sullivan, C.; Butler, R. J.; Barrett, P. M.",
+      "year": 2016,
+      "publisher": "PeerJ 4: e2578",
+      "doi": "10.7717/peerj.2578",
+      "url": "https://doi.org/10.7717/peerj.2578",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "nhm",
+      "title": "Barapasaurus | Dino Directory",
+      "publisher": "Natural History Museum, London",
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/barapasaurus.html",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "isi-museum",
+      "title": "Geology Museum",
+      "publisher": "Museums of India (museum managed by the Indian Statistical Institute, Kolkata)",
+      "url": "https://shop.museumsofindia.org/node/470",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-taxon",
+      "title": "Barapasaurus (taxon 38656) and Barapasaurus tagorei (taxon 55547)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/taxa/list.json?name=Barapasaurus,Barapasaurus%20tagorei&show=attr,parent,class,ecospace",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-occs",
+      "title": "Occurrences of Barapasaurus (stratigraphy and location)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Barapasaurus&show=strat,loc,ref",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "lastReviewed": "2026-12-24"
+}
