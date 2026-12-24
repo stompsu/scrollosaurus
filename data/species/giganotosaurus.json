@@ -18,12 +18,14 @@
     "sourceIds": ["nhm-giganotosaurus"]
   },
   "timeRange": {
-    "startMa": 100,
-    "endMa": 95,
-    "sourceIds": ["nhm-giganotosaurus", "canale-2022", "pbdb-giganotosaurus-carolinii"],
+    "startMa": 111.4,
+    "startUncertaintyMa": 1.1,
+    "endMa": 106.8,
+    "endUncertaintyMa": 2.2,
+    "sourceIds": ["maniel-2026", "canale-2022", "pbdb-giganotosaurus-occs", "nhm-giganotosaurus"],
     "note": {
-      "en": "NHM gives about 100-95 Ma (early Late Cretaceous). Canale et al. (2022) place Giganotosaurus in the Candeleros Formation, just below the Huincul Formation. PBDB instead dates its occurrences to the Albian (113.2-106.3 Ma), in the Early Cretaceous.",
-      "pl": "NHM podaje około 100–95 mln lat temu (początek późnej kredy). Canale i in. (2022) umieszczają Giganotosaurus w formacji Candeleros, tuż poniżej formacji Huincul. PBDB natomiast datuje jego występowania na alb (113,2–106,3 mln lat temu), czyli na wczesną kredę."
+      "en": "A bracket for the rock layers, not for the animal itself. Canale et al. (2022) place Giganotosaurus in the Candeleros Formation. Maniel et al. (2026) dated volcanic ash in that formation to 111.4 Ma and in the Huincul Formation above it to 106.8 Ma. PBDB also gives Albian ages (113.2–106.3 Ma). NHM still gives the earlier estimate of about 100–95 Ma.",
+      "pl": "To przedział dla warstw skalnych, a nie dla samego zwierzęcia. Canale i in. (2022) umieszczają Giganotosaurus w formacji Candeleros. Maniel i in. (2026) datowali popiół wulkaniczny z tej formacji na 111,4 mln lat temu, a z leżącej nad nią formacji Huincul na 106,8 mln lat temu. PBDB również podaje wiek albski (113,2–106,3 mln lat temu). NHM nadal podaje wcześniejsze oszacowanie, około 100–95 mln lat temu."
     }
   },
   "periods": ["cretaceous"],
@@ -64,10 +66,10 @@
   },
   "summary": {
     "text": {
-      "en": "Giganotosaurus was a giant meat-eating dinosaur from Patagonia, in what is now Argentina, and lived roughly 100 million years ago. It may have been about 13 metres long. Its skull, about 1.6 metres long, is one of the largest theropod skulls ever found. Its long, blade-like teeth had serrated edges for slicing flesh. No complete skeleton has been found, so parts of its body are still unknown.",
-      "pl": "Giganotosaurus był olbrzymim mięsożernym dinozaurem z Patagonii, na terenie dzisiejszej Argentyny, żyjącym około 100 milionów lat temu. Mógł mieć około 13 metrów długości. Jego czaszka, długa na około 1,6 metra, jest jedną z największych znanych czaszek teropodów. Długie zęby w kształcie ostrzy miały piłkowane krawędzie do cięcia mięsa. Nie znaleziono kompletnego szkieletu, więc części jego ciała wciąż nie znamy."
+      "en": "Giganotosaurus was a giant meat-eating dinosaur from Patagonia, in what is now Argentina. New dating of its rocks suggests that it lived roughly 110 million years ago, earlier than long thought. It may have been about 13 metres long. Its skull, about 1.6 metres long, is one of the largest theropod skulls ever found. Its long, blade-like teeth had serrated edges for slicing flesh. No complete skeleton has been found, so parts of its body are still unknown.",
+      "pl": "Giganotosaurus był olbrzymim mięsożernym dinozaurem z Patagonii, na terenie dzisiejszej Argentyny. Nowe datowanie skał, z których pochodzi, sugeruje, że żył około 110 milionów lat temu, wcześniej, niż długo sądzono. Mógł mieć około 13 metrów długości. Jego czaszka, długa na około 1,6 metra, jest jedną z największych znanych czaszek teropodów. Długie zęby w kształcie ostrzy miały piłkowane krawędzie do cięcia mięsa. Nie znaleziono kompletnego szkieletu, więc części jego ciała wciąż nie znamy."
     },
-    "sourceIds": ["nhm-giganotosaurus", "canale-2022"]
+    "sourceIds": ["nhm-giganotosaurus", "canale-2022", "maniel-2026"]
   },
   "funFacts": [
     {
@@ -93,8 +95,8 @@
     {
       "field": "timeRange",
       "note": {
-        "en": "Sources disagree on the age of the Candeleros Formation fossils: NHM gives 100-95 Ma (Cenomanian), PBDB gives Albian ages (113.2-106.3 Ma). The NHM range is used until a radiometric date for the Giganotosaurus level is verified.",
-        "pl": "Źródła nie zgadzają się co do wieku skamieniałości z formacji Candeleros: NHM podaje 100–95 mln lat temu (cenoman), PBDB – wiek albski (113,2–106,3 mln lat temu). Do czasu zweryfikowania datowania radiometrycznego poziomu z Giganotosaurus używany jest zakres NHM."
+        "en": "The Albian ash dates come from a single 2026 study, which we could read only as an abstract, and we could not check how close the dated ash is to the Giganotosaurus finds. Earlier studies placed the formation in the Cenomanian (early Late Cretaceous). PBDB also lists one occurrence from the younger Huincul Formation.",
+        "pl": "Albskie daty popiołu pochodzą z jednego badania z 2026 roku, które mogliśmy przeczytać tylko w formie streszczenia, i nie udało się sprawdzić, jak blisko znalezisk Giganotosaurus leży datowany popiół. Wcześniejsze badania zaliczały formację do cenomanu (początek późnej kredy). PBDB wymienia też jedno znalezisko z młodszej formacji Huincul."
       }
     },
     {
@@ -156,7 +158,17 @@
       "doi": "10.1371/journal.pbio.1001853",
       "url": "https://doi.org/10.1371/journal.pbio.1001853",
       "accessed": "2026-11-22"
+    },
+    {
+      "id": "maniel-2026",
+      "title": "Albian zircon U-Pb crystallization ages from tuff beds in the Candeleros and Huincul formations, Neuquén Basin, Argentina",
+      "authors": "Maniel I.J., Almeida R., Kimbrough D.L., de la Puente G.S., Garrido A.C., Bellardini F., Mahoney J.B.",
+      "year": 2026,
+      "publisher": "Gondwana Research 159: 193-204",
+      "doi": "10.1016/j.gr.2026.06.020",
+      "url": "https://doi.org/10.1016/j.gr.2026.06.020",
+      "accessed": "2026-12-24"
     }
   ],
-  "lastReviewed": "2026-11-22"
+  "lastReviewed": "2026-12-24"
 }

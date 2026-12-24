@@ -16,14 +16,20 @@ credited images.
 
 ⚑ = flagged `uncertain`, with a note in the record.
 
-## For the owner to decide
+## Giganotosaurus and Argentinosaurus redated
 
-**Buitreraptor and Giganotosaurus now have different ages for the same rocks.** Maniel et al. (2026) dated
-volcanic ash in the Candeleros Formation to 111.4 ± 1.1 Ma, and in the Huincul Formation above it to
-106.8 ± 2.2 Ma: 10–15 million years older than thought. Buitreraptor uses these dates. Giganotosaurus still
-shows 100–95 Ma, and its note says that range holds until a radiometric date is verified. Argentinosaurus,
-from the Huincul Formation, shows 100.5–89.8 Ma. Both were left alone here. Only the abstract of the new
-study could be read.
+Maniel et al. (2026) dated volcanic ash in the Candeleros Formation to 111.4 ± 1.1 Ma, and in the Huincul
+Formation above it to 106.8 ± 2.2 Ma: 10–15 million years older than thought. Buitreraptor uses these dates,
+and the owner approved updating the two existing species from the same rocks:
+
+| Species         | Formation  | Before        | Now         |
+| --------------- | ---------- | ------------- | ----------- |
+| Giganotosaurus  | Candeleros | 100–95 Ma     | 111.4–106.8 |
+| Argentinosaurus | Huincul    | 100.5–89.8 Ma | 110.1–106.3 |
+
+Argentinosaurus uses PBDB's Middle Albian bounds, which contain the central value of the new ash date. Both stay flagged: only the
+abstract of the new study could be read, and an earlier dating to 88 ± 3 Ma for the Huincul Formation (from
+altered ash, as Garrido 2010 warns) disagrees with it.
 
 ## Notable choices
 
