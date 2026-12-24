@@ -229,3 +229,15 @@ test('Back and Forward restore the window stored in each entry', async ({ page }
   await expect(drawer(page).getByRole('heading', { level: 2 })).toHaveText('Carnotaurus');
   await expectWindow(other);
 });
+
+test('the longest genus name leaves the close button on a 320 px screen', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  await page.goto('./species/carcharodontosaurus');
+  await expect(drawer(page)).toBeVisible();
+  await expect(drawer(page).locator('.sc-drawer-header > button')).toBeInViewport({ ratio: 1 });
+  // The name shrinks to fit on one line rather than breaking in the middle of the word.
+  const lines = await drawer(page)
+    .locator('.sc-drawer-title i')
+    .evaluate((el) => el.getClientRects().length);
+  expect(lines).toBe(1);
+});

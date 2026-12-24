@@ -423,10 +423,18 @@ h3 {
   padding: 1rem 1.25rem 0.75rem;
   border-bottom: 1px solid var(--sc-border);
 }
+/* Long genus names must never push the close button off a narrow screen. */
+.sc-drawer-header > div {
+  min-width: 0;
+}
+.sc-drawer-header > button {
+  flex-shrink: 0;
+}
 .sc-drawer-title {
   font-family: var(--sc-font-display);
-  font-size: 1.75rem;
+  font-size: clamp(1.25rem, 6.25vw, 1.75rem);
   line-height: 1.2;
+  overflow-wrap: anywhere;
 }
 .sc-drawer-title:focus {
   outline: none;
