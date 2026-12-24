@@ -49,8 +49,8 @@
       "value": [0.42, 0.42],
       "sourceIds": ["gao-2012"],
       "note": {
-        "en": "Single estimate, about 420 g, for the smaller second specimen (Gao et al. 2012). The larger first specimen was probably heavier.",
-        "pl": "Pojedyncze oszacowanie, około 420 g, dla mniejszego, drugiego okazu (Gao i in. 2012). Większy, pierwszy okaz był prawdopodobnie cięższy."
+        "en": "Single estimate, about 420 g, for the smaller second specimen (Gao et al. 2012). No estimate for the larger first specimen was found.",
+        "pl": "Pojedyncze oszacowanie, około 420 g, dla mniejszego, drugiego okazu (Gao i in. 2012). Nie znaleziono oszacowania dla większego, pierwszego okazu."
       }
     }
   },
@@ -84,10 +84,15 @@
     },
     {
       "text": {
-        "en": "How were these animals buried in such lifelike poses? The 2004 study pointed to sudden burial, perhaps in volcanic ash. A 2024 study of the same beds argues instead that burrows collapsed on the animals inside.",
-        "pl": "Jak te zwierzęta zostały pogrzebane w tak naturalnych pozach? Badanie z 2004 roku wskazywało na nagłe zasypanie, być może popiołem wulkanicznym. Autorzy badania tych samych warstw z 2024 roku uważają natomiast, że na zwierzęta zawaliły się nory, w których przebywały."
+        "en": "How were these animals buried in such lifelike poses? The 2004 study pointed to sudden burial, perhaps in volcanic ash. A 2024 study of the same beds argues instead that burrows collapsed on the animals inside. A 2025 reply said a gentle flood or mudflow could explain the evidence too, but the authors disagreed.",
+        "pl": "Jak te zwierzęta zostały pogrzebane w tak naturalnych pozach? Badanie z 2004 roku wskazywało na nagłe zasypanie, być może popiołem wulkanicznym. Autorzy badania tych samych warstw z 2024 roku uważają natomiast, że na zwierzęta zawaliły się nory, w których przebywały. W odpowiedzi z 2025 roku wskazano, że dowody może tłumaczyć także łagodna powódź lub spływ błotny, lecz autorzy się z tym nie zgodzili."
       },
-      "sourceIds": ["xu-norell-2004", "maclennan-2024"]
+      "sourceIds": [
+        "xu-norell-2004",
+        "maclennan-2024",
+        "emery-wetherell-2025",
+        "maclennan-reply-2025"
+      ]
     }
   ],
   "famous": false,
@@ -180,6 +185,26 @@
       "publisher": "PNAS 121(47): e2322875121",
       "doi": "10.1073/pnas.2322875121",
       "url": "https://doi.org/10.1073/pnas.2322875121",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "emery-wetherell-2025",
+      "title": "Burrow collapse is not the only explanation for rapid, noncatastrophic preservation of 3D dinosaurs",
+      "authors": "Emery-Wetherell M.M.",
+      "year": 2025,
+      "publisher": "PNAS 122(3): e2423019122",
+      "doi": "10.1073/pnas.2423019122",
+      "url": "https://doi.org/10.1073/pnas.2423019122",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "maclennan-reply-2025",
+      "title": "Reply to Emery-Wetherell: Taphonomy of Lujiatun 3D dinosaurs is inconsistent with death and burial by lahars",
+      "authors": "MacLennan S.A. et al.",
+      "year": 2025,
+      "publisher": "PNAS 122(3): e2423567122",
+      "doi": "10.1073/pnas.2423567122",
+      "url": "https://doi.org/10.1073/pnas.2423567122",
       "accessed": "2026-12-24"
     },
     {
