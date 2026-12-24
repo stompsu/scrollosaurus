@@ -76,8 +76,8 @@
   },
   "summary": {
     "text": {
-      "en": "Sauropelta was an armoured plant eater, about 6.5 metres long, that lived in what is now Montana and Wyoming in the Cretaceous. It was a nodosaurid, a cousin of Ankylosaurus. Bony armour covered its body, with spines on its neck and large ones at its shoulders. Unlike Ankylosaurus, it had no tail club, and the bones near the end of its tail were not locked into a stiff handle.",
-      "pl": "Sauropelta był opancerzonym roślinożercą o długości około 6,5 metra, który żył w kredzie na terenach dzisiejszej Montany i Wyomingu. Należał do nodozaurów, kuzynów Ankylosaurus. Jego ciało okrywał kostny pancerz, z kolcami na szyi i dużymi kolcami na barkach. W odróżnieniu od Ankylosaurus nie miał buławy na ogonie, a kości w pobliżu jego końca nie były zablokowane w sztywny trzonek."
+      "en": "Sauropelta was an armoured plant eater, about 6.5 metres long, that lived in what is now Montana and Wyoming in the Cretaceous. It was a nodosaurid, a cousin of Ankylosaurus. Bony armour covered its body, with spines on its neck and large ones at its shoulders. Unlike Ankylosaurus, it had no tail club.",
+      "pl": "Sauropelta był opancerzonym roślinożercą o długości około 6,5 metra, który żył w kredzie na terenach dzisiejszej Montany i Wyomingu. Należał do nodozaurów, kuzynów Ankylosaurus. Jego ciało okrywał kostny pancerz, z kolcami na szyi i dużymi kolcami na barkach. W odróżnieniu od Ankylosaurus nie miał buławy na ogonie."
     },
     "sourceIds": ["nhm-sauropelta", "pbdb-taxa", "pbdb-occs", "kirkland-2013", "arbour-currie-2015"]
   },
@@ -96,12 +96,12 @@
       "commonsFile": "File:Sauropelta armor.jpg",
       "kind": "fossil",
       "alt": {
-        "en": "Rows of bony armour plates from the back of Sauropelta, laid out flat in a museum case.",
-        "pl": "Rzędy kostnych płyt pancerza z grzbietu Sauropelta, ułożone płasko w muzealnej gablocie."
+        "en": "Rows of bony armour plates from the back of Sauropelta, mounted on a panel in a museum case, with part of the tail curving away on the right.",
+        "pl": "Rzędy kostnych płyt pancerza z grzbietu Sauropelta, zamocowane na panelu w muzealnej gablocie; po prawej wygięty fragment ogona."
       },
       "note": {
-        "en": "Only the armour is shown, seen from above, at the American Museum of Natural History in New York.",
-        "pl": "Widać tylko pancerz, od góry; eksponat w American Museum of Natural History w Nowym Jorku."
+        "en": "The armour is seen from above. On display at the American Museum of Natural History in New York.",
+        "pl": "Pancerz widziany od góry. Eksponat w American Museum of Natural History w Nowym Jorku."
       }
     }
   ],

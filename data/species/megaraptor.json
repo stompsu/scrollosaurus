@@ -26,7 +26,7 @@
     "confidence": "established",
     "sourceIds": ["porfiri-2007", "ibiricu-2025", "pbdb-taxon"],
     "note": {
-      "en": "Porfiri et al. (2007) see the sharp-edged hand claw as a tool for seizing prey and suppose that Megaraptor was a hunter, though they say diet is hard to infer from such bones alone. No stomach contents are known to us. In a relative, Joaquinraptor, a crocodile-like reptile's arm bone lay between the jaws; Ibiricu et al. (2025) think it may show what megaraptorids ate, but do not rule out coincidence.",
+      "en": "Porfiri et al. (2007) see the hand claw, with its sharp lower edge, as a tool for seizing prey and suppose that Megaraptor was a hunter, though they say diet is hard to infer from such bones alone. No stomach contents are known to us. In a relative, Joaquinraptor, a crocodile-like reptile's arm bone lay between the jaws; Ibiricu et al. (2025) think it may show what megaraptorids ate, but do not rule out coincidence.",
       "pl": "Porfiri i in. (2007) uważają pazur dłoni o ostrej dolnej krawędzi za narzędzie do chwytania ofiar i przypuszczają, że Megaraptor był łowcą, choć zaznaczają, że z samych takich kości trudno odczytać dietę. Nie znamy żadnych doniesień o zawartości żołądka. U krewnego, Joaquinraptor, między szczękami leżała kość ramienna gada podobnego do krokodyla; według Ibiricu i in. (2025) może ona wskazywać, co jadły megaraptorydy, ale autorzy nie wykluczają przypadku."
     }
   },
@@ -50,11 +50,11 @@
       }
     },
     "massKg": {
-      "value": [2500, 2500],
-      "sourceIds": ["porfiri-2008"],
+      "value": [1036, 2500],
+      "sourceIds": ["ibiricu-2025", "porfiri-2008"],
       "note": {
-        "en": "Porfiri et al. (2008) give 2.5 tonnes in a fact box, without saying how it was estimated.",
-        "pl": "Porfiri i in. (2008) podają 2,5 tony w ramce z danymi, bez wyjaśnienia, jak to oszacowano."
+        "en": "Ibiricu et al. (2025) list 1,036 kg for a partial skeleton from the same formation that probably belongs to Megaraptor. Porfiri et al. (2008) give 2.5 tonnes in a fact box, without saying how it was estimated.",
+        "pl": "Ibiricu i in. (2025) podają 1036 kg dla niekompletnego szkieletu z tej samej formacji, który prawdopodobnie należy do Megaraptor. Porfiri i in. (2008) podają 2,5 tony w ramce z danymi, bez wyjaśnienia, jak to oszacowano."
       }
     }
   },
@@ -145,8 +145,8 @@
     {
       "field": "size.massKg",
       "note": {
-        "en": "A single figure, given without a method.",
-        "pl": "Pojedyncza wartość podana bez metody."
+        "en": "The lower figure is for a skeleton that is only probably Megaraptor; the higher one is given without a method.",
+        "pl": "Niższa wartość dotyczy szkieletu, który tylko prawdopodobnie należy do Megaraptor; wyższą podano bez metody."
       }
     }
   ],
