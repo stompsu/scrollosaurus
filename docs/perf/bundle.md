@@ -82,4 +82,5 @@ check in `tests/e2e/bundle.spec.ts` therefore holds the entry plus the credits c
 
 ## Species batch 6 measurement (112 species)
 
-The entry is 199.7 kB on macOS (about 200.2 kB on CI) after five more species, 0.2 kB each as predicted.
+The entry is 199.7 kB on macOS (about 200.2 kB on CI) after five more species, 0.2 kB each as predicted. Entry plus credits: 213.8 kB
+(limit 225 kB).
