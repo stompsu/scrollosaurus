@@ -165,3 +165,16 @@ test('switching language relabels the timeline bands at once', async ({ page }) 
   await expect(page.locator('.tl-band-label').filter({ hasText: /^Jura$/ })).toHaveCount(1);
   await expect(page.locator('.tl-band-label').filter({ hasText: /^Jurassic$/ })).toHaveCount(0);
 });
+
+test('a Polish page draws its letters from the small Polish font files', async ({ page }) => {
+  const fonts: string[] = [];
+  page.on('request', (request) => {
+    if (request.url().endsWith('.woff2')) fonts.push(request.url());
+  });
+  await page.goto('./pl/species/tyrannosaurus');
+  await expect(page.getByTestId('species-drawer')).toBeVisible();
+  await page.evaluate(() => document.fonts.ready);
+  expect(fonts.filter((url) => url.includes('-polish-'))).toHaveLength(2);
+  // The full extended Latin files are 53 kB, and cost the page its Lighthouse margin.
+  expect(fonts.filter((url) => url.includes('-latin-ext-'))).toEqual([]);
+});

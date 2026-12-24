@@ -1,0 +1,221 @@
+{
+  "slug": "mei",
+  "scientificName": "Mei long",
+  "genus": "Mei",
+  "nameMeaning": {
+    "text": {
+      "en": "sleeping soundly",
+      "pl": "śpiący głęboko"
+    },
+    "sourceIds": ["xu-norell-2004"]
+  },
+  "group": "troodontidae",
+  "groupSourceIds": ["xu-norell-2004", "gao-2012", "pbdb-mei"],
+  "isDinosaur": true,
+  "taxonomy": {
+    "status": "valid"
+  },
+  "diet": {
+    "value": "omnivore",
+    "confidence": "debated",
+    "sourceIds": ["fan-2026", "pbdb-mei"],
+    "note": {
+      "en": "The diet of Mei itself has not been tested directly. In a review of troodontid diets, Fan et al. (2026) tentatively favour omnivory dominated by animal food for early members of the wider group. They note that teeth without serrations, like those of Mei, seem poorly suited to slicing meat and may point to small prey swallowed whole. PBDB lists Mei as a carnivore and omnivore.",
+      "pl": "Diety samego Mei nie zbadano bezpośrednio. W przeglądzie diet troodontydów Fan i in. (2026) ostrożnie skłaniają się ku wszystkożerności z przewagą pokarmu zwierzęcego u wczesnych przedstawicieli szerszej grupy. Zauważają, że zęby bez ząbkowania, takie jak u Mei, wydają się słabo przystosowane do krojenia mięsa i mogą wskazywać na drobną zdobycz połykaną w całości. PBDB określa Mei jako mięsożercę i wszystkożercę."
+    }
+  },
+  "timeRange": {
+    "startMa": 125.755,
+    "startUncertaintyMa": 0.061,
+    "endMa": 124.122,
+    "endUncertaintyMa": 0.048,
+    "sourceIds": ["zhong-2021", "maclennan-2024", "xu-norell-2004", "gao-2012", "pbdb-mei-occs"],
+    "note": {
+      "en": "Both described specimens come from the Lujiatun beds, at the base of the Yixian Formation. The range is the U-Pb bracket for the whole Yixian Formation in the Jin-Yang basin (Zhong et al. 2021), so Mei probably belongs near its older end. PBDB's stage-based range is wider (125.77–119.57 Ma). The 2004 description gave an older estimate, between 139 and 128 Ma.",
+      "pl": "Oba opisane okazy pochodzą z warstw Lujiatun, u podstawy formacji Yixian. Podany zakres to przedział datowania U-Pb dla całej formacji Yixian w basenie Jin-Yang (Zhong i in. 2021), więc Mei prawdopodobnie należy umieścić blisko jego starszego końca. Zakres w PBDB, oparty na piętrach, jest szerszy (125,77–119,57 mln lat temu). W opisie z 2004 roku podano starszy wiek, między 139 a 128 mln lat temu."
+    }
+  },
+  "periods": ["cretaceous"],
+  "size": {
+    "lengthM": {
+      "value": [0.325, 0.53],
+      "sourceIds": ["gao-2012", "xu-norell-2004"],
+      "note": {
+        "en": "Total lengths of two specimens. The first, about 53 cm long, was not yet adult but was approaching maturity (Xu and Norell 2004). The second is smaller, about 32.5 cm and not more than 40 cm, yet its bone structure suggests a mature animal (Gao et al. 2012).",
+        "pl": "Całkowite długości dwóch okazów. Pierwszy, długości około 53 cm, nie był jeszcze dorosły, ale zbliżał się do dojrzałości (Xu i Norell 2004). Drugi jest mniejszy, ma około 32,5 cm i nie więcej niż 40 cm, a mimo to budowa jego kości wskazuje na dojrzałe zwierzę (Gao i in. 2012)."
+      }
+    },
+    "massKg": {
+      "value": [0.42, 0.42],
+      "sourceIds": ["gao-2012"],
+      "note": {
+        "en": "Single estimate, about 420 g, for the smaller second specimen (Gao et al. 2012). No estimate for the larger first specimen was found.",
+        "pl": "Pojedyncze oszacowanie, około 420 g, dla mniejszego, drugiego okazu (Gao i in. 2012). Nie znaleziono oszacowania dla większego, pierwszego okazu."
+      }
+    }
+  },
+  "locations": [
+    {
+      "continent": "asia",
+      "countryCode": "CN",
+      "formation": "Yixian",
+      "sourceIds": ["xu-norell-2004", "gao-2012", "pbdb-mei-occs"]
+    }
+  ],
+  "discovery": {
+    "describedBy": "Xu & Norell",
+    "year": 2004,
+    "sourceIds": ["xu-norell-2004"]
+  },
+  "summary": {
+    "text": {
+      "en": "Mei was a tiny, bird-like dinosaur that lived about 125 million years ago in what is now north-eastern China. The first skeleton, about half a metre long, was found curled up like a sleeping bird: legs folded beneath the body and head tucked beside an arm. Its full name, Mei long, comes from Chinese words for sleeping soundly and dragon. A second skeleton was later described in almost the same pose, but mirrored.",
+      "pl": "Mei był malutkim, podobnym do ptaka dinozaurem, który żył około 125 milionów lat temu na terenie dzisiejszych północno-wschodnich Chin. Pierwszy szkielet, długości około pół metra, znaleziono zwinięty jak śpiący ptak: z nogami podwiniętymi pod ciało i głową wtuloną obok przedniej kończyny. Pełna nazwa, Mei long, pochodzi od chińskich słów oznaczających głęboki sen i smoka. Później opisano drugi szkielet w niemal takiej samej pozie, lecz w lustrzanym odbiciu."
+    },
+    "sourceIds": ["xu-norell-2004", "gao-2012", "zhong-2021"]
+  },
+  "funFacts": [
+    {
+      "text": {
+        "en": "Birds that sleep with their heads tucked in lose less heat. The scientists who named Mei saw its pose as one of several hints that such dinosaurs kept a steady body temperature, as birds do.",
+        "pl": "Ptaki śpiące z wtuloną głową tracą mniej ciepła. Naukowcy, którzy nazwali Mei, uznali jego pozę za jedną z kilku wskazówek, że takie dinozaury utrzymywały stałą temperaturę ciała, tak jak ptaki."
+      },
+      "sourceIds": ["xu-norell-2004"]
+    },
+    {
+      "text": {
+        "en": "How were these animals buried in such lifelike poses? The 2004 study pointed to sudden burial, perhaps in volcanic ash. A 2024 study of the same beds argues instead that burrows collapsed on the animals inside. A 2025 reply said a gentle flood or mudflow could explain the evidence too, but the authors disagreed.",
+        "pl": "Jak te zwierzęta zostały pogrzebane w tak naturalnych pozach? Badanie z 2004 roku wskazywało na nagłe zasypanie, być może popiołem wulkanicznym. Autorzy badania tych samych warstw z 2024 roku uważają natomiast, że na zwierzęta zawaliły się nory, w których przebywały. W odpowiedzi z 2025 roku wskazano, że dowody może tłumaczyć także łagodna powódź lub spływ błotny, lecz autorzy się z tym nie zgodzili."
+      },
+      "sourceIds": ["xu-norell-2004", "maclennan-2024", "emery-wetherell-2025", "olsen-2025"]
+    }
+  ],
+  "famous": false,
+  "images": [
+    {
+      "commonsFile": "File:Mei long holotype (cropped).jpg",
+      "kind": "fossil",
+      "alt": {
+        "en": "Curled-up skeleton of Mei with its tail wrapped around its body.",
+        "pl": "Zwinięty szkielet Mei z ogonem owiniętym wokół ciała."
+      }
+    }
+  ],
+  "uncertain": [
+    {
+      "field": "diet",
+      "note": {
+        "en": "Inferred from its teeth and its relatives; no gut contents of Mei are reported in the sources read for this record.",
+        "pl": "Wniosek na podstawie zębów i krewnych; źródła przeczytane na potrzeby tego wpisu nie informują o zawartości przewodu pokarmowego Mei."
+      }
+    },
+    {
+      "field": "timeRange",
+      "note": {
+        "en": "The bracket covers the whole Yixian Formation, not just the Lujiatun beds. MacLennan et al. (2024) dated a Lujiatun sample to about 125.88 Ma, slightly older than the start used here, and argue that the formation near Sihetun was laid down much faster than the bracket suggests.",
+        "pl": "Przedział obejmuje całą formację Yixian, a nie tylko warstwy Lujiatun. MacLennan i in. (2024) datowali próbkę z Lujiatun na około 125,88 mln lat temu, czyli nieco wcześniej niż przyjęty tu początek, i uważają, że formacja w okolicach Sihetun osadziła się znacznie szybciej, niż wskazuje ten przedział."
+      }
+    },
+    {
+      "field": "size.lengthM",
+      "note": {
+        "en": "Only two specimens were measured, and the larger one was not fully grown, so the largest adult size is unknown.",
+        "pl": "Zmierzono tylko dwa okazy, a większy z nich nie był w pełni wyrośnięty, więc największe rozmiary dorosłych osobników nie są znane."
+      }
+    },
+    {
+      "field": "size.massKg",
+      "note": {
+        "en": "One estimate for the smaller specimen only; no mass for the larger one was found.",
+        "pl": "Jedno oszacowanie, tylko dla mniejszego okazu; nie znaleziono masy większego."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "xu-norell-2004",
+      "title": "A new troodontid dinosaur from China with avian-like sleeping posture",
+      "authors": "Xu X., Norell M.A.",
+      "year": 2004,
+      "publisher": "Nature 431: 838-841",
+      "doi": "10.1038/nature02898",
+      "url": "https://doi.org/10.1038/nature02898",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "gao-2012",
+      "title": "A Second Soundly Sleeping Dragon: New Anatomical Details of the Chinese Troodontid Mei long with Implications for Phylogeny and Taphonomy",
+      "authors": "Gao C., Morschhauser E.M., Varricchio D.J., Liu J., Zhao B.",
+      "year": 2012,
+      "publisher": "PLoS ONE 7(9): e45203",
+      "doi": "10.1371/journal.pone.0045203",
+      "url": "https://doi.org/10.1371/journal.pone.0045203",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "fan-2026",
+      "title": "Diet of bird-like troodontid dinosaurs: synthesis of a contentious clade",
+      "authors": "Fan Y.C., Miller C.V., Pittman M.",
+      "year": 2026,
+      "publisher": "Biological Reviews 101(4): 1760-1778",
+      "doi": "10.1002/brv.70145",
+      "url": "https://doi.org/10.1002/brv.70145",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "zhong-2021",
+      "title": "High-precision geochronological constraints on the duration of 'Dinosaur Pompeii' and the Yixian Formation",
+      "authors": "Zhong Y., Huyskens M.H., Yin Q.-Z., Wang Y., Ma Q., Xu Y.-G.",
+      "year": 2021,
+      "publisher": "National Science Review 8(6): nwab063",
+      "doi": "10.1093/nsr/nwab063",
+      "url": "https://doi.org/10.1093/nsr/nwab063",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "maclennan-2024",
+      "title": "Extremely rapid, yet noncatastrophic, preservation of the flattened-feathered and 3D dinosaurs of the Early Cretaceous of China",
+      "authors": "MacLennan S.A., Sha J., Olsen P.E., Kinney S.T., Chang C., Fang Y., Liu J., Slibeck B.B., Chen E., Schoene B.",
+      "year": 2024,
+      "publisher": "PNAS 121(47): e2322875121",
+      "doi": "10.1073/pnas.2322875121",
+      "url": "https://doi.org/10.1073/pnas.2322875121",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "emery-wetherell-2025",
+      "title": "Burrow collapse is not the only explanation for rapid, noncatastrophic preservation of 3D dinosaurs",
+      "authors": "Emery-Wetherell M.M.",
+      "year": 2025,
+      "publisher": "PNAS 122(3): e2423019122",
+      "doi": "10.1073/pnas.2423019122",
+      "url": "https://doi.org/10.1073/pnas.2423019122",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "olsen-2025",
+      "title": "Reply to Emery-Wetherell: Taphonomy of Lujiatun 3D dinosaurs is inconsistent with death and burial by lahars",
+      "authors": "Olsen P.E. et al.",
+      "year": 2025,
+      "publisher": "PNAS 122(3): e2423567122",
+      "doi": "10.1073/pnas.2423567122",
+      "url": "https://doi.org/10.1073/pnas.2423567122",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-mei",
+      "title": "Mei (taxon 68249) and Mei long",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/taxa/list.json?name=Mei&rel=all_children&show=attr,app,parent,ecospace,class",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-mei-occs",
+      "title": "Mei long occurrences (taxon 68250)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Mei%20long&show=loc,strat,time,attr,ref",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "lastReviewed": "2026-12-24"
+}

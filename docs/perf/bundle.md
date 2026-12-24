@@ -79,3 +79,16 @@ CI, whose zlib compresses the same file about 0.44 kB less. Plan against CI's fi
 Pages that show images still download both, so this moves bytes more than it removes them. A second
 check in `tests/e2e/bundle.spec.ts` therefore holds the entry plus the credits chunk within 225 kB
 (212.0 kB now on macOS). Raise either limit only with a reason in the PR.
+
+## Species batch 6 measurement (112 species)
+
+The entry is 199.7 kB on macOS (about 200.2 kB on CI) after five more species, 0.2 kB each as predicted. Entry plus credits: 213.8 kB
+(limit 225 kB).
+
+## Polish letters in their own font files
+
+Since the credits chunk, `/pl/species/tyrannosaurus/` had scored 88 in CI's Lighthouse run (gate 90), on
+`main` too. The earlier 95 was flattering: the first render came late enough for the service worker to
+serve the fonts and image from its cache, so Lighthouse counted them as free. Polish pages now load 12 kB
+of Polish letters instead of 53 kB of extended Latin (`src/styles/fonts`): 88–90 → 91–92 locally.
+Measured but not done: a 720 px size of every image would add about one more point.

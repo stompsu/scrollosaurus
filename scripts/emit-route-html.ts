@@ -1,7 +1,7 @@
 /**
  * After `vite build`, writes dist/<path>/index.html for every static route so GitHub Pages
  * serves deep links with a 200 status, in English and under pl/ in Polish (with lang="pl" in the
- * HTML, a preload of the Polish strings, so the language is right before the app starts, and the
+ * HTML, preloads of the Polish strings and letters, so the language is right before the app starts, and the
  * Polish web app manifest). Pages that show images also preload the image
  * credits, and species pages their main image.
  * dist/404.html renders the not-found page.
@@ -43,6 +43,20 @@ function preloadLink(name: string): string {
   return `<link rel="modulepreload" crossorigin href="${siteBase}assets/${chunks[0] ?? ''}">`;
 }
 
+/** Preload links for the Polish letters of both fonts (src/styles/fonts), needed by any Polish page. */
+function polishFontPreloads(): string {
+  const fonts = assets.filter((f) => /-polish-wght-normal-[\w-]+\.woff2$/.test(f));
+  if (fonts.length !== 2) {
+    throw new Error(`Expected two Polish font files in dist/assets, found ${String(fonts.length)}`);
+  }
+  return fonts
+    .map(
+      (f) =>
+        `<link rel="preload" as="font" type="font/woff2" href="${siteBase}assets/${f}" crossorigin="">`,
+    )
+    .join('\n  ');
+}
+
 function withPreload(page: string, link: string): string {
   return page.replace('</head>', `${link}\n  </head>`);
 }
@@ -54,7 +68,7 @@ const polishHtml = withPreload(
   html
     .replace('<html lang="en">', '<html lang="pl">')
     .replace(manifestLink, `<link rel="manifest" href="${siteBase}pl/manifest.webmanifest">`),
-  preloadLink('i18n-pl'),
+  `${preloadLink('i18n-pl')}\n  ${polishFontPreloads()}`,
 );
 
 // Pages with images wait for the image credits (src/lib/image-credits-loader.ts), so they preload

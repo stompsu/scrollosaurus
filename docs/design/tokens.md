@@ -48,7 +48,7 @@ The bands keep the same fills in both themes. Epoch and stage bands are darker s
 | `--sc-font-display` | Fraunces (variable, optical sizes)    | Headings |
 | `--sc-font-body`    | Atkinson Hyperlegible Next (variable) | Body, UI |
 
-Both are SIL Open Font License fonts from the `@fontsource-variable/*` packages, bundled and served from the site (no font CDN requests). The Latin subsets are preloaded in the built `index.html` (`preloadFonts` in `vite.config.ts`), so text doesn't shift when the fonts swap in. System fonts are the fallback.
+Both are SIL Open Font License fonts from the `@fontsource-variable/*` packages, bundled and served from the site (no font CDN requests). The Latin subsets are preloaded in the built `index.html` (`preloadFonts` in `vite.config.ts`), so text doesn't shift when the fonts swap in. Polish pages also preload two small files with just the Polish letters (`src/styles/fonts`), instead of 53 kB of extended Latin. System fonts are the fallback.
 
 ## Background art
 

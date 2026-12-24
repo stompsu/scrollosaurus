@@ -1,0 +1,230 @@
+{
+  "slug": "kulindadromeus",
+  "scientificName": "Kulindadromeus zabaikalicus",
+  "genus": "Kulindadromeus",
+  "nameMeaning": {
+    "text": {
+      "en": "Kulinda runner",
+      "pl": "biegacz z Kulindy"
+    },
+    "sourceIds": ["vergano-2014"]
+  },
+  "group": "ornithischia",
+  "groupSourceIds": ["godefroit-2014", "maidment-2025", "pbdb-taxon"],
+  "isDinosaur": true,
+  "taxonomy": {
+    "status": "valid",
+    "note": {
+      "en": "Three other dinosaurs were named from the same Kulinda site: Kulindapteryx, Daurosaurus and Lepidocheirosaurus. Cincotta et al. (2019) consider those names doubtful and very likely the same animal as Kulindadromeus; PBDB keeps them separate.",
+      "pl": "Na podstawie znalezisk z tego samego stanowiska Kulinda nazwano trzy inne dinozaury: Kulindapteryx, Daurosaurus i Lepidocheirosaurus. Cincotta i in. (2019) uznają te nazwy za wątpliwe i bardzo prawdopodobnie odnoszące się do tego samego zwierzęcia co Kulindadromeus; PBDB zachowuje je jako odrębne."
+    },
+    "sourceIds": ["cincotta-2019", "pbdb-kulinda"]
+  },
+  "diet": {
+    "value": "herbivore",
+    "confidence": "established",
+    "sourceIds": ["bristol", "pbdb-ecospace"]
+  },
+  "timeRange": {
+    "startMa": 168.2,
+    "endMa": 165.3,
+    "sourceIds": ["cincotta-2019", "pbdb-occs"],
+    "note": {
+      "en": "Stage-based: Cincotta et al. (2019) date the Kulinda site to the Bathonian from fossil pollen and spores and from uranium–lead dating of mineral grains, which shows that the rocks are no older than 172.8 ± 1.6 Ma. They give 168.3 ± 1.3 to 166.1 ± 1.2 Ma; the Ma values here are the ICS v2024/12 Bathonian boundaries, which PBDB also uses. Earlier estimates placed the site in the Late Jurassic to Early Cretaceous.",
+      "pl": "Na podstawie piętra: Cincotta i in. (2019) datują stanowisko Kulinda na baton na podstawie kopalnych pyłków i zarodników oraz datowania ziaren minerałów metodą uranowo-ołowiową, które wskazuje, że skały nie są starsze niż 172,8 ± 1,6 mln lat. Podają przedział od 168,3 ± 1,3 do 166,1 ± 1,2 mln lat temu; użyte tu wartości to granice batonu według ICS v2024/12, stosowane także w PBDB. Wcześniejsze szacunki umieszczały stanowisko w późnej jurze lub wczesnej kredzie."
+    }
+  },
+  "periods": ["jurassic"],
+  "size": {
+    "lengthM": {
+      "value": [1, 1.5],
+      "sourceIds": ["bristol", "vergano-2014"],
+      "note": {
+        "en": "Two rounded figures from 2014 reports of the discovery: about 1 m (University of Bristol) and 1.5 m (National Geographic). Neither says how it was measured.",
+        "pl": "Dwie zaokrąglone wartości z doniesień o odkryciu z 2014 roku: około 1 m (University of Bristol) i 1,5 m (National Geographic). Żadne nie podaje sposobu pomiaru."
+      }
+    }
+  },
+  "locations": [
+    {
+      "continent": "asia",
+      "countryCode": "RU",
+      "formation": "Ukurey",
+      "sourceIds": ["cincotta-2019", "pbdb-occs"]
+    }
+  ],
+  "discovery": {
+    "describedBy": "Godefroit et al.",
+    "year": 2014,
+    "sourceIds": ["godefroit-2014", "pbdb-occs"]
+  },
+  "summary": {
+    "text": {
+      "en": "Kulindadromeus was a small plant eater, about 1 to 1.5 metres long, that lived in Siberia in the Middle Jurassic. Its fossils preserve both scales and filaments: scales on the tail and lower legs, and thin, simple filaments on the head and chest. More complex, feather-like structures grew on the upper arms and legs. It was not a theropod, the group that includes birds, so scientists still debate whether these structures were really early feathers.",
+      "pl": "Kulindadromeus był małym roślinożercą o długości około 1–1,5 metra, żyjącym na Syberii w środkowej jurze. W jego skamieniałościach zachowały się zarówno łuski, jak i włókna: łuski na ogonie i dolnych częściach nóg oraz cienkie, proste włókna na głowie i klatce piersiowej. Na ramionach i nogach rosły bardziej złożone struktury przypominające pióra. Nie był teropodem, czyli członkiem grupy obejmującej ptaki, dlatego naukowcy wciąż dyskutują, czy były to naprawdę wczesne pióra."
+    },
+    "sourceIds": ["godefroit-2014", "cincotta-2019", "bristol", "xu-barrett-2025", "vergano-2014"]
+  },
+  "funFacts": [
+    {
+      "text": {
+        "en": "Are they feathers? In 2014 the researcher T. Lingham-Soliar argued that the more complex structures on its upper arms and thighs were support fibres from badly decayed scales. The team that described the dinosaur replied that this was highly unlikely. A 2025 review found ornithischian filaments more like primitive feathers than scales, but called the identification of the tufts growing from a small plate in Kulindadromeus less secure.",
+        "pl": "Czy to pióra? W 2014 roku badacz T. Lingham-Soliar dowodził, że bardziej złożone struktury na ramionach i udach to włókna podporowe z silnie rozłożonych łusek. Zespół, który opisał dinozaura, odpowiedział, że to bardzo mało prawdopodobne. W przeglądzie z 2025 roku uznano, że włókna dinozaurów ptasiomiednicznych bardziej przypominają prymitywne pióra niż łuski, ale rozpoznanie jako piór pęczków wyrastających z małej płytki u Kulindadromeus określono jako mniej pewne."
+      },
+      "sourceIds": ["lingham-soliar-2014", "godefroit-reply-2014", "xu-barrett-2025"]
+    },
+    {
+      "text": {
+        "en": "The Kulinda site has yielded six skulls and several hundred partial skeletons.",
+        "pl": "Na stanowisku Kulinda znaleziono sześć czaszek i kilkaset niekompletnych szkieletów."
+      },
+      "sourceIds": ["bristol"]
+    }
+  ],
+  "famous": false,
+  "images": [
+    {
+      "commonsFile": "File:Kulindadromeus skeleton.jpg",
+      "kind": "skeleton-mount",
+      "alt": {
+        "en": "Mounted Kulindadromeus skeleton with a long tail, in front of a red wall.",
+        "pl": "Zmontowany szkielet Kulindadromeus z długim ogonem na tle czerwonej ściany."
+      },
+      "note": {
+        "en": "A reconstruction: the animal is known from skulls and many partial skeletons.",
+        "pl": "Rekonstrukcja: zwierzę znane jest z czaszek i wielu niekompletnych szkieletów."
+      }
+    }
+  ],
+  "uncertain": [
+    {
+      "field": "group",
+      "note": {
+        "en": "Described as an early-branching neornithischian (Godefroit et al. 2014). Maidment et al. (2025) note that it has generally been placed outside Cerapoda, the group containing ornithopods, horned and dome-headed dinosaurs, but that one study placed it inside, and that better descriptions and new specimens are needed. It is filed under the broader Ornithischia.",
+        "pl": "Opisany jako wcześnie oddzielony przedstawiciel Neornithischia (Godefroit i in. 2014). Maidment i in. (2025) zaznaczają, że zwykle umieszczano go poza Cerapoda, grupą obejmującą ornitopody, dinozaury rogate i grubogłowe, ale w jednym badaniu znalazł się wewnątrz niej, i że potrzebne są lepsze opisy oraz nowe okazy. Przypisano go do szerszej grupy Ornithischia."
+      }
+    },
+    {
+      "field": "size.lengthM",
+      "note": {
+        "en": "Rests on two rounded figures from press reports; no measurement in a scientific paper could be checked.",
+        "pl": "Opiera się na dwóch zaokrąglonych wartościach z doniesień prasowych; nie udało się sprawdzić pomiaru w publikacji naukowej."
+      }
+    },
+    {
+      "field": "size.massKg",
+      "note": {
+        "en": "No mass estimate found in a source we could verify.",
+        "pl": "Nie znaleziono oszacowania masy w źródle, które moglibyśmy zweryfikować."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "godefroit-2014",
+      "title": "A Jurassic ornithischian dinosaur from Siberia with both feathers and scales",
+      "authors": "Godefroit, P.; Sinitsa, S. M.; Dhouailly, D.; Bolotsky, Y. L.; Sizov, A. V.; McNamara, M. E.; Benton, M. J.; Spagna, P.",
+      "year": 2014,
+      "publisher": "Science 345(6195): 451–455",
+      "doi": "10.1126/science.1253351",
+      "url": "https://doi.org/10.1126/science.1253351",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "cincotta-2019",
+      "title": "The rise of feathered dinosaurs: Kulindadromeus zabaikalicus, the oldest dinosaur with 'feather-like' structures",
+      "authors": "Cincotta, A.; Pestchevitskaya, E. B.; Sinitsa, S. M.; Markevich, V. S.; Debaille, V.; Reshetova, S. A.; Mashchuk, I. M.; Frolov, A. O.; Gerdes, A.; Yans, J.; Godefroit, P.",
+      "year": 2019,
+      "publisher": "PeerJ 7: e6239",
+      "doi": "10.7717/peerj.6239",
+      "url": "https://doi.org/10.7717/peerj.6239",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "lingham-soliar-2014",
+      "title": "Comment on \"A Jurassic ornithischian dinosaur from Siberia with both feathers and scales\"",
+      "authors": "Lingham-Soliar, T.",
+      "year": 2014,
+      "publisher": "Science 346(6208): 434",
+      "doi": "10.1126/science.1259983",
+      "url": "https://doi.org/10.1126/science.1259983",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "godefroit-reply-2014",
+      "title": "Response to Comment on \"A Jurassic ornithischian dinosaur from Siberia with both feathers and scales\"",
+      "authors": "Godefroit, P.; Sinitsa, S. M.; Dhouailly, D.; Bolotsky, Y. L.; Sizov, A. V.; McNamara, M. E.; Benton, M. J.; Spagna, P.",
+      "year": 2014,
+      "publisher": "Science 346(6208): 434",
+      "doi": "10.1126/science.1260146",
+      "url": "https://doi.org/10.1126/science.1260146",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "xu-barrett-2025",
+      "title": "The origin and early evolution of feathers: implications, uncertainties and future prospects",
+      "authors": "Xu, X.; Barrett, P. M.",
+      "year": 2025,
+      "publisher": "Biology Letters 21(2): 20240517",
+      "doi": "10.1098/rsbl.2024.0517",
+      "url": "https://doi.org/10.1098/rsbl.2024.0517",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "maidment-2025",
+      "title": "The world's oldest cerapodan ornithischian dinosaur from the Middle Jurassic of Morocco",
+      "authors": "Maidment, S.; Ouarhache, D.; Butler, R. J.; Boumir, K.; Oussou, A.; Ech-charay, K.; El Khanchoufi, A.; Barrett, P. M.",
+      "year": 2025,
+      "publisher": "Royal Society Open Science 12(3): 241624",
+      "doi": "10.1098/rsos.241624",
+      "url": "https://doi.org/10.1098/rsos.241624",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "bristol",
+      "title": "Fossils found in Siberia suggest all dinosaurs had feathers",
+      "year": 2014,
+      "publisher": "University of Bristol",
+      "url": "https://www.bristol.ac.uk/news/2014/july/fossils-found-in-siberia-suggest-all-dinosaurs-had-feathers.html",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-taxon",
+      "title": "Kulindadromeus (taxon 300572) and its parent taxa",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/taxa/list.json?name=Kulindadromeus&rel=all_parents",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-ecospace",
+      "title": "Taxon records with classification and ecospace for Kulindadromeus, Kulindapteryx and Daurosaurus",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/taxa/list.json?name=Kulindadromeus,Kulindapteryx,Daurosaurus&show=attr,class,ecospace,parent",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-occs",
+      "title": "Occurrences of Kulindadromeus (stratigraphy, age and location)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Kulindadromeus&show=loc,ref,strat,time",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-kulinda",
+      "title": "Occurrences of Kulindapteryx, Daurosaurus and Lepidocheirosaurus (stratigraphy and location)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Kulindapteryx,Daurosaurus,Lepidocheirosaurus&show=loc,strat,ref",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "vergano-2014",
+      "title": "Siberian Discovery Suggests Almost All Dinosaurs Were Feathered",
+      "authors": "Vergano D.",
+      "year": 2014,
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/news/2014/7/140724-feathered-siberia-dinosaur-scales-science/",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "lastReviewed": "2026-12-24"
+}
