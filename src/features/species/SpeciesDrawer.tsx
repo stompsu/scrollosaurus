@@ -27,7 +27,7 @@ import { livedAlongside } from '@/lib/lived-alongside';
 import type { Species } from '@/lib/schemas/species';
 import { loadSpecies } from '@/lib/species';
 import { sizeReferences } from '@/lib/stories';
-import type { SpeciesIndexEntry } from '@/lib/species-index';
+import { DRAWER_IMAGE_SIZES, type SpeciesIndexEntry } from '@/lib/species-index';
 import { SizeComparison } from './SizeComparison';
 import { formatLived } from './SpeciesCard';
 
@@ -196,11 +196,7 @@ export function SpeciesDrawer({
 
           {image ? (
             <figure className="sc-drawer-figure">
-              <SpeciesPicture
-                image={image}
-                sizes="(max-width: 40rem) 100vw, 34rem"
-                loading="eager"
-              />
+              <SpeciesPicture image={image} sizes={DRAWER_IMAGE_SIZES} loading="eager" />
               <figcaption className="sc-drawer-caption">
                 <ImageContext image={image} />
                 <ImageCredit image={image} />

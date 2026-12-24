@@ -79,8 +79,9 @@ function preloadFonts(): Plugin {
 }
 
 /**
- * Serves `virtual:species-index`, the compact species index, and `virtual:image-credits`, the credits
- * of its images (a separate chunk), built from data/ on every dev load and build. The data is validated by `pnpm validate:data` before each build; this plugin only reshapes.
+ * Serves `virtual:species-index`, the compact species index, and `virtual:image-credits`, the
+ * credits of its images (a separate chunk). Both are built from data/ on every dev load and build.
+ * The data is validated by `pnpm validate:data` before each build; this plugin only reshapes.
  */
 function speciesIndexPlugin(): Plugin {
   const indexId = 'virtual:species-index';

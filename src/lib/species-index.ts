@@ -45,6 +45,20 @@ export type ImageCredits = Readonly<Record<string, ImageCreditData>>;
 /** An image ready to show: alt text, derivative files and its full credit. */
 export type SpeciesImage = IndexImage & ImageCreditData;
 
+/** How wide the drawer draws its main image. Species pages preload that image with the same value. */
+export const DRAWER_IMAGE_SIZES = '(max-width: 40rem) 100vw, 34rem';
+
+/** The `srcset` of an image's files in one format; `base` is the site root, with its slash. */
+export function imageSrcSet(
+  base: string,
+  image: Pick<IndexImage, 'basename' | 'widths'>,
+  format: 'avif' | 'webp',
+): string {
+  return image.widths
+    .map((w) => `${base}${image.basename}-${String(w)}.${format} ${String(w)}w`)
+    .join(', ');
+}
+
 /**
  * The compact per-species record the timeline, filters and search need. Built at build time from
  * the validated data (see `speciesIndexPlugin` in vite.config.ts); full records load on demand.

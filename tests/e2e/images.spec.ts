@@ -62,6 +62,21 @@ test('the drawer shows the species image with its credit right below it', async 
   expect(creditBox.y - (imgBox.y + imgBox.height)).toBeLessThan(40);
 });
 
+test('a species page preloads exactly the image file its drawer shows', async ({ page }) => {
+  const requested: string[] = [];
+  page.on('request', (r) => {
+    if (r.url().includes('/images/b1fb7212841e-')) requested.push(r.url());
+  });
+  await page.goto('species/tyrannosaurus');
+  const img = page.getByTestId('species-drawer').getByTestId('species-image');
+  await expect.poll(() => img.evaluate((i: HTMLImageElement) => i.naturalWidth)).toBeGreaterThan(0);
+  const shown = await img.evaluate((i: HTMLImageElement) => i.currentSrc);
+  await expect(page.locator('link[rel="preload"][as="image"]')).toHaveCount(1);
+  // The first request is the preload's; a mismatch would download a second size.
+  expect(requested[0]).toBe(shown);
+  expect(requested.filter((url) => url === shown)).toHaveLength(1);
+});
+
 test('images reserve their space before they load', async ({ page }) => {
   await page.route('**/images/**', (route) => route.abort());
   await page.goto('species/stegosaurus');
@@ -86,6 +101,34 @@ test('the drawer says what an image shows, including when it is a related specie
 
 test.describe('when the image credits chunk', () => {
   const CHUNK = '**/assets/image-credits-data-*.js';
+  const dropNetworkErrors = () => {
+    consoleErrors = consoleErrors.filter((e) => !/Failed to load resource|ERR_FAILED/.test(e));
+  };
+
+  test('is slow, a page opened from About waits for it, then shows credited images', async ({
+    page,
+  }) => {
+    await page.route(CHUNK, async (route) => {
+      await new Promise((resolve) => setTimeout(resolve, 700));
+      await route.continue();
+    });
+    await page.goto('about');
+    await page.getByRole('link', { name: 'Timeline', exact: true }).click();
+    // The router keeps the old page up instead of showing a blank one.
+    await expect(page.getByRole('heading', { level: 1, name: 'About' })).toBeVisible();
+    const card = page.getByTestId('species-card');
+    await expect(card.getByTestId('image-credit')).toBeVisible();
+    await expect(card.getByTestId('species-image')).toBeVisible();
+  });
+
+  test('fails after About, the timeline still opens and says why', async ({ page }) => {
+    await page.route(CHUNK, (route) => route.abort());
+    await page.goto('about');
+    await page.getByRole('link', { name: 'Timeline', exact: true }).click();
+    await expect(page.getByTestId('species-card').getByTestId('credit-unavailable')).toBeVisible();
+    await expect(page.getByTestId('species-image')).toHaveCount(0);
+    dropNetworkErrors();
+  });
 
   test('fails, no image is shown and the page says why', async ({ page }) => {
     await page.route(CHUNK, (route) => route.abort());
@@ -104,8 +147,8 @@ test.describe('when the image credits chunk', () => {
     await expect(
       page.getByTestId('species-drawer').getByRole('heading', { name: 'Źródła' }),
     ).toBeVisible();
-    // The aborted requests log errors on purpose.
-    consoleErrors = [];
+    // The aborted requests log errors on purpose; anything else (a React error) still fails.
+    dropNetworkErrors();
   });
 
   test('stalls, the page opens without images after a short wait', async ({ page }) => {
@@ -137,8 +180,11 @@ test.describe('when the image credits chunk', () => {
     await page.goto('species/tyrannosaurus');
     const drawer = page.getByTestId('species-drawer');
     await expect(drawer.getByTestId('image-credit')).toBeVisible();
+    await expect(drawer.getByTestId('species-image')).toBeVisible();
     await expect(drawer.getByRole('heading', { name: 'Sources' })).toBeVisible();
-    const seen = await page.evaluate(() => {
+    const seen = await page.evaluate(async () => {
+      // Layout shifts are reported after the frame they happen in.
+      await new Promise((resolve) => setTimeout(resolve, 200));
       const w = window as unknown as { shift: number; uncredited: number };
       return { shift: w.shift, uncredited: w.uncredited };
     });

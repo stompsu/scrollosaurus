@@ -27,8 +27,8 @@ const app = (
 /**
  * What the first page can't render without: its language's strings and, except on the about page,
  * the image credits. The HTML preloads both. Waiting here rather than in Suspense avoids React's
- * delay before it replaces a fallback. Neither wait can block the site: a failed language shows the
- * layout's error page, and the credits give up after a short timeout.
+ * delay before it replaces a fallback. A failed language shows the layout's error page (its request has
+ * no timeout of ours), and the credits give up after a short one.
  */
 const { lang, path } = splitLangPath(
   `/${location.pathname.slice(import.meta.env.BASE_URL.length)}`,

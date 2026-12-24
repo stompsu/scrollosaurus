@@ -5,13 +5,14 @@
  * React expects a render that suspended in `use()` to call it again when it resumes.
  */
 export function readable<T>(promise: Promise<T>): Promise<T> {
+  const fields: object = promise;
   promise.then(
     (value) => {
-      Object.assign(promise, { status: 'fulfilled', value });
+      Object.assign(fields, { status: 'fulfilled', value });
     },
     (reason: unknown) => {
       // Returns nothing: returning the rejected promise would reject this one too, unhandled.
-      Object.assign(promise, { status: 'rejected', reason });
+      Object.assign(fields, { status: 'rejected', reason });
     },
   );
   return promise;

@@ -52,17 +52,22 @@ describe('loadImageCredits', () => {
   });
 
   it('gives null after the timeout, and stays null if the chunk arrives later', async () => {
+    const requested = vi.fn();
     let arrive: (m: { imageCredits: ImageCredits }) => void = () => undefined;
     vi.doMock(
       '@/lib/image-credits-data',
       () =>
         new Promise((resolve) => {
           arrive = resolve;
+          requested();
         }),
     );
     const { loadImageCredits, CREDITS_TIMEOUT_MS } = await import('@/lib/image-credits-loader');
     vi.useFakeTimers();
     const result = loadImageCredits();
+    await vi.waitFor(() => {
+      expect(requested).toHaveBeenCalled();
+    });
     await vi.advanceTimersByTimeAsync(CREDITS_TIMEOUT_MS);
     await expect(result).resolves.toBeNull();
     arrive({ imageCredits: {} });

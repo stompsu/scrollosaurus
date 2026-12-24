@@ -35,7 +35,7 @@ Scrollosaurus is an educational app. Its value depends on being right and on res
 - Public-domain files sometimes have no licence URL on Commons; for those the credit links the Commons file page, which states the public-domain reason. Every other licence needs its licence URL.
 - The optimised copies (AVIF and WebP at up to 320/640/1280 px) and `data/generated/images.json` are committed, so builds and deploys never depend on Commons being reachable (owner decision, Phase 4). Originals are not committed; the pipeline downloads a 1280 px rendering into a cache outside git. It identifies itself to Wikimedia as "Scrollosaurus image pipeline" with the public repository URL.
 - A species with no acceptable image ships without one ("No image yet") and is listed on `/credits`; no outdated or unlicensed image is used to fill the gap (owner decision, Phase 4).
-- Every image is credited in the UI next to the image and on `/credits`. Attribution is never stripped. CC BY-SA derivatives (resized/converted files) keep the same licence.
+- Every image is credited in the UI next to the image and on `/credits`. Attribution is never stripped. If the credits can't be loaded, the images aren't shown either (ADR-0001 §4). CC BY-SA derivatives (resized/converted files) keep the same licence.
 - Prefer fossils and skeleton mounts, then scientifically reviewed life reconstructions. Outdated reconstructions appear only when labelled as historical.
 - Images are self-hosted (downloaded and optimised at build time), not hotlinked.
 

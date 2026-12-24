@@ -1,14 +1,8 @@
 import { useTranslation } from 'react-i18next';
 import { useLocalize } from '@/lib/lang';
-import type { SpeciesImage } from '@/lib/species-index';
+import { imageSrcSet, type SpeciesImage } from '@/lib/species-index';
 
 const BASE = import.meta.env.BASE_URL;
-
-function srcSet(image: SpeciesImage, format: 'avif' | 'webp'): string {
-  return image.widths
-    .map((w) => `${BASE}${image.basename}-${String(w)}.${format} ${String(w)}w`)
-    .join(', ');
-}
 
 interface SpeciesPictureProps {
   image: SpeciesImage;
@@ -22,8 +16,9 @@ interface SpeciesPictureProps {
 }
 
 /**
- * A self-hosted Commons image (joined with its credit, see `withCredit`) as AVIF with a WebP fallback, sized by `srcset`. Width and height
- * reserve its space, and a tiny blurred copy shows until it loads.
+ * A self-hosted Commons image (joined with its credit, see `withCredit`) as AVIF with a WebP
+ * fallback, sized by `srcset`. Width and height reserve its space, and a tiny blurred copy shows
+ * until it loads.
  */
 export function SpeciesPicture({
   image,
@@ -36,8 +31,8 @@ export function SpeciesPicture({
   const largest = image.widths[image.widths.length - 1] ?? image.width;
   return (
     <picture>
-      <source type="image/avif" srcSet={srcSet(image, 'avif')} sizes={sizes} />
-      <source type="image/webp" srcSet={srcSet(image, 'webp')} sizes={sizes} />
+      <source type="image/avif" srcSet={imageSrcSet(BASE, image, 'avif')} sizes={sizes} />
+      <source type="image/webp" srcSet={imageSrcSet(BASE, image, 'webp')} sizes={sizes} />
       <img
         className={`sc-picture${className ? ` ${className}` : ''}`}
         src={`${BASE}${image.basename}-${String(largest)}.webp`}

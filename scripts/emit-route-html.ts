@@ -2,15 +2,20 @@
  * After `vite build`, writes dist/<path>/index.html for every static route so GitHub Pages
  * serves deep links with a 200 status, in English and under pl/ in Polish (with lang="pl" in the
  * HTML, a preload of the Polish strings, so the language is right before the app starts, and the
- * Polish web app manifest). Pages that show images also preload the image credits.
+ * Polish web app manifest). Pages that show images also preload the image
+ * credits, and species pages their main image.
  * dist/404.html renders the not-found page.
  */
 import { copyFile, mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { STATIC_PATHS } from '../src/app/static-paths.ts';
+import type { ImageManifest } from '../src/lib/schemas/images.ts';
+import type { Species } from '../src/lib/schemas/species.ts';
+import { DRAWER_IMAGE_SIZES, imageSrcSet } from '../src/lib/species-index.ts';
 
 const DIST = join(import.meta.dirname, '..', 'dist');
-const SPECIES_DIR = join(import.meta.dirname, '..', 'data', 'species');
+const DATA = join(import.meta.dirname, '..', 'data');
+const SPECIES_DIR = join(DATA, 'species');
 const indexHtml = join(DIST, 'index.html');
 
 // One page per species file: data/species/<slug>.json → /species/<slug>/.
@@ -55,8 +60,34 @@ const polishHtml = withPreload(
 // Pages with images wait for the image credits (src/lib/image-credits-loader.ts), so they preload
 // that chunk. The about and not-found pages show no images.
 const creditsPreload = preloadLink('image-credits-data');
-const pageHtml = (path: string, page: string) =>
-  path === 'about' ? page : withPreload(page, creditsPreload);
+
+/**
+ * A species page's main image, preloaded so it downloads while the scripts do instead of after
+ * them. Low priority: the page can't draw it before the scripts have run. AVIF only; a browser
+ * without AVIF skips the preload.
+ */
+const imagePreloads = new Map<string, string>();
+const manifest = JSON.parse(
+  await readFile(join(DATA, 'generated', 'images.json'), 'utf8'),
+) as ImageManifest;
+for (const path of speciesPaths) {
+  const file = join(DATA, `${path}.json`);
+  const record = JSON.parse(await readFile(file, 'utf8')) as Species;
+  const image = manifest[record.images[0]?.commonsFile ?? ''];
+  if (!image) continue;
+  const srcSet = imageSrcSet(siteBase, image, 'avif');
+  imagePreloads.set(
+    path,
+    `<link rel="preload" as="image" type="image/avif" fetchpriority="low" imagesrcset="${srcSet}" imagesizes="${DRAWER_IMAGE_SIZES}">`,
+  );
+}
+
+function pageHtml(path: string, page: string): string {
+  if (path === 'about') return page;
+  const withCredits = withPreload(page, creditsPreload);
+  const imagePreload = imagePreloads.get(path);
+  return imagePreload ? withPreload(withCredits, imagePreload) : withCredits;
+}
 
 await copyFile(indexHtml, join(DIST, '404.html'));
 for (const path of ['', ...paths]) {
