@@ -155,6 +155,14 @@
       "sourceIds": ["pbdb-dromaeosauridae", "brusatte-2014"]
     },
     {
+      "id": "troodontidae",
+      "name": "Troodontidae",
+      "parent": "maniraptora",
+      "isDinosaur": true,
+      "filter": "subgroup",
+      "sourceIds": ["pbdb-troodontidae", "xu-norell-2004"]
+    },
+    {
       "id": "avialae",
       "name": "Avialae",
       "parent": "maniraptora",
@@ -465,6 +473,13 @@
       "accessed": "2026-11-20"
     },
     {
+      "id": "pbdb-troodontidae",
+      "title": "Troodontidae (taxon 54468)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Troodontidae&show=attr,app,parent",
+      "accessed": "2026-12-24"
+    },
+    {
       "id": "pbdb-avialae",
       "title": "Avialae (taxon 53211)",
       "publisher": "The Paleobiology Database",
@@ -696,6 +711,16 @@
       "accessed": "2026-11-20"
     },
     {
+      "id": "xu-norell-2004",
+      "title": "A new troodontid dinosaur from China with avian-like sleeping posture",
+      "authors": "Xu, X.; Norell, M. A.",
+      "year": 2004,
+      "publisher": "Nature 431: 838-841",
+      "doi": "10.1038/nature02898",
+      "url": "https://doi.org/10.1038/nature02898",
+      "accessed": "2026-12-24"
+    },
+    {
       "id": "marsh-rowe-2020",
       "title": "A comprehensive anatomical and phylogenetic evaluation of Dilophosaurus wetherilli (Dinosauria, Theropoda) with descriptions of new specimens from the Kayenta Formation of northern Arizona",
       "authors": "Marsh, A. D.; Rowe, T. B.",
@@ -716,5 +741,5 @@
       "accessed": "2026-11-20"
     }
   ],
-  "lastReviewed": "2026-11-22"
+  "lastReviewed": "2026-12-24"
 }

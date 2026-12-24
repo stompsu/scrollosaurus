@@ -1,0 +1,201 @@
+{
+  "slug": "monolophosaurus",
+  "scientificName": "Monolophosaurus jiangi",
+  "genus": "Monolophosaurus",
+  "nameMeaning": {
+    "text": {
+      "en": "single-crested lizard",
+      "pl": "jaszczur z jednym grzebieniem"
+    },
+    "sourceIds": ["nhm"]
+  },
+  "group": "tetanurae",
+  "groupSourceIds": [
+    "zhao-2009",
+    "brusatte-2010",
+    "lacerda-2023",
+    "zhao-currie-1993",
+    "pbdb-taxon"
+  ],
+  "isDinosaur": true,
+  "taxonomy": {
+    "status": "valid"
+  },
+  "diet": {
+    "value": "carnivore",
+    "confidence": "established",
+    "sourceIds": ["nhm", "pbdb-occs"]
+  },
+  "timeRange": {
+    "startMa": 165.3,
+    "endMa": 161.5,
+    "sourceIds": ["pbdb-occs", "brusatte-2010", "nhm"],
+    "note": {
+      "en": "Stage-based: PBDB gives a Callovian age, and the Ma values are the ICS v2024/12 Callovian boundaries. Brusatte et al. (2010) regard the animal as no younger than late Callovian, based on dated volcanic ash layers above it and on other fossils. The NHM Dino Directory gives a much broader 180–159 million years ago.",
+      "pl": "Na podstawie piętra: PBDB podaje kelowej, a wartości w mln lat to granice keloweju według ICS v2024/12. Brusatte i in. (2010) uznają, że zwierzę nie jest młodsze niż późny kelowej, na podstawie datowanych warstw popiołu wulkanicznego leżących powyżej oraz innych skamieniałości. Dino Directory muzeum NHM podaje znacznie szerszy przedział: 180–159 mln lat temu."
+    }
+  },
+  "periods": ["jurassic"],
+  "size": {
+    "lengthM": {
+      "value": [5.7, 5.7],
+      "sourceIds": ["nhm", "brusatte-2010", "snively-2019"],
+      "note": {
+        "en": "Single published figure (NHM Dino Directory), which does not say how it was worked out. The only skeleton keeps just the first six tail vertebrae (Brusatte et al. 2010), so any total length is an estimate. It also has no hind legs, which Snively et al. (2019) say are needed for a reliable mass.",
+        "pl": "Jedyna opublikowana wartość (NHM Dino Directory), bez wyjaśnienia, jak ją uzyskano. W jedynym szkielecie zachowało się tylko sześć pierwszych kręgów ogonowych (Brusatte i in. 2010), więc każda długość całkowita jest szacunkiem. Brakuje też tylnych kończyn, które według Snively i in. (2019) są potrzebne do wiarygodnego oszacowania masy."
+      }
+    }
+  },
+  "locations": [
+    {
+      "continent": "asia",
+      "countryCode": "CN",
+      "formation": "Shishugou",
+      "sourceIds": ["pbdb-occs", "brusatte-2010"]
+    }
+  ],
+  "discovery": {
+    "describedBy": "Zhao & Currie",
+    "year": 1993,
+    "note": {
+      "en": "According to PBDB, Zhao found the skeleton in 1981. PBDB dates the name to 1994, but the paper appeared in the October 1993 issue of the Canadian Journal of Earth Sciences.",
+      "pl": "Według PBDB Zhao znalazł szkielet w 1981 roku. PBDB datuje nazwę na 1994 rok, ale artykuł ukazał się w październikowym numerze Canadian Journal of Earth Sciences z 1993 roku."
+    },
+    "sourceIds": ["zhao-currie-1993", "pbdb-occs", "nhm"]
+  },
+  "summary": {
+    "text": {
+      "en": "Monolophosaurus was a meat-eating dinosaur about 5.7 metres long that lived in the Middle Jurassic in what is now north-western China. Its name means 'single-crested lizard': a hollow bony crest ran along the middle of its skull. Nobody knows for certain what the crest was for, but the scientists who named the animal thought it most likely helped members of the species recognise each other. It is known from one skeleton with a complete skull.",
+      "pl": "Monolophosaurus był mięsożernym dinozaurem o długości około 5,7 metra, który żył w środkowej jurze na terenie dzisiejszych północno-zachodnich Chin. Jego nazwa oznacza „jaszczur z jednym grzebieniem”: środkiem czaszki biegł pusty w środku kostny grzebień. Nie wiadomo na pewno, do czego służył, ale badacze, którzy nazwali to zwierzę, uważali, że najprawdopodobniej pomagał osobnikom tego gatunku się rozpoznawać. Znamy go z jednego szkieletu z kompletną czaszką."
+    },
+    "sourceIds": ["nhm", "zhao-currie-1993", "brusatte-2010", "pbdb-occs"]
+  },
+  "funFacts": [
+    {
+      "text": {
+        "en": "Guanlong, from slightly higher rocks of the same formation, also had a single crest along the middle of its skull. It was once suggested to be a young Monolophosaurus, but a study of its bone tissue showed that the Guanlong skeleton was an adult.",
+        "pl": "Guanlong, pochodzący z nieco wyższych warstw tej samej formacji, też miał pojedynczy grzebień biegnący środkiem czaszki. Sugerowano kiedyś, że to młody Monolophosaurus, ale badanie tkanki kostnej wykazało, że szkielet Guanlong należał do dorosłego osobnika."
+      },
+      "sourceIds": ["brusatte-2010"]
+    }
+  ],
+  "famous": false,
+  "images": [
+    {
+      "commonsFile": "File:Milwaukee Public Museum November 2022 001 (Monolophosaurus cast skeleton).jpg",
+      "kind": "skeleton-mount",
+      "alt": {
+        "en": "Mounted Monolophosaurus skeleton with open jaws among model plants.",
+        "pl": "Zmontowany szkielet Monolophosaurus z otwartą paszczą wśród sztucznych roślin."
+      },
+      "note": {
+        "en": "A cast with reconstructed parts: the only known skeleton has no hind legs and lacks most of the tail.",
+        "pl": "Odlew z rekonstruowanymi częściami: jedyny znany szkielet nie ma tylnych kończyn ani większości ogona."
+      }
+    }
+  ],
+  "uncertain": [
+    {
+      "field": "group",
+      "note": {
+        "en": "The first description thought it closer to Allosaurus, and PBDB still files it under Allosauroidea. Later studies place it near the base of Tetanurae (Zhao et al. 2009; Lacerda et al. 2023), so the broader group is used here.",
+        "pl": "W pierwszym opisie uznano, że jest bliższy Allosaurus, a PBDB nadal zalicza go do Allosauroidea. Późniejsze badania umieszczają go blisko podstawy Tetanurae (Zhao i in. 2009; Lacerda i in. 2023), dlatego użyto tu szerszej grupy."
+      }
+    },
+    {
+      "field": "timeRange",
+      "note": {
+        "en": "The dates are the limits of the whole Callovian stage, not a direct date for the skeleton. The 2010 study of the skull gives only a youngest possible age, so it could be older.",
+        "pl": "Daty to granice całego keloweju, a nie bezpośrednie datowanie szkieletu. Badanie czaszki z 2010 roku podaje tylko najmłodszy możliwy wiek, więc szkielet może być starszy."
+      }
+    },
+    {
+      "field": "size.lengthM",
+      "note": {
+        "en": "One museum figure without a stated method; most of the tail is missing.",
+        "pl": "Jedna wartość muzealna bez podanej metody; brakuje większości ogona."
+      }
+    },
+    {
+      "field": "size.massKg",
+      "note": {
+        "en": "No mass estimate found in a source we could verify. The skeleton has no hind legs, which makes a reliable estimate difficult.",
+        "pl": "Nie znaleziono oszacowania masy w źródle, które moglibyśmy zweryfikować. W szkielecie brakuje tylnych kończyn, co utrudnia wiarygodne oszacowanie."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "zhao-currie-1993",
+      "title": "A large crested theropod from the Jurassic of Xinjiang, People's Republic of China",
+      "authors": "Zhao, X.-J.; Currie, P. J.",
+      "year": 1993,
+      "publisher": "Canadian Journal of Earth Sciences 30(10): 2027–2036",
+      "doi": "10.1139/e93-178",
+      "url": "https://doi.org/10.1139/e93-178",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "brusatte-2010",
+      "title": "The skull of Monolophosaurus jiangi (Dinosauria: Theropoda) and its implications for early theropod phylogeny and evolution",
+      "authors": "Brusatte, S. L.; Benson, R. B. J.; Currie, P. J.; Zhao, X.",
+      "year": 2010,
+      "publisher": "Zoological Journal of the Linnean Society 158(3): 573–607",
+      "doi": "10.1111/j.1096-3642.2009.00563.x",
+      "url": "https://doi.org/10.1111/j.1096-3642.2009.00563.x",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "zhao-2009",
+      "title": "The postcranial skeleton of Monolophosaurus jiangi (Dinosauria: Theropoda) from the Middle Jurassic of Xinjiang, China, and a review of Middle Jurassic Chinese theropods",
+      "authors": "Zhao, X.-J.; Benson, R. B. J.; Brusatte, S. L.; Currie, P. J.",
+      "year": 2009,
+      "publisher": "Geological Magazine 147: 13–27",
+      "doi": "10.1017/s0016756809990240",
+      "url": "https://doi.org/10.1017/s0016756809990240",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "lacerda-2023",
+      "title": "Macroevolutionary patterns in the pelvis, stylopodium and zeugopodium of megalosauroid theropod dinosaurs and their importance for locomotor function",
+      "authors": "Lacerda, M. B. S.; Bittencourt, J. S.; Hutchinson, J. R.",
+      "year": 2023,
+      "publisher": "Royal Society Open Science 10(8): 230481",
+      "doi": "10.1098/rsos.230481",
+      "url": "https://doi.org/10.1098/rsos.230481",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "snively-2019",
+      "title": "Lower rotational inertia and larger leg muscles indicate more rapid turns in tyrannosaurids than in other large theropods",
+      "authors": "Snively, E.; O'Brien, H.; Henderson, D. M.; Mallison, H.; Surring, L. A.; Burns, M. E.; Holtz, T. R., Jr; Russell, A. P.; Witmer, L. M.; Currie, P. J.; Hartman, S. A.; Cotton, J. R.",
+      "year": 2019,
+      "publisher": "PeerJ 7: e6432",
+      "doi": "10.7717/peerj.6432",
+      "url": "https://doi.org/10.7717/peerj.6432",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "nhm",
+      "title": "Monolophosaurus | Dino Directory",
+      "publisher": "Natural History Museum, London",
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/monolophosaurus.html",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-taxon",
+      "title": "Monolophosaurus (taxon 64121)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Monolophosaurus&show=attr,app,parent,class",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-occs",
+      "title": "Occurrences of Monolophosaurus (stratigraphy and location)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Monolophosaurus&show=full",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "lastReviewed": "2026-12-24"
+}

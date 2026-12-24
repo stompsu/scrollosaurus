@@ -984,6 +984,23 @@
     "placeholder": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAQCdASoQAAsAA4BaJZwAAsf9s7OBRgAA/u9Zy4yJoOZHgSHuA8RKuzHHAAAA",
     "fetched": "2026-11-22"
   },
+  "File:Kulindadromeus skeleton.jpg": {
+    "author": "★Kumiko★",
+    "license": "CC BY-SA 2.0",
+    "licenseFamily": "cc-by-sa",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kulindadromeus_skeleton.jpg",
+    "width": 1280,
+    "height": 704,
+    "widths": [
+      320,
+      640,
+      1280
+    ],
+    "basename": "images/bbfb5dd55c14",
+    "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAkAA4BaJbACdAD0UMsxvzAA/s3v4v5XXXW7brixmBOgpXc9NxD+Fo7lzA24OR8kMKOy2qu9K/cT37F+/VzxgRIQAAAA",
+    "fetched": "2026-12-24"
+  },
   "File:Kunbarrasaurus skeleton.jpg": {
     "author": "Stephen F. Poropat, Phil R. Bell, Lachlan J. Hart, Steven W. Salisbury, & Benjamin P. Kear",
     "license": "CC BY-SA 4.0",
@@ -1222,6 +1239,41 @@
     "basename": "images/c5497c60bb0a",
     "placeholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAwAA4BaJaACdAEekOZR25AAAP7ZRzfuFqHbZViEmLPL+yVG6+Ez5AePW3tQiS0uMKkOeMeLkL3UUAA=",
     "fetched": "2026-11-22"
+  },
+  "File:Mei long holotype (cropped).jpg": {
+    "author": "纳瓦拉的亨利",
+    "license": "CC BY-SA 4.0",
+    "licenseFamily": "cc-by-sa",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mei_long_holotype_(cropped).jpg",
+    "width": 1280,
+    "height": 914,
+    "widths": [
+      320,
+      640,
+      1280
+    ],
+    "basename": "images/b56a361bd773",
+    "placeholder": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQAAsAA4BaJQBOgB6Wl07TQAD+7loecddTn0b0/fiJEFboxLdGq0oesqJBgXU2Mycn6XXYBYAAAA==",
+    "fetched": "2026-12-24"
+  },
+  "File:Milwaukee Public Museum November 2022 001 (Monolophosaurus cast skeleton).jpg": {
+    "author": "Michael Barera",
+    "attribution": "Michael Barera",
+    "license": "CC BY-SA 4.0",
+    "licenseFamily": "cc-by-sa",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milwaukee_Public_Museum_November_2022_001_(Monolophosaurus_cast_skeleton).jpg",
+    "width": 1280,
+    "height": 853,
+    "widths": [
+      320,
+      640,
+      1280
+    ],
+    "basename": "images/c23bc19a6ecb",
+    "placeholder": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoQAAsAA4BaJQBdgCHQSO1EAAD+95Yzbl83us9vXeagIGrsbv/RxYdAzJyXaihbl3agAA==",
+    "fetched": "2026-12-24"
   },
   "File:Mosasaurus hoffmannii - skeleton.jpg": {
     "author": "Ghedoghedo",
@@ -1631,6 +1683,23 @@
     "placeholder": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoQAAkAA4BaJQBOgBnq2IEAAMrhefHlrBSRY6M9lHJxMX2NW3RxFazAAAA=",
     "fetched": "2026-11-22"
   },
+  "File:Spinophorosaurus nigerensis - Naturhistorisches Museum, Braunschweig, Germany - DSC05276.JPG": {
+    "author": "Daderot",
+    "license": "CC0",
+    "licenseFamily": "cc0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spinophorosaurus_nigerensis_-_Naturhistorisches_Museum,_Braunschweig,_Germany_-_DSC05276.JPG",
+    "width": 1280,
+    "height": 1756,
+    "widths": [
+      320,
+      640,
+      1280
+    ],
+    "basename": "images/97f82d9897c0",
+    "placeholder": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAwCdASoQABYAPu1iqk2ppaQiMAgBMB2JYgCdMoABPa1eoCJugAB8jKehCxq9r1akXC0ejDyCgwmRElos4+tfaUHf78P/HH15AU/DhUWUj+IgAAA=",
+    "fetched": "2026-12-24"
+  },
   "File:Stegoceras.jpg": {
     "author": "Sebastian Bergmann from Siegburg, Germany",
     "license": "CC BY-SA 2.0",
@@ -1749,6 +1818,23 @@
     "basename": "images/7bedae590307",
     "placeholder": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAAAQAgCdASoQAAcAA4BaJQBOgCLZ5hsqh8wAAPhZcCQAcVkQJMtiUiBMByD6vVtWIDWUUh/AAAA=",
     "fetched": "2026-11-22"
+  },
+  "File:Yi qi fossil.jpg": {
+    "author": "★Kumiko★",
+    "license": "CC BY-SA 2.0",
+    "licenseFamily": "cc-by-sa",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yi_qi_fossil.jpg",
+    "width": 1280,
+    "height": 938,
+    "widths": [
+      320,
+      640,
+      1280
+    ],
+    "basename": "images/4c17bc6281a0",
+    "placeholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAwAA4BaJYwCdADwhgaIbxAA/vG0Qiz68/jWMIlZ8WTgFViqB4YcbXMvoX8c4j8NdqX+fDPk4GUAAAA=",
+    "fetched": "2026-12-24"
   },
   "File:Yutyrannus huali.png": {
     "author": "Tomopteryx",

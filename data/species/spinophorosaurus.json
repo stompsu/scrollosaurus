@@ -1,0 +1,190 @@
+{
+  "slug": "spinophorosaurus",
+  "scientificName": "Spinophorosaurus nigerensis",
+  "genus": "Spinophorosaurus",
+  "nameMeaning": {
+    "text": {
+      "en": "spike-bearing lizard",
+      "pl": "jaszczur noszący kolce"
+    },
+    "sourceIds": ["remes-2009"]
+  },
+  "group": "sauropoda",
+  "groupSourceIds": ["remes-2009", "knoll-2012", "vidal-2020"],
+  "isDinosaur": true,
+  "taxonomy": {
+    "status": "valid",
+    "note": {
+      "en": "An early-branching sauropod. Remes et al. (2009) found it just outside Eusauropoda, as its closest relative, while Knoll et al. (2012) and Vidal et al. (2020) call it an early member of Eusauropoda. Both views fit the broader group Sauropoda used here.",
+      "pl": "Zauropod z wcześnie oddzielonej linii. Według Remesa i in. (2009) znajduje się tuż poza grupą Eusauropoda, jako jej najbliższy krewny, natomiast Knoll i in. (2012) oraz Vidal i in. (2020) określają go jako wczesnego przedstawiciela Eusauropoda. Oba ujęcia mieszczą się w użytej tu szerszej grupie Sauropoda."
+    },
+    "sourceIds": ["remes-2009", "knoll-2012", "vidal-2020"]
+  },
+  "diet": {
+    "value": "herbivore",
+    "confidence": "established",
+    "sourceIds": ["vidal-2020", "pbdb-taxon"],
+    "note": {
+      "en": "Vidal et al. (2020) conclude from the skeleton that it could browse on plants at nearly three times the height of its shoulders.",
+      "pl": "Vidal i in. (2020) wnioskują na podstawie szkieletu, że mógł zjadać rośliny rosnące na wysokości prawie trzykrotnie większej niż wysokość jego barków."
+    }
+  },
+  "timeRange": {
+    "startMa": 170.9,
+    "endMa": 165.3,
+    "sourceIds": ["remes-2009", "mudroch-2011", "pbdb-occs"],
+    "note": {
+      "en": "Stage bounds, not a measured date: the range covers the whole Bajocian and Bathonian (ICS v2024/12). Remes et al. (2009) call the rocks \"presumably\" of this age, and PBDB uses the same stages. Mudroch et al. (2011) also favour the Middle Jurassic, with a question mark.",
+      "pl": "Granice pięter, a nie zmierzona data: zakres obejmuje cały bajos i baton (ICS v2024/12). Remes i in. (2009) piszą, że skały są „przypuszczalnie” tego wieku, a PBDB przyjmuje te same piętra. Mudroch i in. (2011) również skłaniają się ku środkowej jurze, ale ze znakiem zapytania."
+    }
+  },
+  "periods": ["jurassic"],
+  "size": {
+    "lengthM": {
+      "value": [13, 13],
+      "sourceIds": ["remes-2009"],
+      "note": {
+        "en": "Length of the backbone of the first described skeleton, about 13 m, not of the whole animal with its skull. That individual was not fully grown, and a second one was about 13% larger (Remes et al. 2009).",
+        "pl": "Długość kręgosłupa pierwszego opisanego szkieletu, około 13 m, a nie całego zwierzęcia z czaszką. Ten osobnik nie był w pełni wyrośnięty, a drugi był o około 13% większy (Remes i in. 2009)."
+      }
+    }
+  },
+  "locations": [
+    {
+      "continent": "africa",
+      "countryCode": "NE",
+      "formation": "Irhazer II",
+      "sourceIds": ["pbdb-occs", "remes-2009"]
+    }
+  ],
+  "discovery": {
+    "describedBy": "Remes et al.",
+    "year": 2009,
+    "note": {
+      "en": "The genus name refers to spike-bearing bones that Remes et al. (2009) placed near the end of the tail. That position was inferred: the bones were found in the hip region, under a displaced shoulder blade. Tschopp and Mateus (2013) think they could be collarbones and call for a new study of the bones. The species name refers to Niger.",
+      "pl": "Nazwa rodzajowa odnosi się do kości z kolcami, które Remes i in. (2009) umieścili blisko końca ogona. To położenie było wnioskiem badaczy: kości znaleziono w okolicy miednicy, pod przemieszczoną łopatką. Tschopp i Mateus (2013) uważają, że mogą to być obojczyki, i postulują ponowne zbadanie kości. Nazwa gatunkowa odnosi się do Nigru."
+    },
+    "sourceIds": ["remes-2009", "tschopp-mateus-2013"]
+  },
+  "summary": {
+    "text": {
+      "en": "Spinophorosaurus was an early long-necked plant-eater from what is now Niger. Its backbone alone was about 13 metres long, and that animal was still growing. Tall shoulders and a raised neck let it browse high above the ground. Its name means \"spike-bearing lizard\", after bony spikes that its describers placed on the tail. But they were found near the hips, under a shoulder blade, and a 2013 study suggested they may be collarbones instead.",
+      "pl": "Spinophorosaurus był wczesnym długoszyim roślinożercą z terenów dzisiejszego Nigru. Sam jego kręgosłup miał około 13 metrów, a zwierzę wciąż rosło. Wysokie barki i uniesiona szyja pozwalały mu zjadać rośliny wysoko nad ziemią. Nazwa oznacza „jaszczur noszący kolce” i pochodzi od kostnych kolców, które autorzy opisu umieścili na ogonie. Znaleziono je jednak przy miednicy, pod łopatką, a według badania z 2013 roku mogą to być obojczyki."
+    },
+    "sourceIds": ["remes-2009", "vidal-2020", "tschopp-mateus-2013"]
+  },
+  "funFacts": [
+    {
+      "text": {
+        "en": "In its reconstructed neutral pose, its snout was about 5 metres above the ground, more than twice as high as its shoulders.",
+        "pl": "W zrekonstruowanej neutralnej pozie jego pysk znajdował się około 5 metrów nad ziemią, ponad dwa razy wyżej niż barki."
+      },
+      "sourceIds": ["vidal-2020"]
+    }
+  ],
+  "famous": false,
+  "images": [
+    {
+      "commonsFile": "File:Spinophorosaurus nigerensis - Naturhistorisches Museum, Braunschweig, Germany - DSC05276.JPG",
+      "kind": "skeleton-mount",
+      "alt": {
+        "en": "Mounted Spinophorosaurus skeleton in a museum hall, its long neck arching down.",
+        "pl": "Zmontowany szkielet Spinophorosaurus w sali muzealnej, z długą, łukowato opuszczoną szyją."
+      },
+      "note": {
+        "en": "Partly reconstructed.",
+        "pl": "Częściowo zrekonstruowany."
+      }
+    }
+  ],
+  "uncertain": [
+    {
+      "field": "timeRange",
+      "note": {
+        "en": "The rocks could not be dated directly, and Remes et al. (2009) do not rule out an older, Early Jurassic age.",
+        "pl": "Skał nie udało się datować bezpośrednio, a Remes i in. (2009) nie wykluczają starszego, wczesnojurajskiego wieku."
+      }
+    },
+    {
+      "field": "size.lengthM",
+      "note": {
+        "en": "Only the backbone length of a not fully grown individual is published in the sources we read; no total body length was verified.",
+        "pl": "W przeczytanych przez nas źródłach podano tylko długość kręgosłupa nie w pełni wyrośniętego osobnika; nie zweryfikowano całkowitej długości ciała."
+      }
+    },
+    {
+      "field": "size.massKg",
+      "note": {
+        "en": "No mass estimate found in a source we could verify.",
+        "pl": "Nie znaleziono oszacowania masy w źródle, które moglibyśmy zweryfikować."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "remes-2009",
+      "title": "A new basal sauropod dinosaur from the Middle Jurassic of Niger and the early evolution of Sauropoda",
+      "authors": "Remes, K.; Ortega, F.; Fierro, I.; Joger, U.; Kosma, R.; Marín Ferrer, J. M.; Ide, O. A.; Maga, A.",
+      "year": 2009,
+      "publisher": "PLoS ONE 4(9): e6924",
+      "doi": "10.1371/journal.pone.0006924",
+      "url": "https://doi.org/10.1371/journal.pone.0006924",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "tschopp-mateus-2013",
+      "title": "Clavicles, interclavicles, gastralia, and sternal ribs in sauropod dinosaurs: new reports from Diplodocidae and their morphological, functional and evolutionary implications",
+      "authors": "Tschopp E., Mateus O.",
+      "year": 2013,
+      "publisher": "Journal of Anatomy 222(3): 321-340",
+      "doi": "10.1111/joa.12012",
+      "url": "https://doi.org/10.1111/joa.12012",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "vidal-2020",
+      "title": "High browsing skeletal adaptations in Spinophorosaurus reveal an evolutionary innovation in sauropod dinosaurs",
+      "authors": "Vidal, D.; Mocho, P.; Aberasturi, A.; Sanz, J. L.; Ortega, F.",
+      "year": 2020,
+      "publisher": "Scientific Reports 10: 6638",
+      "doi": "10.1038/s41598-020-63439-0",
+      "url": "https://doi.org/10.1038/s41598-020-63439-0",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "knoll-2012",
+      "title": "The braincase of the basal sauropod dinosaur Spinophorosaurus and 3D reconstructions of the cranial endocast and inner ear",
+      "authors": "Knoll, F.; Witmer, L. M.; Ortega, F.; Ridgely, R. C.; Schwarz-Wings, D.",
+      "year": 2012,
+      "publisher": "PLoS ONE 7(1): e30060",
+      "doi": "10.1371/journal.pone.0030060",
+      "url": "https://doi.org/10.1371/journal.pone.0030060",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "mudroch-2011",
+      "title": "Didactyl tracks of paravian theropods (Maniraptora) from the ?Middle Jurassic of Africa",
+      "authors": "Mudroch, A.; Richter, U.; Joger, U.; Kosma, R.; Idé, O.; Maga, A.",
+      "year": 2011,
+      "publisher": "PLoS ONE 6(2): e14642",
+      "doi": "10.1371/journal.pone.0014642",
+      "url": "https://doi.org/10.1371/journal.pone.0014642",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-taxon",
+      "title": "Spinophorosaurus (taxon 176574)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Spinophorosaurus&show=attr,parent,class,app,ecospace",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-occs",
+      "title": "Occurrences of Spinophorosaurus (stratigraphy and location)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Spinophorosaurus&show=coords,loc,strat,class,ref",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "lastReviewed": "2026-12-24"
+}

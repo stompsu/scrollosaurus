@@ -1,0 +1,202 @@
+{
+  "slug": "yi",
+  "scientificName": "Yi qi",
+  "genus": "Yi",
+  "nameMeaning": {
+    "text": {
+      "en": "strange wing",
+      "pl": "dziwne skrzydło"
+    },
+    "sourceIds": ["xu-2015"]
+  },
+  "group": "maniraptora",
+  "groupSourceIds": ["xu-2015", "dececchi-2020", "pbdb-yi"],
+  "isDinosaur": true,
+  "taxonomy": {
+    "status": "valid"
+  },
+  "diet": {
+    "value": "uncertain",
+    "confidence": "debated",
+    "sourceIds": ["wang-2019", "xu-2015", "pbdb-yi"],
+    "note": {
+      "en": "No direct evidence of what Yi ate is known. Wang et al. (2019) suggest that its family, the scansoriopterygids, may have been omnivorous, based on their unusual teeth and on stomach stones and apparent bone in a close relative, Ambopteryx. PBDB lists Yi as a carnivore.",
+      "pl": "Nie są znane bezpośrednie dowody na to, co jadł Yi. Wang i in. (2019) sugerują, że jego rodzina, skansoriopterygidy, mogła być wszystkożerna – na podstawie nietypowych zębów oraz kamieni żołądkowych i prawdopodobnych kości u bliskiego krewnego, Ambopteryx. PBDB wymienia Yi jako mięsożercę."
+    }
+  },
+  "timeRange": {
+    "startMa": 165.3,
+    "endMa": 154.8,
+    "sourceIds": ["xu-2015", "pbdb-yi-occs", "yu-2019", "chu-2016"],
+    "note": {
+      "en": "Stage bounds, not a direct date: Xu et al. (2015) place the find in the Tiaojishan Formation, Callovian–Oxfordian. Dated sites with the same Yanliao Biota are Oxfordian: about 159.8–159.0 Ma at Bawanggou, also in Qinglong (Yu et al. 2019), and 160.89–160.25 Ma at Daxishan in Liaoning (Chu et al. 2016).",
+      "pl": "Granice pięter, a nie bezpośrednie datowanie: Xu i in. (2015) umieszczają znalezisko w formacji Tiaojishan, w keloweju–oksfordzie. Datowane stanowiska z tą samą biotą Yanliao pochodzą z oksfordu: około 159,8–159,0 mln lat temu w Bawanggou, również w Qinglong (Yu i in. 2019), oraz 160,89–160,25 mln lat temu w Daxishan w prowincji Liaoning (Chu i in. 2016)."
+    }
+  },
+  "periods": ["jurassic"],
+  "size": {
+    "massKg": {
+      "value": [0.38, 0.7],
+      "sourceIds": ["xu-2015", "dececchi-2020"],
+      "note": {
+        "en": "Xu et al. (2015) estimate about 380 g. Dececchi et al. (2020) tested flight at 0.38, 0.45 and 0.7 kg, noting that the lighter values have been challenged as too low.",
+        "pl": "Xu i in. (2015) szacują masę na około 380 g. Dececchi i in. (2020) badali możliwość lotu przy masie 0,38, 0,45 i 0,7 kg, zaznaczając, że niższe wartości kwestionowano jako zbyt małe."
+      }
+    }
+  },
+  "locations": [
+    {
+      "continent": "asia",
+      "countryCode": "CN",
+      "formation": "Tiaojishan",
+      "sourceIds": ["xu-2015", "pbdb-yi-occs"]
+    }
+  ],
+  "discovery": {
+    "describedBy": "Xu et al.",
+    "year": 2015,
+    "note": {
+      "en": "Described by Xu Xing and nine co-authors from one partial skeleton with soft tissue, collected by a local farmer at Mutoudeng in Hebei Province.",
+      "pl": "Opisany przez Xu Xinga i dziewięcioro współautorów na podstawie jednego niekompletnego szkieletu z tkankami miękkimi, znalezionego przez miejscowego rolnika w Mutoudeng w prowincji Hebei."
+    },
+    "sourceIds": ["xu-2015"]
+  },
+  "summary": {
+    "text": {
+      "en": "Yi qi was a small feathered dinosaur from the Jurassic of northern China. A long, rod-like bone stuck out from each wrist and probably helped to support a wing of skin, a bit like a bat's. Its feathers were stiff filaments, unlike the flight feathers of birds. A 2020 study found that it was very unlikely to have managed powered flight and was a poor glider, probably living in trees. It was described from a single partial skeleton.",
+      "pl": "Yi qi był małym pierzastym dinozaurem z jury północnych Chin. Z każdego nadgarstka wystawała mu długa, prętowata kość, która prawdopodobnie pomagała podtrzymywać skrzydło ze skóry, trochę jak u nietoperza. Jego pióra były sztywnymi włóknami, niepodobnymi do lotek ptaków. Według badania z 2020 roku aktywny lot był u niego bardzo mało prawdopodobny, a szybował słabo i zapewne żył na drzewach. Opisano go na podstawie jednego niekompletnego szkieletu."
+    },
+    "sourceIds": ["xu-2015", "dececchi-2020"]
+  },
+  "funFacts": [
+    {
+      "text": {
+        "en": "When Yi was described in 2015, no other dinosaur was known to have a rod-like bone at the wrist. The closest match its describers found was in some flying squirrels.",
+        "pl": "Gdy w 2015 roku opisano Yi, nie znano żadnego innego dinozaura z prętowatą kością przy nadgarstku. Najbardziej podobną strukturę badacze znaleźli u niektórych polatuch."
+      },
+      "sourceIds": ["xu-2015"]
+    },
+    {
+      "text": {
+        "en": "Not everyone accepted the idea of a skin wing in Yi. In 2019 a relative, Ambopteryx, was described with a similar wrist rod and traces of membrane. A 2020 study using laser light suggests that the membrane was smaller than first thought.",
+        "pl": "Nie wszyscy zaakceptowali pomysł, że Yi miał skrzydło ze skóry. W 2019 roku opisano jego krewnego, Ambopteryx, z podobnym prętem przy nadgarstku i śladami błony. Badanie z 2020 roku z użyciem światła laserowego sugeruje, że błona była mniejsza, niż początkowo sądzono."
+      },
+      "sourceIds": ["wang-2019", "dececchi-2020"]
+    }
+  ],
+  "famous": false,
+  "images": [
+    {
+      "commonsFile": "File:Yi qi fossil.jpg",
+      "kind": "fossil",
+      "alt": {
+        "en": "Slabs with the dark bones and feather traces of Yi, with Japanese labels and red arrows.",
+        "pl": "Płyty skalne z ciemnymi kośćmi i śladami piór Yi, z japońskimi podpisami i czerwonymi strzałkami."
+      }
+    }
+  ],
+  "uncertain": [
+    {
+      "field": "group",
+      "note": {
+        "en": "Yi belongs to the Scansoriopterygidae, whose place in the family tree is contested, so it is filed under the broader Maniraptora. Xu et al. (2015) place the family closest to the other paravians; Dececchi et al. (2020) list studies that put it next to the oviraptorosaurians, at the base of the paravians or among early avialans.",
+        "pl": "Yi należy do Scansoriopterygidae, których miejsce w drzewie rodowym jest sporne, dlatego zaliczono go do szerszej grupy Maniraptora. Xu i in. (2015) umieszczają tę rodzinę najbliżej pozostałych parawianów; Dececchi i in. (2020) wymieniają badania, które sytuują ją obok owiraptorozaurów, u podstawy parawianów lub wśród wczesnych awialanów."
+      }
+    },
+    {
+      "field": "diet",
+      "note": {
+        "en": "Inferred from the teeth of its family and from one relative, not from Yi itself; the sources disagree.",
+        "pl": "Dieta wywnioskowana z zębów całej rodziny i z jednego krewnego, a nie z samego Yi; źródła są rozbieżne."
+      }
+    },
+    {
+      "field": "timeRange",
+      "note": {
+        "en": "We found no radiometric date for Mutoudeng, where Yi was found. The range covers two whole stages, and dated sites nearby suggest that the true age is Oxfordian.",
+        "pl": "Nie znaleźliśmy datowania radiometrycznego dla Mutoudeng, gdzie odkryto Yi. Zakres obejmuje dwa pełne piętra, a datowane stanowiska w okolicy sugerują, że rzeczywisty wiek to oksford."
+      }
+    },
+    {
+      "field": "size.massKg",
+      "note": {
+        "en": "Estimates vary almost twofold. The upper value is one used to test flight models, not a separate measurement of the skeleton.",
+        "pl": "Szacunki różnią się niemal dwukrotnie. Górna wartość to masa przyjęta do testowania modeli lotu, a nie wynik osobnego pomiaru szkieletu."
+      }
+    },
+    {
+      "field": "size.lengthM",
+      "note": {
+        "en": "No body length found in a source we could verify; the only skeleton is incomplete.",
+        "pl": "Nie znaleziono długości ciała w źródle, które moglibyśmy zweryfikować; jedyny szkielet jest niekompletny."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "xu-2015",
+      "title": "A bizarre Jurassic maniraptoran theropod with preserved evidence of membranous wings",
+      "authors": "Xu, X.; Zheng, X.; Sullivan, C.; Wang, X.; Xing, L.; Wang, Y.; Zhang, X.; O'Connor, J. K.; Zhang, F.; Pan, Y.",
+      "year": 2015,
+      "publisher": "Nature 521: 70-73",
+      "doi": "10.1038/nature14423",
+      "url": "https://doi.org/10.1038/nature14423",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "dececchi-2020",
+      "title": "Aerodynamics Show Membrane-Winged Theropods Were a Poor Gliding Dead-end",
+      "authors": "Dececchi, T. A.; Roy, A.; Pittman, M.; Kaye, T. G.; Xu, X.; Habib, M. B.; Larsson, H. C. E.; Wang, X.; Zheng, X.",
+      "year": 2020,
+      "publisher": "iScience 23(12): 101574",
+      "doi": "10.1016/j.isci.2020.101574",
+      "url": "https://doi.org/10.1016/j.isci.2020.101574",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "wang-2019",
+      "title": "A new Jurassic scansoriopterygid and the loss of membranous wings in theropod dinosaurs",
+      "authors": "Wang, M.; O'Connor, J. K.; Xu, X.; Zhou, Z.",
+      "year": 2019,
+      "publisher": "Nature 569: 256-259",
+      "doi": "10.1038/s41586-019-1137-z",
+      "url": "https://doi.org/10.1038/s41586-019-1137-z",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "yu-2019",
+      "title": "SIMS U-Pb geochronology for the Jurassic Yanliao Biota from Bawanggou section, Qinglong (northern Hebei Province, China)",
+      "authors": "Yu, Z.; He, H.; Li, G.; Deng, C.; Wang, H.; Zhang, X.; Yang, Q.; Xia, X.-P.; Zhou, Z.; Zhu, R.",
+      "year": 2019,
+      "publisher": "International Geology Review 63(3): 265-275 (online 2019, in print 2021)",
+      "doi": "10.1080/00206814.2019.1707127",
+      "url": "https://doi.org/10.1080/00206814.2019.1707127",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "chu-2016",
+      "title": "High-precision U-Pb geochronology of the Jurassic Yanliao Biota from Jianchang (western Liaoning Province, China): Age constraints on the rise of feathered dinosaurs and eutherian mammals",
+      "authors": "Chu, Z.; He, H.; Ramezani, J.; Bowring, S. A.; Hu, D.; Zhang, L.; Zheng, S.; Wang, X.; Zhou, Z.; Deng, C.; Guo, J.",
+      "year": 2016,
+      "publisher": "Geochemistry, Geophysics, Geosystems 17(10): 3983-3992",
+      "doi": "10.1002/2016GC006529",
+      "url": "https://doi.org/10.1002/2016GC006529",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-yi",
+      "title": "Yi qi (taxon 319909)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Yi%20qi&show=attr,app,parent,class,ecospace",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-yi-occs",
+      "title": "Occurrences of Yi qi (stratigraphy and location)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Yi%20qi&show=strat,loc",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "lastReviewed": "2026-12-24"
+}
