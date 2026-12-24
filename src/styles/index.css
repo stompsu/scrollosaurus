@@ -4,6 +4,28 @@
 @import '@fontsource-variable/atkinson-hyperlegible-next';
 
 /*
+ * The Polish letters of both fonts, cut from the packages' latin-ext files (see src/styles/fonts/README.md).
+ * Polish pages would otherwise download 53 kB for these 16 letters. Declared after the packages, so
+ * these files win for the letters they hold; any other extended Latin still uses latin-ext.
+ */
+@font-face {
+  font-family: 'Fraunces Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('./fonts/fraunces-polish-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0104-0107, U+0118-0119, U+0141-0144, U+015A-015B, U+0179-017C;
+}
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url('./fonts/atkinson-hyperlegible-next-polish-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0104-0107, U+0118-0119, U+0141-0144, U+015A-015B, U+0179-017C;
+}
+
+/*
  * Design tokens. Source values use the --sc-* prefix; @theme maps them to Tailwind names
  * (bg-surface, text-accent, font-display…). Documented in docs/design/tokens.md.
  * Dark "deep time" is the default; [data-theme='light'] on <html> switches to light.

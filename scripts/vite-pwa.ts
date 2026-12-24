@@ -22,7 +22,7 @@ const SW_SOURCE = join(ROOT, 'src', 'sw', 'sw.ts');
 const SW_FILE = 'sw.js';
 const SPECIES_DIR = join(ROOT, 'data', 'species');
 /** Font subsets the site's English and Polish text needs; others load on demand from the network. */
-const PRECACHED_FONTS = /-latin(-ext)?-wght-normal-[\w-]+\.woff2$/;
+const PRECACHED_FONTS = /-(latin(-ext)?|polish)-wght-normal-[\w-]+\.woff2$/;
 
 export const MANIFEST_FILE = 'manifest.webmanifest';
 export const ICONS = {
