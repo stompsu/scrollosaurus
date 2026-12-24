@@ -46,3 +46,10 @@ The entry is 209.1 kB by the test's count (+1.0 kB): the update notice, its stri
 store in `src/lib/pwa.ts`. Registration is its own chunk (`pwa-register-*.js`, 0.5 kB gzip) loaded
 after the `load` event, and `sw.js` (3.2 kB gzip) is fetched by the browser, not the page. The budget
 stays at 211 kB. See ADR-0003.
+
+## Species batch 5 measurement (107 species)
+
+The entry is 210.7 kB by the test's count: +1.6 kB for four species, about 0.4 kB each. Older species
+average about 0.25 kB; image notes, which the index also carries, account for part of the difference.
+That leaves about 0.3 kB, so **the next species will not fit** until the entry shrinks. The owner's first
+option is moving image credits out of the index (see "Options not taken").
