@@ -77,6 +77,25 @@ test('a species page preloads exactly the image file its drawer shows', async ({
   expect(requested.filter((url) => url === shown)).toHaveLength(1);
 });
 
+test('the previous image never stays up under the next image’s credit', async ({ page }) => {
+  await page.goto('species/tyrannosaurus');
+  const drawer = page.getByTestId('species-drawer');
+  const img = drawer.getByTestId('species-image');
+  const credit = drawer.getByTestId('image-credit');
+  await expect.poll(() => img.evaluate((i: HTMLImageElement) => i.naturalWidth)).toBeGreaterThan(0);
+  const firstCredit = await credit.textContent();
+  // A reused <img> keeps drawing the old file until the new one arrives, which the DOM doesn't
+  // report (naturalWidth is already 0), so check that the element itself is replaced.
+  await img.evaluate((i) => {
+    i.dataset.first = 'true';
+  });
+  await page.route('**/images/**', () => undefined);
+  await drawer.getByRole('link', { name: 'Ankylosaurus' }).click();
+  await expect(img).toHaveAttribute('alt', /Ankylosaurus/);
+  expect(await credit.textContent()).not.toBe(firstCredit);
+  await expect(img).not.toHaveAttribute('data-first');
+});
+
 test('images reserve their space before they load', async ({ page }) => {
   await page.route('**/images/**', (route) => route.abort());
   await page.goto('species/stegosaurus');

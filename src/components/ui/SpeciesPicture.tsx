@@ -30,7 +30,9 @@ export function SpeciesPicture({
   const localize = useLocalize();
   const largest = image.widths[image.widths.length - 1] ?? image.width;
   return (
-    <picture>
+    // Keyed, so a new image starts empty: a reused <img> keeps the old picture until the new file
+    // arrives, under the new image's credit.
+    <picture key={image.basename}>
       <source type="image/avif" srcSet={imageSrcSet(BASE, image, 'avif')} sizes={sizes} />
       <source type="image/webp" srcSet={imageSrcSet(BASE, image, 'webp')} sizes={sizes} />
       <img
