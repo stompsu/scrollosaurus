@@ -2,6 +2,7 @@ import i18next, { type i18n, type Resource } from 'i18next';
 import { initReactI18next } from 'react-i18next';
 import en from '../../data/i18n/en/common.json';
 import { DEFAULT_LANG, LANGS, type Lang } from './locale';
+import { readable, readableValue } from './readable-promise';
 
 /**
  * One i18next instance per language. English ships in the entry chunk; Polish is a separate chunk
@@ -10,7 +11,7 @@ import { DEFAULT_LANG, LANGS, type Lang } from './locale';
  * detected from the browser (owner decision, Phase 6).
  */
 const instances = new Map<Lang, i18n>();
-const pending = new Map<Lang, Promise<i18n>>();
+const loads = new Map<Lang, Promise<i18n>>();
 
 function createInstance(lang: Lang, resources: Resource): i18n {
   const inst = i18next.createInstance();
@@ -27,7 +28,9 @@ function createInstance(lang: Lang, resources: Resource): i18n {
   return inst;
 }
 
-instances.set('en', createInstance('en', { en: { common: en } }));
+const english = createInstance('en', { en: { common: en } });
+instances.set('en', english);
+loads.set('en', readableValue(english));
 
 /** Whether `lang`'s strings are loaded, so {@link i18nFor} and {@link tr} can use it. */
 export function isLangLoaded(lang: Lang): boolean {
@@ -41,20 +44,17 @@ export function isLangLoaded(lang: Lang): boolean {
  * page's retry reloads the page.
  */
 export function loadLang(lang: Lang): Promise<i18n> {
-  const ready = instances.get(lang);
-  if (ready) return Promise.resolve(ready);
-  if (lang !== 'pl') return Promise.reject(new Error(`No strings for "${lang}"`));
-  let promise = pending.get(lang);
+  let promise = loads.get(lang);
   if (!promise) {
-    promise = import('./i18n-pl').then(({ common, geology }) => {
-      const inst = createInstance(lang, { en: { common: en }, pl: { common, geology } });
-      instances.set(lang, inst);
-      pending.delete(lang);
-      return inst;
-    });
-    // Handled by whoever awaits it (the layout's error page); don't report it as unhandled here.
-    promise.catch(() => undefined);
-    pending.set(lang, promise);
+    if (lang !== 'pl') return Promise.reject(new Error(`No strings for "${lang}"`));
+    promise = readable(
+      import('./i18n-pl').then(({ common, geology }) => {
+        const inst = createInstance(lang, { en: { common: en }, pl: { common, geology } });
+        instances.set(lang, inst);
+        return inst;
+      }),
+    );
+    loads.set(lang, promise);
   }
   return promise;
 }

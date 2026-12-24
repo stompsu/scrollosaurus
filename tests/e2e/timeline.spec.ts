@@ -252,6 +252,7 @@ test('no axe violations at the default view, the whole Mesozoic and with non-def
   page,
 }) => {
   await page.goto('./');
+  await expect(region(page)).toBeVisible();
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
   await page.getByRole('button', { name: 'Show whole Mesozoic' }).click();
   await expect(windowLabel(page)).toHaveText(/^Showing 251\.9 to 66 /);

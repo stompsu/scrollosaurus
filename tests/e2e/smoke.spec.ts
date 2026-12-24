@@ -88,6 +88,7 @@ test('client-side navigation moves focus to the main content', async ({ page }) 
 test('skip link is the first tab stop and jumps to main', async ({ page, isMobile }) => {
   test.skip(isMobile, 'keyboard-only check');
   await page.goto('./');
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
   await page.keyboard.press('Tab');
   const skip = page.getByRole('link', { name: 'Skip to content' });
   await expect(skip).toBeFocused();

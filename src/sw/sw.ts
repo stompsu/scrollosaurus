@@ -3,7 +3,8 @@
  * replaces __SC_BUILD__ with this build's file lists. It only caches the site's own public files:
  * no push, no background sync, no requests to other hosts.
  *
- * - Install: caches the entry script, styles, fonts, Polish strings, icons and both page shells.
+ * - Install: caches the entry script, styles, fonts, Polish strings, image credits, icons and both
+ *   page shells.
  * - Pages: network first; offline, or after NAVIGATION_TIMEOUT_MS on a weak connection, the
  *   cached shell in the page's language (every route renders from the same two shells).
  * - Species data chunks and images: cache first, saved when first used; images capped.

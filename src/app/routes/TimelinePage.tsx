@@ -23,6 +23,7 @@ import {
 import { EventNotes, StoryPanel } from '@/features/story';
 import { eraColor, eraThemeFor, reachesEndCretaceous } from '@/lib/era-theme';
 import { formatMaRounded, unitById, unitName } from '@/lib/geologic-time';
+import { useImageCredits } from '@/lib/image-credits-loader';
 import { useLang } from '@/lib/lang';
 import { langPath, type Lang } from '@/lib/locale';
 import { primarySpeciesSlug, species } from '@/lib/species';
@@ -63,6 +64,8 @@ function sameWindow(a: MaRange | undefined, b: MaRange | undefined): boolean {
 export default function TimelinePage() {
   const lang = useLang();
   const { t } = useTranslation();
+  // Settles the credits before the page first renders, so hovering a marker never suspends it.
+  useImageCredits();
   const { slug } = useParams();
   const [params] = useSearchParams();
   const location = useLocation();

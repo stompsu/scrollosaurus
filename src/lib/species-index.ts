@@ -1,5 +1,5 @@
 import type { Groups } from './schemas/groups';
-import type { ImageManifest, LicenseFamily } from './schemas/images';
+import type { ImageManifest } from './schemas/images';
 import type { Continent, Diet, PeriodId, Species } from './schemas/species';
 // Runtime import with an extension: vite.config.ts loads this file through Node.
 import { sizeClassesFor, type SizeClass } from './size-class.ts';
@@ -10,26 +10,53 @@ export interface LocalText {
   pl?: string | undefined;
 }
 
-/** An image ready to show: alt text, derivative files and its full credit. */
-export interface SpeciesImage {
-  commonsFile: string;
+/**
+ * What the index says about an image: enough to lay it out and describe it. Showing it also needs
+ * its credit, which is a separate chunk (see {@link ImageCreditData}).
+ */
+export interface IndexImage {
   kind: Species['images'][number]['kind'];
   alt: LocalText;
-  /** Visible context for the image, when the data gives one. */
-  note?: LocalText;
   /** Path under the site root without width and extension, e.g. "images/1a2b3c4d5e6f". */
   basename: string;
   widths: number[];
   /** Size of the largest derivative, px (for the aspect ratio). */
   width: number;
   height: number;
+}
+
+/** An image's credit, and the parts of it that are only used next to one. */
+export interface ImageCreditData {
+  commonsFile: string;
+  /** Visible context for the image, when the data gives one. */
+  note?: LocalText;
+  /** Tiny blurred copy of the image, inlined. It is a copy of the work, so it needs the credit too. */
   placeholder: string;
   author: string;
   attribution?: string;
   license: string;
-  licenseFamily: LicenseFamily;
   licenseUrl?: string;
   sourceUrl: string;
+}
+
+/** Credits by image `basename`. */
+export type ImageCredits = Readonly<Record<string, ImageCreditData>>;
+
+/** An image ready to show: alt text, derivative files and its full credit. */
+export type SpeciesImage = IndexImage & ImageCreditData;
+
+/** How wide the drawer draws its main image. Species pages preload that image with the same value. */
+export const DRAWER_IMAGE_SIZES = '(max-width: 40rem) 100vw, 34rem';
+
+/** The `srcset` of an image's files in one format; `base` is the site root, with its slash. */
+export function imageSrcSet(
+  base: string,
+  image: Pick<IndexImage, 'basename' | 'widths'>,
+  format: 'avif' | 'webp',
+): string {
+  return image.widths
+    .map((w) => `${base}${image.basename}-${String(w)}.${format} ${String(w)}w`)
+    .join(', ');
 }
 
 /**
@@ -62,8 +89,8 @@ export interface SpeciesIndexEntry {
   lengthM?: [number, number];
   /** Size classes the length range touches; empty when the length is unknown. */
   sizeClasses: SizeClass[];
-  /** Credited images, first one first; empty until one is chosen. */
-  images: SpeciesImage[];
+  /** Images with a recorded credit, first one first; empty until one is chosen. */
+  images: IndexImage[];
 }
 
 export function groupPath(groups: Groups, id: string): string[] {
@@ -102,26 +129,17 @@ export function buildSpeciesIndex(
         famous: s.famous,
         sizeClasses: sizeClassesFor(s.size.lengthM?.value),
         // Images without a credit are left out here; validate:data fails the build on them.
-        images: s.images.flatMap((img): SpeciesImage[] => {
+        images: s.images.flatMap((img): IndexImage[] => {
           const e = manifest[img.commonsFile];
           if (!e) return [];
           return [
             {
-              commonsFile: img.commonsFile,
               kind: img.kind,
               alt: img.alt,
-              ...(img.note === undefined ? {} : { note: img.note }),
               basename: e.basename,
               widths: e.widths,
               width: e.width,
               height: e.height,
-              placeholder: e.placeholder,
-              author: e.author,
-              ...(e.attribution === undefined ? {} : { attribution: e.attribution }),
-              license: e.license,
-              licenseFamily: e.licenseFamily,
-              ...(e.licenseUrl === undefined ? {} : { licenseUrl: e.licenseUrl }),
-              sourceUrl: e.sourceUrl,
             },
           ];
         }),
@@ -136,4 +154,24 @@ export function buildSpeciesIndex(
       return entry;
     })
     .sort((a, b) => b.startMa - a.startMa || a.genus.localeCompare(b.genus));
+}
+
+/** The credit of every image in the index, built from the same data (`virtual:image-credits`). */
+export function buildImageCredits(species: Species[], manifest: ImageManifest = {}): ImageCredits {
+  const credits: Record<string, ImageCreditData> = {};
+  for (const img of species.flatMap((s) => s.images)) {
+    const e = manifest[img.commonsFile];
+    if (!e) continue;
+    credits[e.basename] = {
+      commonsFile: img.commonsFile,
+      ...(img.note === undefined ? {} : { note: img.note }),
+      placeholder: e.placeholder,
+      author: e.author,
+      ...(e.attribution === undefined ? {} : { attribution: e.attribution }),
+      license: e.license,
+      ...(e.licenseUrl === undefined ? {} : { licenseUrl: e.licenseUrl }),
+      sourceUrl: e.sourceUrl,
+    };
+  }
+  return credits;
 }

@@ -63,6 +63,7 @@ test('light mode is remembered and passes axe', async ({ page }) => {
   await expect(page.getByTestId('theme-toggle')).toHaveAttribute('aria-checked', 'true');
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
   await page.goto('species/tyrannosaurus?tour=5');
+  await expect(page.getByTestId('species-drawer')).toBeVisible();
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
 });
 

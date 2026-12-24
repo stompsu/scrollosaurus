@@ -96,7 +96,8 @@
     "via": ", przez ",
     "commons": "Wikimedia Commons",
     "filePage": ", strona pliku {{title}}",
-    "none": "Brak ilustracji."
+    "none": "Brak ilustracji.",
+    "creditUnavailable": "Ilustracje nie są wyświetlane, bo nie udało się wczytać informacji o ich autorach i licencjach. Odśwież stronę, aby spróbować ponownie."
   },
   "card": {
     "nameMeans": "Nazwa oznacza ",

@@ -29,16 +29,16 @@ Of the growth since Phase 5 (166.8 kB), i18next (new in Phase 6) accounts for ab
 species index, which grew from 34 to 103 species, for most of the rest (the Phase 5 index wasn't
 measured separately). The UI strings themselves were about 4 kB.
 
-## Options not taken
+## Options
 
-Owner decision (2026-11-23): neither for now, since the entry is within budget and Lighthouse
-passes on every page. If the entry needs to shrink later, moving image credits out comes first.
+Owner decision (2026-11-23): neither for now; if the entry needs to shrink later, moving image
+credits out comes first. That was done in December 2026 (see "Image credits in their own chunk").
 
-- **Move image credits out of the index** and load them with each species record, or as a
-  separate chunk for the credits page: about 9 kB gzip off the entry. Cards and the drawer would
-  then show the credit once the record (or chunk) has loaded.
-- **Split the index's Polish text** into the Polish chunk: a few kB off the entry for English
-  visitors, at the cost of a second index shape to build and validate.
+- **Done: move image credits out of the index.** The 9 kB in the table above is the credits
+  compressed on their own; taking them out of the entry saves less, as measured below.
+- **Not taken: split the index's Polish text** (name meanings, alt text) into the Polish chunk.
+  Measured at 107 species: about 4.4 kB off the entry and 0.07 kB less per new species, at the cost
+  of a second index shape to build and validate.
 
 ## Phase 6.2 measurement (installable, offline)
 
@@ -57,4 +57,25 @@ fixed it.)
 
 The four species added about 1.3 kB, or 0.3 kB each; older species average about 0.25 kB. **The next
 species will not fit** until the entry shrinks. The owner's first option is moving image credits out of
-the index (see "Options not taken").
+the index (see "Options").
+
+## Image credits in their own chunk (107 species)
+
+Image credits, image notes, Commons file names and blur placeholders moved from the species index to
+`image-credits-data-*.js`. What each step saves, measured on the entry with Node 26.12 on macOS just
+before the last texts of batch 5 were shortened:
+
+| Left out of the entry                                | Entry    | Per new species |
+| ---------------------------------------------------- | -------- | --------------- |
+| Nothing                                              | 210.8 kB | 0.42 kB         |
+| Author, attribution, licence and links               | 207.3 kB | 0.38 kB         |
+| Those, image notes and Commons file names            | 205.0 kB | 0.25 kB         |
+| **All of those and blur placeholders (what we did)** | 198.5 kB | 0.21 kB         |
+
+With the loading code, the entry is **198.7 kB** by the test's count on macOS, and about 199.2 kB on
+CI, whose zlib compresses the same file about 0.44 kB less. Plan against CI's figure. That leaves about
+11.8 kB: 20 more species need about 4 kB. The credits chunk is 13.2 kB and grows with each species too.
+
+Pages that show images still download both, so this moves bytes more than it removes them. A second
+check in `tests/e2e/bundle.spec.ts` therefore holds the entry plus the credits chunk within 225 kB
+(212.0 kB now on macOS). Raise either limit only with a reason in the PR.
