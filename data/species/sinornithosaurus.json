@@ -47,7 +47,7 @@
       "sourceIds": ["xing-2012", "nhm-sinornithosaurus"],
       "note": {
         "en": "Two single figures that disagree: roughly 1 m for an animal known from a leg only tentatively assigned to Sinornithosaurus (Xing et al. 2012), and 2 m on the museum page for the genus.",
-        "pl": "Dwie pojedyncze, rozbieżne wartości: około 1 m dla zwierzęcia znanego z kończyny, którą tylko wstępnie przypisano do Sinornithosaurus (Xing i in. 2012), oraz 2 m na stronie muzeum dla całego rodzaju."
+        "pl": "Dwie pojedyncze, rozbieżne wartości: około 1 m dla zwierzęcia znanego z tylnej kończyny, którą tylko wstępnie przypisano do Sinornithosaurus (Xing i in. 2012), oraz 2 m na stronie muzeum dla całego rodzaju."
       }
     }
   },
@@ -67,7 +67,7 @@
   "summary": {
     "text": {
       "en": "Sinornithosaurus was a small, feathered meat-eater that lived in what is now north-eastern China about 125 million years ago. It belonged to the dromaeosaurids, and much of its skeleton was remarkably like that of early birds. Its body covering included branching filaments, which researchers linked to the origin of bird feathers. In 2010, one team claimed it had a venomous bite. Other researchers disagreed, finding no clear evidence of venom.",
-      "pl": "Sinornithosaurus był małym, pierzastym mięsożercą, który żył około 125 milionów lat temu na terenie dzisiejszych północno-wschodnich Chin. Należał do dromeozaurów, a znaczna część jego szkieletu uderzająco przypominała szkielet wczesnych ptaków. Okrycie jego ciała obejmowało rozgałęzione włókna, które badacze powiązali z pochodzeniem ptasich piór. W 2010 roku jeden z zespołów ogłosił, że miał jadowite ugryzienie. Inni badacze nie zgodzili się z tym: nie znaleźli jednoznacznych dowodów na obecność jadu."
+      "pl": "Sinornithosaurus był małym, pierzastym mięsożercą, który żył około 125 milionów lat temu na terenie dzisiejszych północno-wschodnich Chin. Należał do dromeozaurów, a znaczna część jego szkieletu uderzająco przypominała szkielet wczesnych ptaków. Okrycie jego ciała obejmowało rozgałęzione włókna, które badacze powiązali z pochodzeniem ptasich piór. W 2010 roku jeden z zespołów twierdził, że miał jadowite ugryzienie. Inni badacze nie zgodzili się z tym: nie znaleźli jednoznacznych dowodów na obecność jadu."
     },
     "sourceIds": [
       "xu-1999",
@@ -89,10 +89,10 @@
     },
     {
       "text": {
-        "en": "In 2010, scientists reported melanosomes, tiny structures that carry pigment, in the feather-like filaments of a Sinornithosaurus fossil.",
-        "pl": "W 2010 roku naukowcy poinformowali o odkryciu melanosomów, czyli maleńkich struktur zawierających barwnik, w podobnych do piór włóknach skamieniałości Sinornithosaurus."
+        "en": "In 2023, chemical tests on the feathers of the original Sinornithosaurus fossil found traces of melanin, a pigment that also colours human skin and hair.",
+        "pl": "W 2023 roku badania chemiczne piór oryginalnej skamieniałości Sinornithosaurus wykazały ślady melaniny, barwnika, który nadaje kolor także ludzkiej skórze i włosom."
       },
-      "sourceIds": ["zhang-2010"]
+      "sourceIds": ["slater-2023"]
     }
   ],
   "famous": false,
@@ -151,13 +151,13 @@
       "accessed": "2026-12-24"
     },
     {
-      "id": "zhang-2010",
-      "title": "Fossilized melanosomes and the colour of Cretaceous dinosaurs and birds",
-      "authors": "Zhang F., Kearns S.L., Orr P.J., Benton M.J., Zhou Z., Johnson D., Xu X., Wang X.",
-      "year": 2010,
-      "publisher": "Nature 463: 1075-1078",
-      "doi": "10.1038/nature08740",
-      "url": "https://doi.org/10.1038/nature08740",
+      "id": "slater-2023",
+      "title": "Taphonomic experiments reveal authentic molecular signals for fossil melanins and verify preservation of phaeomelanin in fossils",
+      "authors": "Slater T.S., Ito S., Wakamatsu K., Zhang F., Sjövall P., Jarenmark M., Lindgren J., McNamara M.E.",
+      "year": 2023,
+      "publisher": "Nature Communications 14: 5651",
+      "doi": "10.1038/s41467-023-40570-w",
+      "url": "https://doi.org/10.1038/s41467-023-40570-w",
       "accessed": "2026-12-24"
     },
     {

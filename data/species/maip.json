@@ -4,8 +4,8 @@
   "genus": "Maip",
   "nameMeaning": {
     "text": {
-      "en": "Maip (an evil being in Aonikenk mythology) with a big chest",
-      "pl": "Maip (zła istota z mitologii ludu Aonikenk) o wielkiej klatce piersiowej"
+      "en": "Maip (a mythical evil being) with a big chest",
+      "pl": "Maip (zła istota z mitów) o wielkiej klatce piersiowej"
     },
     "sourceIds": ["aranciaga-rolando-2022"]
   },
@@ -29,8 +29,8 @@
     "endMa": 66.0,
     "sourceIds": ["aranciaga-rolando-2022", "ibiricu-2025", "pbdb-occs"],
     "note": {
-      "en": "Known from one site in the Chorrillo Formation, which the original description places in the lower Maastrichtian; Ibiricu et al. 2025 call Maip probably early Maastrichtian. The Ma values are those PBDB gives, and they span the whole Maastrichtian stage, so the animal probably lived in the older part of this range.",
-      "pl": "Znany z jednego stanowiska w formacji Chorrillo, którą pierwotny opis zalicza do dolnego mastrychtu; Ibiricu i in. 2025 określają wiek Maip jako prawdopodobnie wczesny mastrycht. Wartości w mln lat pochodzą z PBDB i obejmują cały mastrycht, więc zwierzę żyło prawdopodobnie w starszej części tego przedziału."
+      "en": "Known from one site in the Chorrillo Formation, which the original description places in the lower Maastrichtian; Ibiricu et al. (2025) call Maip probably early Maastrichtian. The Ma values are those PBDB gives, and they span the whole Maastrichtian stage, so the animal probably lived in the older part of this range.",
+      "pl": "Znany z jednego stanowiska w formacji Chorrillo, którą pierwotny opis zalicza do dolnego mastrychtu; Ibiricu i in. (2025) określają wiek Maip jako prawdopodobnie wczesny mastrycht. Wartości w mln lat pochodzą z PBDB i obejmują cały mastrycht, więc zwierzę żyło prawdopodobnie w starszej części tego przedziału."
     }
   },
   "periods": ["cretaceous"],
@@ -96,8 +96,8 @@
     {
       "field": "group",
       "note": {
-        "en": "Maip is a megaraptorid, but the place of megaraptorans within Tetanurae is debated: they have been classed as carcharodontosaurian allosauroids or as early coelurosaurs, possibly close to tyrannosauroids. Aranciaga Rolando et al. 2022 and Ibiricu et al. 2025 both find them to be coelurosaurs, the sister group of Tyrannosauroidea. It is filed under Tetanurae, which covers these options.",
-        "pl": "Maip jest megaraptorydem, ale miejsce megaraptorów wśród tetanurów jest sporne: zaliczano je do allozauroidów z grupy Carcharodontosauria albo do wczesnych celurozaurów, być może bliskich tyranozauroidom. Zarówno Aranciaga Rolando i in. 2022, jak i Ibiricu i in. 2025 uznają je za celurozaury, grupę siostrzaną Tyrannosauroidea. Zaliczono go do tetanurów, które obejmują wszystkie te możliwości."
+        "en": "Maip is a megaraptorid, but the place of megaraptorans within Tetanurae is debated: they have been classed as carcharodontosaurian allosauroids or as early coelurosaurs, possibly close to tyrannosauroids. Aranciaga Rolando et al. (2022) and Ibiricu et al. (2025) both find them to be coelurosaurs, the sister group of Tyrannosauroidea. It is filed under Tetanurae, which covers these options.",
+        "pl": "Maip jest megaraptorydem, ale miejsce megaraptorów wśród tetanurów jest sporne: zaliczano je do allozauroidów z grupy Carcharodontosauria albo do wczesnych celurozaurów, być może bliskich tyranozauroidom. Zarówno Aranciaga Rolando i in. (2022), jak i Ibiricu i in. (2025) uznają je za celurozaury, grupę siostrzaną Tyrannosauroidea. Zaliczono go do tetanurów, które obejmują te możliwości."
       }
     },
     {

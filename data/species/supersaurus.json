@@ -35,7 +35,7 @@
       "nhm-supersaurus"
     ],
     "note": {
-      "en": "Kimmeridgian to Tithonian, from PBDB occurrence ages for S. vivianae in the Morrison Formation (stage-level dates). PBDB dates the Dry Mesa fossils more narrowly, to 152.21-145.06 Ma, and Tschopp et al. (2015) give late Kimmeridgian to possibly early Tithonian. The NHM Dino Directory gives 154-142 Ma but labels it Early Cretaceous, which does not match the other sources.",
+      "en": "Kimmeridgian to Tithonian, from PBDB occurrence ages for S. vivianae in the Morrison Formation (stage-level dates). PBDB dates the Dry Mesa fossils more narrowly, to 152.21–145.06 Ma, and Tschopp et al. (2015) give late Kimmeridgian to possibly early Tithonian. The NHM Dino Directory gives 154–142 Ma but labels it Early Cretaceous, which does not match the other sources.",
       "pl": "Od kimerydu do tytonu, według wieku występowań S. vivianae w formacji Morrison podanego w PBDB (daty na poziomie pięter). Skamieniałości z Dry Mesa PBDB datuje węziej, na 152,21–145,06 mln lat temu, a Tschopp i in. (2015) podają późny kimeryd do być może wczesnego tytonu. Katalog Dino Directory muzeum NHM podaje 154–142 mln lat temu, ale określa ten okres jako wczesną kredę, co nie zgadza się z pozostałymi źródłami."
     }
   },
@@ -45,7 +45,7 @@
       "value": [33, 35],
       "sourceIds": ["lovelace-2007", "nhm-supersaurus", "tschopp-2015"],
       "note": {
-        "en": "Lovelace et al. (2007) reconstruct 33-34 m, filling in missing tail bones with Apatosaurus-like proportions; the NHM Dino Directory gives 35 m. Tschopp et al. (2015) mention 35-40 m in their introduction without explaining how it was estimated.",
+        "en": "Lovelace et al. (2007) reconstruct 33–34 m, filling in missing tail bones with Apatosaurus-like proportions; the NHM Dino Directory gives 35 m. Tschopp et al. (2015) mention 35–40 m in their introduction without explaining how it was estimated.",
         "pl": "Lovelace i in. (2007) szacują długość na 33–34 m, uzupełniając brakujące kości ogona według proporcji zbliżonych do Apatosaurus; katalog Dino Directory muzeum NHM podaje 35 m. Tschopp i in. (2015) wspominają we wstępie o 35–40 m, nie wyjaśniając, skąd pochodzi to oszacowanie."
       }
     },
@@ -53,7 +53,7 @@
       "value": [40200, 40200],
       "sourceIds": ["sander-2011", "lovelace-2007"],
       "note": {
-        "en": "Figure listed by Sander et al. (2011) from Foster (2007), with no method given. Lovelace et al. (2007) estimate 35-40 tons from a scale model, without saying which kind of ton.",
+        "en": "Figure listed by Sander et al. (2011) from Foster (2007), with no method given. Lovelace et al. (2007) estimate 35–40 tons from a scale model, without saying which kind of ton.",
         "pl": "Wartość podana przez Sandera i in. (2011) za Fosterem (2007), bez opisu metody. Lovelace i in. (2007) szacują masę na 35–40 ton na podstawie modelu w skali, nie precyzując, o jakie tony chodzi."
       }
     }
@@ -106,8 +106,8 @@
         "pl": "Głowa i długa szyja zmontowanego szkieletu Supersaurus podwieszone pod sufitem muzeum."
       },
       "note": {
-        "en": "Mount of 'Jimbo', a skeleton only about 30% complete, so much of a full mount is reconstructed.",
-        "pl": "Ekspozycja okazu „Jimbo”, kompletnego tylko w około 30%, więc znaczna część pełnego szkieletu jest zrekonstruowana."
+        "en": "Mount of 'Jimbo', a skeleton only about 30% complete. Its published bone list includes no skull, so the head shown here is reconstructed.",
+        "pl": "Ekspozycja okazu „Jimbo”, kompletnego tylko w około 30%. Opublikowana lista jego kości nie obejmuje czaszki, więc widoczna tu głowa jest rekonstrukcją."
       }
     }
   ],
