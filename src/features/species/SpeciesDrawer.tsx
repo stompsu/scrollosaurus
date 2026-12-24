@@ -11,9 +11,15 @@ import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router';
 import { DietBadge, NotADinosaurTag } from '@/components/ui/DietBadge';
 import { UpdateNotice } from '@/components/ui/UpdateNotice';
-import { ImageContext, ImageCredit, SpeciesPicture } from '@/components/ui/SpeciesPicture';
+import {
+  CreditUnavailable,
+  ImageContext,
+  ImageCredit,
+  SpeciesPicture,
+} from '@/components/ui/SpeciesPicture';
 import { formatMa, formatMaWithUncertainty } from '@/lib/geologic-time';
 import { groupName } from '@/lib/groups';
+import { useImageCredits, withCredit } from '@/lib/image-credits-loader';
 import { useLang } from '@/lib/lang';
 import { countryName, formatMass, formatRange } from '@/lib/labels';
 import { localize } from '@/lib/locale';
@@ -84,6 +90,7 @@ export function SpeciesDrawer({
   const bodyRef = useRef<HTMLDivElement>(null);
   const titleId = useId();
   const load = useSpeciesRecord(item.slug);
+  const image = withCredit(item.images[0], useImageCredits());
 
   /** Set once the drawer has moved on to another species ("Lived alongside"). */
   const movedOn = useRef(false);
@@ -187,16 +194,16 @@ export function SpeciesDrawer({
             </div>
           )}
 
-          {item.images[0] ? (
+          {image ? (
             <figure className="sc-drawer-figure">
               <SpeciesPicture
-                image={item.images[0]}
+                image={image}
                 sizes="(max-width: 40rem) 100vw, 34rem"
                 loading="eager"
               />
               <figcaption className="sc-drawer-caption">
-                <ImageContext image={item.images[0]} />
-                <ImageCredit image={item.images[0]} />
+                <ImageContext image={image} />
+                <ImageCredit image={image} />
               </figcaption>
             </figure>
           ) : (
@@ -204,7 +211,11 @@ export function SpeciesDrawer({
               <div className="sc-drawer-image" aria-hidden="true">
                 <span>{item.genus.charAt(0)}</span>
               </div>
-              <p className="text-text-muted text-xs">{t('image.none')}</p>
+              {item.images[0] ? (
+                <CreditUnavailable />
+              ) : (
+                <p className="text-text-muted text-xs">{t('image.none')}</p>
+              )}
             </>
           )}
 

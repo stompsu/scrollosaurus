@@ -1,14 +1,20 @@
 import { fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { MemoryRouter } from 'react-router';
-import { describe, expect, it, vi } from 'vitest';
+import { beforeAll, describe, expect, it, vi } from 'vitest';
 import { FilterPanel, SearchBox } from '@/features/filters';
 import { createSpeciesSearch } from '@/features/filters/search';
 import { SpeciesCard, SpeciesDrawer } from '@/features/species';
 import { formatMaWithUncertainty } from '@/lib/geologic-time';
 import { groupFilterOptions } from '@/lib/groups';
+import { loadImageCredits } from '@/lib/image-credits-loader';
 import { species } from '@/lib/species';
 import type { SpeciesIndexEntry } from '@/lib/species-index';
 import { EMPTY_FILTERS } from '@/lib/view-state';
+
+// The pages wait for the credits before they render a card or the drawer.
+beforeAll(async () => {
+  await loadImageCredits();
+});
 
 const bySlug = (slug: string): SpeciesIndexEntry => {
   const s = species.find((x) => x.slug === slug);
@@ -78,6 +84,8 @@ describe('<SpeciesCard />', () => {
     expect(card.querySelector('[data-diet="carnivore"] svg')).not.toBeNull();
     expect(card).toHaveTextContent('68 to 66 million years ago');
     expect(card).toHaveTextContent('11–12 m long');
+    expect(within(card).getByTestId('species-image')).toBeInTheDocument();
+    expect(within(card).getByTestId('image-credit')).toHaveTextContent('CC BY-SA 3.0');
   });
 
   it('labels animals that were not dinosaurs', () => {

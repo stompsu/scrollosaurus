@@ -14,6 +14,23 @@ const BASE_PATH = process.env.BASE_PATH ?? '/scrollosaurus/';
  */
 const ENTRY_GZIP_BUDGET_KB = 211;
 
+/**
+ * Budget for the entry plus the image credits chunk, which pages with images also wait for. Without
+ * it, moving data from one to the other would look like a saving (docs/perf/bundle.md).
+ */
+const ENTRY_AND_CREDITS_GZIP_BUDGET_KB = 225;
+
+const gzipKb = (file: string) => gzipSync(readFileSync(join(DIST, file))).length / 1000;
+
+/** The one built chunk called `name`, relative to dist/. */
+function namedChunk(name: string): string {
+  const chunks = readdirSync(join(DIST, 'assets')).filter((f) =>
+    new RegExp(`^${name}-[\\w-]+\\.js$`).test(f),
+  );
+  expect(chunks, name).toHaveLength(1);
+  return `assets/${chunks[0] ?? ''}`;
+}
+
 /** The module scripts the HTML file at `path` (relative to dist/) loads, e.g. "assets/index-x.js". */
 function entryScripts(path: string): string[] {
   const html = readFileSync(join(DIST, path), 'utf8');
@@ -36,10 +53,34 @@ test.describe('built bundle', () => {
   test(`the entry chunk stays within ${String(ENTRY_GZIP_BUDGET_KB)} kB gzip`, () => {
     const entries = entryScripts('index.html');
     expect(entries.length).toBeGreaterThan(0);
-    const kb =
-      entries.reduce((sum, e) => sum + gzipSync(readFileSync(join(DIST, e))).length, 0) / 1000;
+    const kb = entries.reduce((sum, e) => sum + gzipKb(e), 0);
     test.info().annotations.push({ type: 'entry gzip', description: `${kb.toFixed(1)} kB` });
     expect(kb).toBeLessThanOrEqual(ENTRY_GZIP_BUDGET_KB);
+  });
+
+  test('image credits are a separate chunk, preloaded by the pages that show images', () => {
+    const chunk = namedChunk('image-credits-data');
+    for (const entry of entryScripts('index.html')) {
+      const code = readFileSync(join(DIST, entry), 'utf8');
+      expect(code).not.toContain('commons.wikimedia.org/wiki/File:');
+      expect(code).not.toContain('data:image/webp');
+    }
+    const preload = `rel="modulepreload" crossorigin href="${BASE_PATH}${chunk}"`;
+    for (const page of ['', 'species/tyrannosaurus/', 'credits/']) {
+      for (const lang of ['', 'pl/']) {
+        expect(readFileSync(join(DIST, lang, page, 'index.html'), 'utf8')).toContain(preload);
+      }
+    }
+    for (const page of ['about/index.html', 'pl/about/index.html', '404.html']) {
+      expect(readFileSync(join(DIST, page), 'utf8')).not.toContain('image-credits-data-');
+    }
+  });
+
+  test(`the entry and the image credits stay within ${String(ENTRY_AND_CREDITS_GZIP_BUDGET_KB)} kB gzip`, () => {
+    const files = [...entryScripts('index.html'), namedChunk('image-credits-data')];
+    const kb = files.reduce((sum, f) => sum + gzipKb(f), 0);
+    test.info().annotations.push({ type: 'entry + credits', description: `${kb.toFixed(1)} kB` });
+    expect(kb).toBeLessThanOrEqual(ENTRY_AND_CREDITS_GZIP_BUDGET_KB);
   });
 
   test('Polish strings are a separate chunk, preloaded only by the Polish pages', () => {

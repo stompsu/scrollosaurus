@@ -5,7 +5,7 @@ import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router';
 import { ThemeToggle } from '@/components/ui/ThemeToggle';
 import { UpdateNotice } from '@/components/ui/UpdateNotice';
 import { geologicTime } from '@/lib/geologic-time';
-import { i18nFor, isLangLoaded, loadLang, tr } from '@/lib/i18n';
+import { isLangLoaded, loadLang, tr } from '@/lib/i18n';
 import { LANG_STORAGE_KEY, LangContext, useLang } from '@/lib/lang';
 import { langPath, splitLangPath, type Lang } from '@/lib/locale';
 import { applyUpdate } from '@/lib/pwa';
@@ -196,7 +196,7 @@ export function LayoutError({ lang = 'en' }: { lang?: Lang }) {
  * the previous page stays up meanwhile instead of showing strings in the wrong language.
  */
 function useLangStrings(lang: Lang): i18n {
-  return isLangLoaded(lang) ? i18nFor(lang) : use(loadLang(lang));
+  return use(loadLang(lang));
 }
 
 /**

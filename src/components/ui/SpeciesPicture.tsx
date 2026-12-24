@@ -22,7 +22,7 @@ interface SpeciesPictureProps {
 }
 
 /**
- * A self-hosted Commons image as AVIF with a WebP fallback, sized by `srcset`. Width and height
+ * A self-hosted Commons image (joined with its credit, see `withCredit`) as AVIF with a WebP fallback, sized by `srcset`. Width and height
  * reserve its space, and a tiny blurred copy shows until it loads.
  */
 export function SpeciesPicture({
@@ -50,6 +50,16 @@ export function SpeciesPicture({
         data-testid="species-image"
       />
     </picture>
+  );
+}
+
+/** Stands in for an image whose credit didn't load: an image is never shown without one. */
+export function CreditUnavailable() {
+  const { t } = useTranslation();
+  return (
+    <span className="sc-credit" data-testid="credit-unavailable">
+      {t('image.creditUnavailable')}
+    </span>
   );
 }
 

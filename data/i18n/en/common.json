@@ -96,7 +96,8 @@
     "via": ", via ",
     "commons": "Wikimedia Commons",
     "filePage": ", file page for {{title}}",
-    "none": "No image yet."
+    "none": "No image yet.",
+    "creditUnavailable": "Images aren’t shown because their credits couldn’t be loaded. Reload the page to try again."
   },
   "card": {
     "nameMeans": "Name means ",

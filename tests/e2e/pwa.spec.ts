@@ -129,6 +129,22 @@ for (const [name, path, heading] of [
   });
 }
 
+test('images keep their credits offline, on a page not visited before', async ({
+  page,
+  context,
+}) => {
+  await page.goto('about/');
+  await waitForOffline(page, false);
+  await context.setOffline(true);
+  await page.goto('credits/');
+  const items = page.getByTestId('image-credits').getByRole('listitem');
+  await expect(items.first()).toBeVisible();
+  expect(await items.count()).toBeGreaterThan(100);
+  await expect(page.getByTestId('image-credit')).toHaveCount(await items.count());
+  await expect(page.getByTestId('credit-unavailable')).toHaveCount(0);
+  await context.setOffline(false);
+});
+
 test('pages not visited yet still open offline, in their language', async ({ page, context }) => {
   await page.goto('');
   await waitForOffline(page, false);

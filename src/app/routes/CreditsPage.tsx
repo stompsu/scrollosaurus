@@ -1,7 +1,13 @@
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router';
-import { ImageContext, ImageCredit, SpeciesPicture } from '@/components/ui/SpeciesPicture';
+import {
+  CreditUnavailable,
+  ImageContext,
+  ImageCredit,
+  SpeciesPicture,
+} from '@/components/ui/SpeciesPicture';
 import { geologicTime } from '@/lib/geologic-time';
+import { useImageCredits, withCredit } from '@/lib/image-credits-loader';
 import { useLang } from '@/lib/lang';
 import { langPath, localize } from '@/lib/locale';
 import { species } from '@/lib/species';
@@ -10,6 +16,7 @@ export default function CreditsPage() {
   const lang = useLang();
   const { t } = useTranslation();
   const { chart } = geologicTime;
+  const credits = useImageCredits();
   const credited = [...species]
     .filter((s) => s.images.length > 0)
     .sort((a, b) => a.genus.localeCompare(b.genus));
@@ -31,27 +38,41 @@ export default function CreditsPage() {
 
       <h2 className="font-display text-xl">{t('credits.images')}</h2>
       <p>{t('credits.imagesNote')}</p>
-      <ul className="sc-credits-list" data-testid="image-credits">
-        {credited.flatMap((s) =>
-          s.images.map((image) => (
-            <li key={image.commonsFile} className="sc-credits-item">
-              <SpeciesPicture image={image} sizes="5rem" decorative />
-              <div>
-                <p>
-                  <Link className="text-accent underline" to={langPath(`/species/${s.slug}`, lang)}>
-                    <i>{s.genus}</i>
-                  </Link>
-                  : {localize(lang, image.alt)}
-                </p>
-                <p className="text-sm">
-                  <ImageContext image={image} />
-                </p>
-                <ImageCredit image={image} />
-              </div>
-            </li>
-          )),
-        )}
-      </ul>
+      {credits ? (
+        <ul className="sc-credits-list" data-testid="image-credits">
+          {credited.flatMap((s) =>
+            s.images.map((indexed) => {
+              const image = withCredit(indexed, credits);
+              return (
+                image && (
+                  <li key={image.basename} className="sc-credits-item">
+                    <SpeciesPicture image={image} sizes="5rem" decorative />
+                    <div>
+                      <p>
+                        <Link
+                          className="text-accent underline"
+                          to={langPath(`/species/${s.slug}`, lang)}
+                        >
+                          <i>{s.genus}</i>
+                        </Link>
+                        : {localize(lang, image.alt)}
+                      </p>
+                      <p className="text-sm">
+                        <ImageContext image={image} />
+                      </p>
+                      <ImageCredit image={image} />
+                    </div>
+                  </li>
+                )
+              );
+            }),
+          )}
+        </ul>
+      ) : (
+        <p>
+          <CreditUnavailable />
+        </p>
+      )}
       {without.length > 0 && (
         <p className="text-text-muted text-sm">
           {t('credits.without')}

@@ -83,3 +83,66 @@ test('the drawer says what an image shows, including when it is a related specie
     /^Life reconstruction/,
   );
 });
+
+test.describe('when the image credits chunk', () => {
+  const CHUNK = '**/assets/image-credits-data-*.js';
+
+  test('fails, no image is shown and the page says why', async ({ page }) => {
+    await page.route(CHUNK, (route) => route.abort());
+    for (const [path, message] of [
+      ['', 'Images aren’t shown because their credits couldn’t be loaded.'],
+      ['credits', 'Images aren’t shown because their credits couldn’t be loaded.'],
+      ['species/tyrannosaurus', 'Images aren’t shown because their credits couldn’t be loaded.'],
+      ['pl/species/tyrannosaurus', 'Ilustracje nie są wyświetlane'],
+    ] as const) {
+      await page.goto(path);
+      await expect(page.getByTestId('credit-unavailable').last()).toContainText(message);
+      await expect(page.getByTestId('species-image')).toHaveCount(0);
+      expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+    }
+    // Everything else works: the drawer still loads the species' own record.
+    await expect(
+      page.getByTestId('species-drawer').getByRole('heading', { name: 'Źródła' }),
+    ).toBeVisible();
+    // The aborted requests log errors on purpose.
+    consoleErrors = [];
+  });
+
+  test('stalls, the page opens without images after a short wait', async ({ page }) => {
+    await page.route(CHUNK, () => undefined);
+    await page.goto('species/tyrannosaurus', { waitUntil: 'commit' });
+    await expect(page.getByTestId('species-drawer').getByTestId('credit-unavailable')).toBeVisible({
+      timeout: 10_000,
+    });
+    await expect(page.getByTestId('species-image')).toHaveCount(0);
+  });
+
+  test('is slow, images and credits appear together and nothing shifts', async ({ page }) => {
+    await page.route(CHUNK, async (route) => {
+      await new Promise((resolve) => setTimeout(resolve, 700));
+      await route.continue();
+    });
+    await page.addInitScript(() => {
+      const w = window as unknown as { shift: number; uncredited: number };
+      w.shift = 0;
+      w.uncredited = 0;
+      new PerformanceObserver((list) => {
+        for (const e of list.getEntries()) w.shift += (e as unknown as { value: number }).value;
+      }).observe({ type: 'layout-shift', buffered: true });
+      const count = (id: string) => document.querySelectorAll(`[data-testid="${id}"]`).length;
+      new MutationObserver(() => {
+        if (count('species-image') > count('image-credit')) w.uncredited++;
+      }).observe(document, { childList: true, subtree: true });
+    });
+    await page.goto('species/tyrannosaurus');
+    const drawer = page.getByTestId('species-drawer');
+    await expect(drawer.getByTestId('image-credit')).toBeVisible();
+    await expect(drawer.getByRole('heading', { name: 'Sources' })).toBeVisible();
+    const seen = await page.evaluate(() => {
+      const w = window as unknown as { shift: number; uncredited: number };
+      return { shift: w.shift, uncredited: w.uncredited };
+    });
+    expect(seen.uncredited).toBe(0);
+    expect(seen.shift).toBeLessThan(0.01);
+  });
+});

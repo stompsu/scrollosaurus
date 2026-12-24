@@ -52,6 +52,7 @@ test('numbers, places and units follow the language', async ({ page }) => {
 
 test('the switch keeps the page and its view, and the choice is remembered', async ({ page }) => {
   await page.goto('species/allosaurus?diet=carnivore');
+  await expect(page.getByTestId('species-drawer')).toBeVisible();
   await page.keyboard.press('Escape');
   await page.getByTestId('language-switch').click();
   await expect(page).toHaveURL(/\/pl\?diet=carnivore/);
