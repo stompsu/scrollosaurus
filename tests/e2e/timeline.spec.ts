@@ -189,7 +189,8 @@ test('lays out horizontally on desktop and vertically on mobile', async ({ page,
   await page.goto('./');
   const root = page.locator('.tl');
   await expect(root).toHaveAttribute('data-orientation', isMobile ? 'vertical' : 'horizontal');
-  const older = await page.getByRole('button', { name: /^Baryonyx, / }).boundingBox();
+  // The default selection is always in view; other neighbours move as species are added.
+  const older = await page.getByRole('button', { name: /^Sinosauropteryx, / }).boundingBox();
   const younger = await page.getByRole('button', { name: /^Microraptor, / }).boundingBox();
   if (!older || !younger) throw new Error('markers not rendered');
   if (isMobile) expect(younger.y).toBeGreaterThan(older.y);
