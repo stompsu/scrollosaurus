@@ -9,7 +9,7 @@ on any page. The table below is rewritten by each local run.
 
 | Page                       | Performance | Accessibility | Best practices | SEO | LCP   | TBT   | CLS |
 | -------------------------- | ----------- | ------------- | -------------- | --- | ----- | ----- | --- |
-| /                          | 95          | 100           | 100            | 100 | 2.9 s | 30 ms | 0   |
+| /                          | 95          | 100           | 100            | 100 | 2.9 s | 20 ms | 0   |
 | /species/tyrannosaurus/    | 93          | 100           | 100            | 100 | 3.2 s | 30 ms | 0   |
 | /credits/                  | 100         | 100           | 100            | 100 | 0.9 s | 20 ms | 0   |
 | /pl/                       | 94          | 100           | 100            | 100 | 3.1 s | 30 ms | 0   |
