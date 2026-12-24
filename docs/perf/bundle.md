@@ -79,3 +79,7 @@ CI, whose zlib compresses the same file about 0.44 kB less. Plan against CI's fi
 Pages that show images still download both, so this moves bytes more than it removes them. A second
 check in `tests/e2e/bundle.spec.ts` therefore holds the entry plus the credits chunk within 225 kB
 (212.0 kB now on macOS). Raise either limit only with a reason in the PR.
+
+## Species batch 6 measurement (112 species)
+
+The entry is 199.7 kB on macOS (about 200.2 kB on CI) after five more species, 0.2 kB each as predicted.
