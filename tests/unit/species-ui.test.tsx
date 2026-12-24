@@ -33,7 +33,11 @@ describe('species search', () => {
 
   it('finds by what the name means', () => {
     expect(search.search('lizard').length).toBeGreaterThan(1);
-    expect(first('Chinese lizard')).toBe('sinosauropteryx');
+    expect(first('Chinese lizard wing')).toBe('sinosauropteryx');
+    // Sinosauropteryx ("Chinese lizard wing") and Sinornithosaurus ("Chinese bird lizard").
+    expect(search.search('Chinese lizard').map((s) => s.slug)).toEqual(
+      expect.arrayContaining(['sinosauropteryx', 'sinornithosaurus']),
+    );
   });
 
   it('returns nothing for a blank query', () => {

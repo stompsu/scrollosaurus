@@ -933,6 +933,23 @@
     "placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQBACdASoQABMAPu1kqk4ppaQiMAgBMB2JZwDA3CIJ/QSw5jb1lLwY2AD+dxv+G3FCeNVWnZwOYb8mFM7+P7E3mU92qTn/S2AqmTyzgAA=",
     "fetched": "2026-11-22"
   },
+  "File:Jimbo Supersaurus.jpg": {
+    "author": "incidencematrix",
+    "license": "CC BY 2.0",
+    "licenseFamily": "cc-by",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jimbo_Supersaurus.jpg",
+    "width": 1280,
+    "height": 711,
+    "widths": [
+      320,
+      640,
+      1280
+    ],
+    "basename": "images/0b8883f4e5f1",
+    "placeholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoQAAkAA4BaJbACdAEJ0USwxgAA/SvJpuRmUTR/m1otzGyUSAz9AsQ3QZPTFgAA",
+    "fetched": "2026-12-24"
+  },
   "File:Juvenile Scelidosaurus \"skin\" specimen.jpg": {
     "author": "DamnationDaniel",
     "license": "CC BY-SA 4.0",
@@ -1119,6 +1136,23 @@
     "basename": "images/fc8866bde08d",
     "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAQAgCdASoQAAkAA4BaJaACdADp/iuGvHwAAP3rA56cidwo6jXERAYw4VXE5jfJ0JQjFmllRUyBQAAA",
     "fetched": "2026-11-22"
+  },
+  "File:Maip holotype.jpg": {
+    "author": "Eight heads serpent",
+    "license": "CC BY-SA 4.0",
+    "licenseFamily": "cc-by-sa",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maip_holotype.jpg",
+    "width": 1280,
+    "height": 960,
+    "widths": [
+      320,
+      640,
+      1280
+    ],
+    "basename": "images/b5e5367c16ad",
+    "placeholder": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQAAwAA4BaJYwCdADb9v6pVwAA9AYwA4GKVqgQrH1GB7GDbgv8taeWfvPIVvMqBN3AAA==",
+    "fetched": "2026-12-24"
   },
   "File:Majungasaurus SBU right.jpg": {
     "author": "Skye McDavid",
@@ -1529,6 +1563,23 @@
     "placeholder": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAQCdASoQAAoAA4BaJZQAAsfWzP9AAPCsuuPdKwt13tAmRVll3r+AAAA=",
     "fetched": "2026-11-22"
   },
+  "File:Sinornithosaurus-Paleozoological Museum of China.jpg": {
+    "author": "Jonathan Chen",
+    "license": "CC BY-SA 4.0",
+    "licenseFamily": "cc-by-sa",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sinornithosaurus-Paleozoological_Museum_of_China.jpg",
+    "width": 1280,
+    "height": 854,
+    "widths": [
+      320,
+      640,
+      1280
+    ],
+    "basename": "images/508814d8a8d6",
+    "placeholder": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoQAAsAA4BaJYgCdACpVU6WbQAA9rZYBA8WMX+Epksj7mw+J3LBx986xiS94NdqN4wmGj3pRRBhQAAA",
+    "fetched": "2026-12-24"
+  },
   "File:Sinosauropteryx GMV 2124.jpg": {
     "author": "Llez",
     "license": "CC BY-SA 3.0",
@@ -1732,6 +1783,23 @@
     "basename": "images/13f23d6fb426",
     "placeholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAsAA4BaJbACdADprb/nG1gA/HPJXZoOK13iJH27J7iyXRyzGgu2Ed9F1eYGwdUPb7aRvG6x1WznOjvwAA==",
     "fetched": "2026-11-22"
+  },
+  "File:Zupaysaurus skull photo.png": {
+    "author": "Ezcurra, Martin Daniel; Novas, Fernando Emilio",
+    "license": "CC BY 2.5",
+    "licenseFamily": "cc-by",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zupaysaurus_skull_photo.png",
+    "width": 1014,
+    "height": 565,
+    "widths": [
+      320,
+      640,
+      1014
+    ],
+    "basename": "images/1d99dfcc2e36",
+    "placeholder": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADwAQCdASoQAAkAA4BaJYwCdAEO+Rw1GgAA/vGmeMMpShIgNpZc3hc/hvj8u6oQAVU1R3qAAAA=",
+    "fetched": "2026-12-24"
   },
   "File:Тарбозавр2021.jpg": {
     "author": "Гав-Гав2020",

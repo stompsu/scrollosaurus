@@ -46,3 +46,15 @@ The entry is 209.1 kB by the test's count (+1.0 kB): the update notice, its stri
 store in `src/lib/pwa.ts`. Registration is its own chunk (`pwa-register-*.js`, 0.5 kB gzip) loaded
 after the `load` event, and `sw.js` (3.2 kB gzip) is fetched by the browser, not the page. The budget
 stays at 211 kB. See ADR-0003.
+
+## Species batch 5 measurement (107 species)
+
+The entry is 210.4 kB by the test's count on a Mac and about 0.4 kB more on CI: the bundle is identical,
+but Node's zlib compresses it slightly less on Linux x64. **CI's figure is the one that has to pass**, so
+leave at least 0.5 kB of room when measuring on a Mac. (The first version read 210.8 kB locally and
+failed on CI at 211.2 kB; shortening the new species' alt texts and image notes, which the index carries,
+fixed it.)
+
+The four species added about 1.3 kB, or 0.3 kB each; older species average about 0.25 kB. **The next
+species will not fit** until the entry shrinks. The owner's first option is moving image credits out of
+the index (see "Options not taken").

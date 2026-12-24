@@ -1,0 +1,226 @@
+{
+  "slug": "sinornithosaurus",
+  "scientificName": "Sinornithosaurus millenii",
+  "genus": "Sinornithosaurus",
+  "nameMeaning": {
+    "text": {
+      "en": "Chinese bird lizard",
+      "pl": "chiński ptasi jaszczur"
+    },
+    "sourceIds": ["nhm-sinornithosaurus"]
+  },
+  "group": "dromaeosauridae",
+  "groupSourceIds": ["xu-1999", "nhm-sinornithosaurus", "pbdb-sinornithosaurus"],
+  "isDinosaur": true,
+  "taxonomy": {
+    "status": "valid",
+    "note": {
+      "en": "A second species, S. haoiana (2004), is treated by PBDB as a synonym of S. millenii.",
+      "pl": "Drugi gatunek, S. haoiana (2004), jest w PBDB uznawany za synonim S. millenii."
+    },
+    "sourceIds": ["pbdb-sinornithosaurus"]
+  },
+  "diet": {
+    "value": "carnivore",
+    "confidence": "probable",
+    "sourceIds": ["nhm-sinornithosaurus", "xu-1999", "gong-2010"],
+    "note": {
+      "en": "Listed as carnivorous by the museum, and dromaeosaurids in general are described as meat-eaters. None of the sources read for this record reports stomach contents. Gong et al. (2010) suggested that it probably fed on birds, but that is an inference, not a find.",
+      "pl": "Muzeum podaje, że był mięsożerny, a dromeozaury ogólnie opisuje się jako mięsożerców. Żadne ze źródeł przeczytanych na potrzeby tego wpisu nie informuje o zawartości żołądka. Gong i in. (2010) sugerowali, że prawdopodobnie żywił się ptakami, ale to wniosek, a nie znalezisko."
+    }
+  },
+  "timeRange": {
+    "startMa": 125.755,
+    "startUncertaintyMa": 0.061,
+    "endMa": 124.122,
+    "endUncertaintyMa": 0.048,
+    "sourceIds": ["zhong-2021", "pbdb-sinornithosaurus-occs", "nhm-sinornithosaurus"],
+    "note": {
+      "en": "S. millenii was described from Sihetun, in the Jianshangou beds of the Yixian Formation (PBDB). The range is the U-Pb bracket for the whole Yixian Formation in the Jin-Yang basin (Zhong et al. 2021). PBDB's stage-based range is wider (125.77–119.57 Ma); NHM gives 122–120 Ma.",
+      "pl": "S. millenii opisano z Sihetun, z warstw Jianshangou formacji Yixian (PBDB). Podany zakres to przedział datowania U-Pb dla całej formacji Yixian w basenie Jin-Yang (Zhong i in. 2021). Zakres w PBDB, oparty na piętrach, jest szerszy (125,77–119,57 mln lat temu); NHM podaje 122–120 mln lat temu."
+    }
+  },
+  "periods": ["cretaceous"],
+  "size": {
+    "lengthM": {
+      "value": [1, 2],
+      "sourceIds": ["xing-2012", "nhm-sinornithosaurus"],
+      "note": {
+        "en": "Two single figures that disagree: roughly 1 m for an animal known from a leg only tentatively assigned to Sinornithosaurus (Xing et al. 2012), and 2 m on the museum page for the genus.",
+        "pl": "Dwie pojedyncze, rozbieżne wartości: około 1 m dla zwierzęcia znanego z tylnej kończyny, którą tylko wstępnie przypisano do Sinornithosaurus (Xing i in. 2012), oraz 2 m na stronie muzeum dla całego rodzaju."
+      }
+    }
+  },
+  "locations": [
+    {
+      "continent": "asia",
+      "countryCode": "CN",
+      "formation": "Yixian",
+      "sourceIds": ["xu-1999", "pbdb-sinornithosaurus-occs"]
+    }
+  ],
+  "discovery": {
+    "describedBy": "Xu, Wang & Wu",
+    "year": 1999,
+    "sourceIds": ["xu-1999", "nhm-sinornithosaurus"]
+  },
+  "summary": {
+    "text": {
+      "en": "Sinornithosaurus was a small, feathered meat-eater that lived in what is now north-eastern China about 125 million years ago. It belonged to the dromaeosaurids, and much of its skeleton was remarkably like that of early birds. Its body covering included branching filaments, which researchers linked to the origin of bird feathers. In 2010, one team claimed it had a venomous bite. Other researchers disagreed, finding no clear evidence of venom.",
+      "pl": "Sinornithosaurus był małym, pierzastym mięsożercą, który żył około 125 milionów lat temu na terenie dzisiejszych północno-wschodnich Chin. Należał do dromeozaurów, a znaczna część jego szkieletu uderzająco przypominała szkielet wczesnych ptaków. Okrycie jego ciała obejmowało rozgałęzione włókna, które badacze powiązali z pochodzeniem ptasich piór. W 2010 roku jeden z zespołów twierdził, że miał jadowite ugryzienie. Inni badacze nie zgodzili się z tym: nie znaleźli jednoznacznych dowodów na obecność jadu."
+    },
+    "sourceIds": [
+      "xu-1999",
+      "xu-2001",
+      "nhm-sinornithosaurus",
+      "zhong-2021",
+      "pbdb-sinornithosaurus-occs",
+      "gong-2010",
+      "gianechini-2011"
+    ]
+  },
+  "funFacts": [
+    {
+      "text": {
+        "en": "Was it venomous? Gong et al. (2010) pointed to long, grooved teeth and a possible pocket for a venom gland. Gianechini et al. (2011) replied that the teeth had probably slipped out of their sockets, that many theropods have such grooves, and that there is no strong evidence for a gland.",
+        "pl": "Czy był jadowity? Gong i in. (2010) wskazywali na długie zęby z bruzdami i możliwe zagłębienie na gruczoł jadowy. Gianechini i in. (2011) odpowiedzieli, że zęby prawdopodobnie wysunęły się z zębodołów, że takie bruzdy ma wiele teropodów i że brak mocnych dowodów na istnienie gruczołu."
+      },
+      "sourceIds": ["gong-2010", "gianechini-2011"]
+    },
+    {
+      "text": {
+        "en": "In 2023, chemical tests on the feathers of the original Sinornithosaurus fossil found traces of melanin, a pigment that also colours human skin and hair.",
+        "pl": "W 2023 roku badania chemiczne piór oryginalnej skamieniałości Sinornithosaurus wykazały ślady melaniny, barwnika, który nadaje kolor także ludzkiej skórze i włosom."
+      },
+      "sourceIds": ["slater-2023"]
+    }
+  ],
+  "famous": false,
+  "images": [
+    {
+      "commonsFile": "File:Sinornithosaurus-Paleozoological Museum of China.jpg",
+      "kind": "fossil",
+      "alt": {
+        "en": "Flattened Sinornithosaurus skeleton with dark traces of feathers, on joined stone slabs.",
+        "pl": "Spłaszczony szkielet Sinornithosaurus z ciemnymi śladami piór, na połączonych płytach skalnych."
+      }
+    }
+  ],
+  "uncertain": [
+    {
+      "field": "size.lengthM",
+      "note": {
+        "en": "The published figures differ by a factor of two, and no measured length for the original S. millenii specimen could be verified.",
+        "pl": "Opublikowane wartości różnią się dwukrotnie, a zmierzonej długości pierwotnego okazu S. millenii nie udało się zweryfikować."
+      }
+    },
+    {
+      "field": "size.massKg",
+      "note": {
+        "en": "No mass estimate found in a source we could verify.",
+        "pl": "Nie znaleziono oszacowania masy w źródle, które moglibyśmy zweryfikować."
+      }
+    },
+    {
+      "field": "timeRange",
+      "note": {
+        "en": "The U-Pb bracket is for the Yixian Formation in the Jin-Yang basin. We did not verify that it also covers the site of the specimen named S. haoiana, which PBDB places in the Dakangpu beds of the Yixian Formation. The museum's younger dates (122–120 Ma) do not overlap with the bracket.",
+        "pl": "Przedział U-Pb dotyczy formacji Yixian w basenie Jin-Yang. Nie sprawdziliśmy, czy obejmuje on także stanowisko okazu nazwanego S. haoiana, które PBDB umieszcza w warstwach Dakangpu formacji Yixian. Młodsze daty podawane przez muzeum (122–120 mln lat temu) nie pokrywają się z tym przedziałem."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "xu-1999",
+      "title": "A dromaeosaurid dinosaur with a filamentous integument from the Yixian Formation of China",
+      "authors": "Xu X., Wang X.-L., Wu X.-C.",
+      "year": 1999,
+      "publisher": "Nature 401: 262-266",
+      "doi": "10.1038/45769",
+      "url": "https://doi.org/10.1038/45769",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "xu-2001",
+      "title": "Branched integumental structures in Sinornithosaurus and the origin of feathers",
+      "authors": "Xu X., Zhou Z., Prum R.O.",
+      "year": 2001,
+      "publisher": "Nature 410: 200-204",
+      "doi": "10.1038/35065589",
+      "url": "https://doi.org/10.1038/35065589",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "slater-2023",
+      "title": "Taphonomic experiments reveal authentic molecular signals for fossil melanins and verify preservation of phaeomelanin in fossils",
+      "authors": "Slater T.S., Ito S., Wakamatsu K., Zhang F., Sjövall P., Jarenmark M., Lindgren J., McNamara M.E.",
+      "year": 2023,
+      "publisher": "Nature Communications 14: 5651",
+      "doi": "10.1038/s41467-023-40570-w",
+      "url": "https://doi.org/10.1038/s41467-023-40570-w",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "gong-2010",
+      "title": "The birdlike raptor Sinornithosaurus was venomous",
+      "authors": "Gong E., Martin L.D., Burnham D.A., Falk A.R.",
+      "year": 2010,
+      "publisher": "PNAS 107: 766-768",
+      "doi": "10.1073/pnas.0912360107",
+      "url": "https://doi.org/10.1073/pnas.0912360107",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "gianechini-2011",
+      "title": "A reassessment of the purported venom delivery system of the bird-like raptor Sinornithosaurus",
+      "authors": "Gianechini F.A., Agnolín F.L., Ezcurra M.D.",
+      "year": 2011,
+      "publisher": "Paläontologische Zeitschrift 85: 103-107",
+      "doi": "10.1007/s12542-010-0074-9",
+      "url": "https://doi.org/10.1007/s12542-010-0074-9",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "xing-2012",
+      "title": "Abdominal Contents from Two Large Early Cretaceous Compsognathids (Dinosauria: Theropoda) Demonstrate Feeding on Confuciusornithids and Dromaeosaurids",
+      "authors": "Xing L., Bell P.R., Persons W.S., Ji S., Miyashita T., Burns M.E., Ji Q., Currie P.J.",
+      "year": 2012,
+      "publisher": "PLoS ONE 7(8): e44012",
+      "doi": "10.1371/journal.pone.0044012",
+      "url": "https://doi.org/10.1371/journal.pone.0044012",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "zhong-2021",
+      "title": "High-precision geochronological constraints on the duration of 'Dinosaur Pompeii' and the Yixian Formation",
+      "authors": "Zhong Y., Huyskens M.H., Yin Q.-Z., Wang Y., Ma Q., Xu Y.-G.",
+      "year": 2021,
+      "publisher": "National Science Review 8: nwab063",
+      "doi": "10.1093/nsr/nwab063",
+      "url": "https://doi.org/10.1093/nsr/nwab063",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "nhm-sinornithosaurus",
+      "title": "Sinornithosaurus | Dino Directory",
+      "publisher": "Natural History Museum, London",
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/sinornithosaurus.html",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-sinornithosaurus",
+      "title": "Sinornithosaurus (taxon 68204) and its species",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/taxa/list.json?base_name=Sinornithosaurus&show=attr,app,parent,ecospace,ref",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-sinornithosaurus-occs",
+      "title": "Sinornithosaurus occurrences (taxon 68204)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Sinornithosaurus&show=strat,loc,ref",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "lastReviewed": "2026-12-24"
+}
