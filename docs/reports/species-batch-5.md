@@ -43,7 +43,7 @@ the "Jimbo" mount (Supersaurus) and the original bones, some shown as replicas (
 
 - The default-view snapshot changed: Sinornithosaurus now has a row next to Sinosauropteryx.
 - Searching "Chinese lizard" now finds two species; the unit test expects both.
-- The entry chunk is 210.8 kB of its 211 kB budget. See `docs/perf/bundle.md`: the next species need
+- The entry chunk is 210.4 kB on a Mac and about 210.9 kB on CI, of a 211 kB budget. See `docs/perf/bundle.md`: the next species need
   room made first.
 
 ## Reviews

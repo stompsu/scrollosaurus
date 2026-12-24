@@ -4,8 +4,8 @@
   "genus": "Maip",
   "nameMeaning": {
     "text": {
-      "en": "Maip (a mythical evil being) with a big chest",
-      "pl": "Maip (zła istota z mitów) o wielkiej klatce piersiowej"
+      "en": "Maip (an evil being) with a big chest",
+      "pl": "Maip (zła istota) o wielkiej klatce piersiowej"
     },
     "sourceIds": ["aranciaga-rolando-2022"]
   },
@@ -83,12 +83,12 @@
       "commonsFile": "File:Maip holotype.jpg",
       "kind": "fossil",
       "alt": {
-        "en": "Dark vertebrae, ribs and other bones of Maip laid out in a museum case, with a large ring of ribs on the right.",
-        "pl": "Ciemne kręgi, żebra i inne kości Maip ułożone w muzealnej gablocie, po prawej duży pierścień z żeber."
+        "en": "Dark vertebrae, ribs and other bones of Maip in a museum case.",
+        "pl": "Ciemne kręgi, żebra i inne kości Maip w muzealnej gablocie."
       },
       "note": {
-        "en": "Original specimen at Dinosaur Expo 2023, Japan. Labels mark the ribcage section, one rib and the belly ribs as replicas.",
-        "pl": "Oryginalny okaz na Dinosaur Expo 2023 w Japonii. Podpisy oznaczają przekrój klatki piersiowej, jedno żebro i żebra brzuszne jako repliki."
+        "en": "The ribcage section, one rib and the belly ribs are replicas.",
+        "pl": "Przekrój klatki piersiowej, jedno żebro i żebra brzuszne to repliki."
       }
     }
   ],

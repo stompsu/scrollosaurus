@@ -102,12 +102,12 @@
       "commonsFile": "File:Jimbo Supersaurus.jpg",
       "kind": "skeleton-mount",
       "alt": {
-        "en": "Head and long neck of a mounted Supersaurus skeleton suspended below a museum ceiling.",
-        "pl": "Głowa i długa szyja zmontowanego szkieletu Supersaurus podwieszone pod sufitem muzeum."
+        "en": "Head and long neck of a mounted Supersaurus skeleton below a museum ceiling.",
+        "pl": "Głowa i długa szyja zmontowanego szkieletu Supersaurus pod sufitem muzeum."
       },
       "note": {
-        "en": "Mount of 'Jimbo', a skeleton only about 30% complete. Its published bone list includes no skull, so the head shown here is reconstructed.",
-        "pl": "Ekspozycja okazu „Jimbo”, kompletnego tylko w około 30%. Opublikowana lista jego kości nie obejmuje czaszki, więc widoczna tu głowa jest rekonstrukcją."
+        "en": "A skeleton about 30% complete, with no skull listed: this head is reconstructed.",
+        "pl": "Szkielet kompletny w około 30%, bez czaszki na liście kości: ta głowa jest rekonstrukcją."
       }
     }
   ],
