@@ -30,6 +30,8 @@ describe('species search', () => {
     expect(first('Tyrannosaurus')).toBe('tyrannosaurus');
     expect(first('tyranosaurus')).toBe('tyrannosaurus');
     expect(first('stego')).toBe('stegosaurus');
+    expect(first('Yi')).toBe('yi');
+    expect(first('Mei')).toBe('mei');
   });
 
   it('finds a word inside a genus name', () => {
