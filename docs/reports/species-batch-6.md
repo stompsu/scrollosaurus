@@ -30,7 +30,7 @@ credited images.
   the only real skeleton lacks, and the image note says the real skeleton has none.
 - **Mei:** the smaller of its two skeletons seems to be the more mature one, so adult size is unknown.
 - **Read only as abstracts:** Godefroit et al. 2014, Lingham-Soliar 2014 and the reply; Zhao & Currie 1993;
-  Zhao et al. 2009; Yu et al. 2019; Chu et al. 2016. The 2025 reply by MacLennan et al. is cited from its title only.
+  Zhao et al. 2009; Yu et al. 2019; Chu et al. 2016. The 2025 reply by Olsen et al. is cited from its title only.
 
 ## Also fixed
 
