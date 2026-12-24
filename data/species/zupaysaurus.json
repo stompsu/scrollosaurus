@@ -1,0 +1,197 @@
+{
+  "slug": "zupaysaurus",
+  "scientificName": "Zupaysaurus rougieri",
+  "genus": "Zupaysaurus",
+  "nameMeaning": {
+    "text": {
+      "en": "devil lizard",
+      "pl": "diabelski jaszczur"
+    },
+    "sourceIds": ["arcucci-coria-2003"]
+  },
+  "group": "theropoda",
+  "groupSourceIds": ["marsh-rowe-2020", "griffin-2019", "ezcurra-novas-2007", "pbdb-taxon"],
+  "isDinosaur": true,
+  "taxonomy": {
+    "status": "valid"
+  },
+  "diet": {
+    "value": "carnivore",
+    "confidence": "established",
+    "sourceIds": ["arcucci-coria-2003", "pbdb-taxon"]
+  },
+  "timeRange": {
+    "startMa": 227.3,
+    "endMa": 205.7,
+    "sourceIds": ["pbdb-occs", "arcucci-coria-2003", "kent-2014", "desojo-2020"],
+    "note": {
+      "en": "Stage-based: PBDB dates the only record to the Norian; the Ma values are the ICS v2024/12 Norian boundaries. The fossil comes from the upper levels of the Los Colorados Formation. Kent et al. (2014) dated the whole formation to about 227–213 Ma from its magnetic record, but Desojo et al. (2020) put its base at about 221.4 Ma and suggest its fauna could be younger than Kent et al. estimated, so the narrower range is not used.",
+      "pl": "Na podstawie piętra: PBDB datuje jedyny rekord na noryk; wartości w mln lat to granice noryku według ICS v2024/12. Skamieniałość pochodzi z górnych warstw formacji Los Colorados. Kent i in. (2014) na podstawie zapisu magnetycznego datowali całą formację na około 227–213 mln lat temu, ale Desojo i in. (2020) umieszczają jej spąg na około 221,4 mln lat temu i sugerują, że jej fauna może być młodsza, niż oszacowali Kent i in., dlatego węższego przedziału nie użyto."
+    }
+  },
+  "periods": ["triassic"],
+  "size": {},
+  "locations": [
+    {
+      "continent": "south-america",
+      "countryCode": "AR",
+      "formation": "Los Colorados",
+      "sourceIds": ["arcucci-coria-2003", "pbdb-occs"]
+    }
+  ],
+  "discovery": {
+    "describedBy": "Arcucci & Coria",
+    "year": 2003,
+    "sourceIds": ["arcucci-coria-2003", "pbdb-taxon"]
+  },
+  "summary": {
+    "text": {
+      "en": "Zupaysaurus was a meat-eating theropod that lived in what is now north-western Argentina in the Late Triassic, during the Norian Age. It is known from a single individual that was not yet fully grown. Its almost complete skull was an estimated 45 centimetres long. It was first described with two thin crests on its snout, but later studies found that these were crushed skull bones. Its exact place in the theropod family tree is still debated.",
+      "pl": "Zupaysaurus był mięsożernym teropodem, który żył na terenie dzisiejszej północno-zachodniej Argentyny w późnym triasie, w noryku. Znamy go z jednego, nie w pełni wyrośniętego osobnika. Jego prawie kompletna czaszka miała według szacunków 45 centymetrów długości. Początkowo opisano na jego pysku dwa cienkie grzebienie, ale późniejsze badania wykazały, że były to zgniecione kości czaszki. Jego dokładne miejsce w drzewie rodowym teropodów wciąż jest przedmiotem dyskusji."
+    },
+    "sourceIds": [
+      "arcucci-coria-2003",
+      "pbdb-occs",
+      "griffin-2019",
+      "marsh-rowe-2020",
+      "ezcurra-novas-2007"
+    ]
+  },
+  "funFacts": [
+    {
+      "text": {
+        "en": "Its name mixes two languages: 'zupay' means devil in Quechua, a native language of South America, and 'saurus' is Greek for lizard. The species name honours Guillermo Rougier, who led the team that found and collected the fossil.",
+        "pl": "Jego nazwa łączy dwa języki: „zupay” znaczy diabeł w keczua, rdzennym języku Ameryki Południowej, a „saurus” to po grecku jaszczur. Nazwa gatunkowa upamiętnia Guillerma Rougiera, który kierował zespołem, gdy znaleziono i wydobyto skamieniałość."
+      },
+      "sourceIds": ["arcucci-coria-2003"]
+    },
+    {
+      "text": {
+        "en": "In 2003 the scientists who named it thought it was the oldest known member of Tetanurae, the theropod group that includes Allosaurus, Tyrannosaurus and birds. Later studies place it outside that group.",
+        "pl": "W 2003 roku badacze, którzy nadali mu nazwę, uważali go za najstarszego znanego przedstawiciela Tetanurae, grupy teropodów obejmującej Allosaurus, Tyrannosaurus i ptaki. Późniejsze badania umieszczają go poza tą grupą."
+      },
+      "sourceIds": ["arcucci-coria-2003", "ezcurra-novas-2007", "marsh-rowe-2020"]
+    }
+  ],
+  "famous": false,
+  "images": [
+    {
+      "commonsFile": "File:Zupaysaurus skull photo.png",
+      "kind": "skull",
+      "alt": {
+        "en": "Fossil skull of Zupaysaurus seen from the right side against a black background, with letter labels on its openings and a scale bar.",
+        "pl": "Skamieniała czaszka Zupaysaurus widziana z prawej strony na czarnym tle, z literowymi oznaczeniami otworów i podziałką."
+      },
+      "note": {
+        "en": "Scale bar: 5 cm. 'or' marks the eye socket; the other labels mark skull openings.",
+        "pl": "Podziałka: 5 cm. „or” oznacza oczodół, pozostałe litery – inne otwory w czaszce."
+      }
+    }
+  ],
+  "uncertain": [
+    {
+      "field": "group",
+      "note": {
+        "en": "Position within theropods is disputed. Arcucci & Coria (2003) placed it in Tetanurae and Ezcurra & Novas (2007) in Coelophysoidea. Marsh & Rowe (2020) find it closer to Averostra, in a grade with Dilophosaurus and Cryolophosaurus, while Griffin (2019) finds it unresolved at the base of Neotheropoda in the strict consensus. PBDB lists it only in Neotheropoda. The broader group Theropoda is used.",
+        "pl": "Pozycja wśród teropodów jest sporna. Arcucci i Coria (2003) zaliczyli go do Tetanurae, a Ezcurra i Novas (2007) do Coelophysoidea. Według Marsha i Rowe’a (2020) jest bliższy Averostra i tworzy stopień ewolucyjny (grad) z Dilophosaurus i Cryolophosaurus, natomiast u Griffina (2019) w drzewie ścisłego konsensusu jego pozycja u podstawy Neotheropoda pozostaje nierozstrzygnięta. PBDB zalicza go jedynie do Neotheropoda. Użyto szerszej grupy Theropoda."
+      }
+    },
+    {
+      "field": "timeRange",
+      "note": {
+        "en": "The dating of the Los Colorados Formation is disputed: about 227–213 Ma according to Kent et al. (2014), but Desojo et al. (2020) argue that this estimate is at least 5 million years too old at the base. The whole Norian is given; the animal is known from a single level and did not necessarily live throughout that time.",
+        "pl": "Datowanie formacji Los Colorados jest sporne: według Kenta i in. (2014) to około 227–213 mln lat temu, ale Desojo i in. (2020) twierdzą, że dla spągu formacji oszacowanie to jest zawyżone o co najmniej 5 mln lat. Podano cały noryk; zwierzę znane jest tylko z jednego poziomu i niekoniecznie żyło przez cały ten czas."
+      }
+    },
+    {
+      "field": "size.lengthM",
+      "note": {
+        "en": "No body length found in a source we could verify. Arcucci & Coria (2003) give only an estimated skull length of 45 cm, and the skeleton is incomplete.",
+        "pl": "Nie znaleziono długości ciała w źródle, które moglibyśmy zweryfikować. Arcucci i Coria (2003) podają tylko szacunkową długość czaszki, 45 cm, a szkielet jest niekompletny."
+      }
+    },
+    {
+      "field": "size.massKg",
+      "note": {
+        "en": "No mass estimate found in a source we could verify.",
+        "pl": "Nie znaleziono oszacowania masy w źródle, które moglibyśmy zweryfikować."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "arcucci-coria-2003",
+      "title": "A new Triassic carnivorous dinosaur from Argentina",
+      "authors": "Arcucci, A. B.; Coria, R. A.",
+      "year": 2003,
+      "publisher": "Ameghiniana",
+      "url": "https://www.ameghiniana.org.ar/index.php/ameghiniana/article/download/955/1718",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "ezcurra-novas-2007",
+      "title": "Phylogenetic relationships of the Triassic theropod Zupaysaurus rougieri from NW Argentina",
+      "authors": "Ezcurra, M. D.; Novas, F. E.",
+      "year": 2007,
+      "publisher": "Historical Biology 19: 35-72",
+      "doi": "10.1080/08912960600845791",
+      "url": "https://doi.org/10.1080/08912960600845791",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "marsh-rowe-2020",
+      "title": "A comprehensive anatomical and phylogenetic evaluation of Dilophosaurus wetherilli (Dinosauria, Theropoda) with descriptions of new specimens from the Kayenta Formation of northern Arizona",
+      "authors": "Marsh, A. D.; Rowe, T. B.",
+      "year": 2020,
+      "publisher": "Journal of Paleontology 94: 1-103",
+      "doi": "10.1017/jpa.2020.14",
+      "url": "https://doi.org/10.1017/jpa.2020.14",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "griffin-2019",
+      "title": "Large neotheropods from the Upper Triassic of North America and the early evolution of large theropod body sizes",
+      "authors": "Griffin, C. T.",
+      "year": 2019,
+      "publisher": "Journal of Paleontology 93: 1010-1030",
+      "doi": "10.1017/jpa.2019.13",
+      "url": "https://doi.org/10.1017/jpa.2019.13",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "kent-2014",
+      "title": "Age constraints on the dispersal of dinosaurs in the Late Triassic from magnetochronology of the Los Colorados Formation (Argentina)",
+      "authors": "Kent, D. V.; Santi Malnis, P.; Colombi, C. E.; Alcober, O. A.; Martínez, R. N.",
+      "year": 2014,
+      "publisher": "PNAS 111: 7958-7963",
+      "doi": "10.1073/pnas.1402369111",
+      "url": "https://doi.org/10.1073/pnas.1402369111",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "desojo-2020",
+      "title": "The Late Triassic Ischigualasto Formation at Cerro Las Lajas (La Rioja, Argentina): fossil tetrapods, high-resolution chronostratigraphy, and faunal correlations",
+      "authors": "Desojo, J. B.; Fiorelli, L. E.; Ezcurra, M. D.; Martinelli, A. G.; Ramezani, J.; Da Rosa, Á. A. S.; von Baczko, M. B.; Trotteyn, M. J.; Montefeltro, F. C.; Ezpeleta, M.; Langer, M. C.",
+      "year": 2020,
+      "publisher": "Scientific Reports 10",
+      "doi": "10.1038/s41598-020-67854-1",
+      "url": "https://doi.org/10.1038/s41598-020-67854-1",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-taxon",
+      "title": "Zupaysaurus (taxon 54098)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Zupaysaurus&show=attr,app,parent,ref,class,ecospace",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-occs",
+      "title": "Occurrences of Zupaysaurus (stratigraphy and location)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Zupaysaurus&show=full,loc,strat,ref,coords,paleoloc",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "lastReviewed": "2026-12-24"
+}

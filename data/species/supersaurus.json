@@ -1,0 +1,193 @@
+{
+  "slug": "supersaurus",
+  "scientificName": "Supersaurus vivianae",
+  "genus": "Supersaurus",
+  "nameMeaning": {
+    "text": {
+      "en": "super lizard",
+      "pl": "superjaszczur"
+    },
+    "sourceIds": ["nhm-supersaurus"]
+  },
+  "group": "diplodocidae",
+  "groupSourceIds": ["tschopp-2015", "lovelace-2007", "pbdb-supersaurus-vivianae"],
+  "isDinosaur": true,
+  "taxonomy": {
+    "status": "valid",
+    "note": {
+      "en": "Tschopp et al. (2015) treat Ultrasauros macintoshi and Dystylosaurus edwini, both named from the same quarry, as the same species as S. vivianae. They also move the Portuguese Dinheirosaurus lourinhanensis into this genus as a second species, S. lourinhanensis. This record covers only S. vivianae, from the USA.",
+      "pl": "Tschopp i in. (2015) uznają Ultrasauros macintoshi i Dystylosaurus edwini, opisane z tego samego kamieniołomu, za ten sam gatunek co S. vivianae. Przenoszą też do tego rodzaju portugalskiego Dinheirosaurus lourinhanensis jako drugi gatunek, S. lourinhanensis. Ten wpis dotyczy tylko S. vivianae z USA."
+    },
+    "sourceIds": ["tschopp-2015"]
+  },
+  "diet": {
+    "value": "herbivore",
+    "confidence": "established",
+    "sourceIds": ["nhm-supersaurus", "sander-2011"]
+  },
+  "timeRange": {
+    "startMa": 154.8,
+    "endMa": 143.1,
+    "sourceIds": [
+      "pbdb-supersaurus-vivianae",
+      "pbdb-supersaurus-vivianae-occs",
+      "tschopp-2015",
+      "nhm-supersaurus"
+    ],
+    "note": {
+      "en": "Kimmeridgian to Tithonian, from PBDB occurrence ages for S. vivianae in the Morrison Formation (stage-level dates). PBDB dates the Dry Mesa fossils more narrowly, to 152.21-145.06 Ma, and Tschopp et al. (2015) give late Kimmeridgian to possibly early Tithonian. The NHM Dino Directory gives 154-142 Ma but labels it Early Cretaceous, which does not match the other sources.",
+      "pl": "Od kimerydu do tytonu, według wieku występowań S. vivianae w formacji Morrison podanego w PBDB (daty na poziomie pięter). Skamieniałości z Dry Mesa PBDB datuje węziej, na 152,21–145,06 mln lat temu, a Tschopp i in. (2015) podają późny kimeryd do być może wczesnego tytonu. Katalog Dino Directory muzeum NHM podaje 154–142 mln lat temu, ale określa ten okres jako wczesną kredę, co nie zgadza się z pozostałymi źródłami."
+    }
+  },
+  "periods": ["jurassic"],
+  "size": {
+    "lengthM": {
+      "value": [33, 35],
+      "sourceIds": ["lovelace-2007", "nhm-supersaurus", "tschopp-2015"],
+      "note": {
+        "en": "Lovelace et al. (2007) reconstruct 33-34 m, filling in missing tail bones with Apatosaurus-like proportions; the NHM Dino Directory gives 35 m. Tschopp et al. (2015) mention 35-40 m in their introduction without explaining how it was estimated.",
+        "pl": "Lovelace i in. (2007) szacują długość na 33–34 m, uzupełniając brakujące kości ogona według proporcji zbliżonych do Apatosaurus; katalog Dino Directory muzeum NHM podaje 35 m. Tschopp i in. (2015) wspominają we wstępie o 35–40 m, nie wyjaśniając, skąd pochodzi to oszacowanie."
+      }
+    },
+    "massKg": {
+      "value": [40200, 40200],
+      "sourceIds": ["sander-2011", "lovelace-2007"],
+      "note": {
+        "en": "Figure listed by Sander et al. (2011) from Foster (2007), with no method given. Lovelace et al. (2007) estimate 35-40 tons from a scale model, without saying which kind of ton.",
+        "pl": "Wartość podana przez Sandera i in. (2011) za Fosterem (2007), bez opisu metody. Lovelace i in. (2007) szacują masę na 35–40 ton na podstawie modelu w skali, nie precyzując, o jakie tony chodzi."
+      }
+    }
+  },
+  "locations": [
+    {
+      "continent": "north-america",
+      "countryCode": "US",
+      "formation": "Morrison",
+      "sourceIds": [
+        "pbdb-supersaurus-vivianae-occs",
+        "tschopp-2015",
+        "jensen-1985",
+        "lovelace-2007"
+      ]
+    }
+  ],
+  "discovery": {
+    "describedBy": "Jensen",
+    "year": 1985,
+    "note": {
+      "en": "Jensen named Ultrasaurus macintoshi (now Ultrasauros) and Dystylosaurus edwini in the same paper; both are now treated as Supersaurus vivianae.",
+      "pl": "W tej samej pracy Jensen nazwał Ultrasaurus macintoshi (dziś Ultrasauros) i Dystylosaurus edwini; oba uznaje się obecnie za Supersaurus vivianae."
+    },
+    "sourceIds": ["jensen-1985", "pbdb-supersaurus-vivianae", "tschopp-2015"]
+  },
+  "summary": {
+    "text": {
+      "en": "Supersaurus was a gigantic long-necked plant-eater from the Late Jurassic of what is now the USA. It was probably about 33 to 35 metres long. The first bones came from Dry Mesa Quarry in Colorado. Another skeleton, found in Wyoming, is about 30% complete, and seven of its neck bones are each over a metre long. Two other giants named from Dry Mesa, Ultrasauros and Dystylosaurus, are now considered to be Supersaurus too.",
+      "pl": "Supersaurus był gigantycznym długoszyim roślinożercą z późnej jury, żyjącym na terenie dzisiejszych USA. Miał prawdopodobnie około 33–35 metrów długości. Pierwsze kości pochodzą z kamieniołomu Dry Mesa w Kolorado. Inny szkielet, znaleziony w Wyoming, jest kompletny w około 30%, a siedem jego kręgów szyjnych ma ponad metr długości każdy. Dwa inne olbrzymy opisane z Dry Mesa, Ultrasauros i Dystylosaurus, uznaje się dziś także za Supersaurus."
+    },
+    "sourceIds": ["lovelace-2007", "nhm-supersaurus", "tschopp-2015", "jensen-1985"]
+  },
+  "funFacts": [
+    {
+      "text": {
+        "en": "The species name vivianae honours Vivian Jones, co-discoverer of important Late Jurassic fossil sites in western Colorado.",
+        "pl": "Nazwa gatunkowa vivianae upamiętnia Vivian Jones, współodkrywczynię ważnych stanowisk ze skamieniałościami z późnej jury w zachodnim Kolorado."
+      },
+      "sourceIds": ["jensen-1985"]
+    }
+  ],
+  "famous": false,
+  "images": [
+    {
+      "commonsFile": "File:Jimbo Supersaurus.jpg",
+      "kind": "skeleton-mount",
+      "alt": {
+        "en": "Head and long neck of a mounted Supersaurus skeleton suspended below a museum ceiling.",
+        "pl": "Głowa i długa szyja zmontowanego szkieletu Supersaurus podwieszone pod sufitem muzeum."
+      },
+      "note": {
+        "en": "Mount of 'Jimbo', a skeleton only about 30% complete, so much of a full mount is reconstructed.",
+        "pl": "Ekspozycja okazu „Jimbo”, kompletnego tylko w około 30%, więc znaczna część pełnego szkieletu jest zrekonstruowana."
+      }
+    }
+  ],
+  "uncertain": [
+    {
+      "field": "size.lengthM",
+      "note": {
+        "en": "No complete skeleton is known, so every length is an estimate. A 2021 conference abstract, which is not a peer-reviewed paper, proposes more than 39 m; we could not read its full text, so that figure is not used here.",
+        "pl": "Nie jest znany żaden kompletny szkielet, więc każda długość to oszacowanie. Streszczenie konferencyjne z 2021 roku, które nie jest recenzowaną publikacją, proponuje ponad 39 m; nie udało nam się przeczytać jego pełnego tekstu, więc tej wartości tu nie używamy."
+      }
+    },
+    {
+      "field": "size.massKg",
+      "note": {
+        "en": "The figure comes second-hand from a published table that gives no method, and Foster (2007) itself was not checked.",
+        "pl": "Wartość pochodzi z drugiej ręki, z opublikowanej tabeli, która nie podaje metody; samej pracy Fostera (2007) nie sprawdzono."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "jensen-1985",
+      "title": "Three new sauropod dinosaurs from the Upper Jurassic of Colorado",
+      "authors": "Jensen J.A.",
+      "year": 1985,
+      "publisher": "Great Basin Naturalist 45(4): 697-709",
+      "doi": "10.5962/bhl.part.4439",
+      "url": "https://scholarsarchive.byu.edu/gbn/vol45/iss4/7",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "lovelace-2007",
+      "title": "Morphology of a specimen of Supersaurus (Dinosauria, Sauropoda) from the Morrison Formation of Wyoming, and a re-evaluation of diplodocid phylogeny",
+      "authors": "Lovelace D.M., Hartman S.A., Wahl W.R.",
+      "year": 2007,
+      "publisher": "Arquivos do Museu Nacional 65(4): 527-544",
+      "url": "https://biostor.org/reference/248729",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "tschopp-2015",
+      "title": "A specimen-level phylogenetic analysis and taxonomic revision of Diplodocidae (Dinosauria, Sauropoda)",
+      "authors": "Tschopp E., Mateus O., Benson R.B.J.",
+      "year": 2015,
+      "publisher": "PeerJ 3: e857",
+      "doi": "10.7717/peerj.857",
+      "url": "https://doi.org/10.7717/peerj.857",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "sander-2011",
+      "title": "Biology of the sauropod dinosaurs: the evolution of gigantism",
+      "authors": "Sander P.M., Christian A., Clauss M., Fechner R., Gee C.T., Griebeler E.-M., Gunga H.-C., Hummel J., Mallison H., Perry S.F., Preuschoft H., Rauhut O.W.M., Remes K., Tütken T., Wings O., Witzel U.",
+      "year": 2011,
+      "publisher": "Biological Reviews",
+      "doi": "10.1111/j.1469-185X.2010.00137.x",
+      "url": "https://doi.org/10.1111/j.1469-185X.2010.00137.x",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "nhm-supersaurus",
+      "title": "Supersaurus | Dino Directory",
+      "publisher": "Natural History Museum, London",
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/supersaurus.html",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-supersaurus-vivianae",
+      "title": "Supersaurus vivianae (taxon 56455)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Supersaurus%20vivianae&show=attr,app,parent,class",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-supersaurus-vivianae-occs",
+      "title": "Occurrences of Supersaurus vivianae (stratigraphy and location)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Supersaurus%20vivianae&show=strat,loc",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "lastReviewed": "2026-12-24"
+}

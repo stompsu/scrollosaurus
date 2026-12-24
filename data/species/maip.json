@@ -1,0 +1,162 @@
+{
+  "slug": "maip",
+  "scientificName": "Maip macrothorax",
+  "genus": "Maip",
+  "nameMeaning": {
+    "text": {
+      "en": "Maip (an evil being in Aonikenk mythology) with a big chest",
+      "pl": "Maip (zła istota z mitologii ludu Aonikenk) o wielkiej klatce piersiowej"
+    },
+    "sourceIds": ["aranciaga-rolando-2022"]
+  },
+  "group": "tetanurae",
+  "groupSourceIds": ["aranciaga-rolando-2022", "ibiricu-2025", "pbdb-taxon"],
+  "isDinosaur": true,
+  "taxonomy": {
+    "status": "valid"
+  },
+  "diet": {
+    "value": "carnivore",
+    "confidence": "established",
+    "sourceIds": ["aranciaga-rolando-2022", "ibiricu-2025", "pbdb-taxon"],
+    "note": {
+      "en": "Based on its relatives: megaraptorans are described as predators. The published list of Maip bones includes no skull or teeth.",
+      "pl": "Na podstawie krewnych: megaraptory opisuje się jako drapieżniki. Opublikowana lista kości Maip nie obejmuje czaszki ani zębów."
+    }
+  },
+  "timeRange": {
+    "startMa": 72.2,
+    "endMa": 66.0,
+    "sourceIds": ["aranciaga-rolando-2022", "ibiricu-2025", "pbdb-occs"],
+    "note": {
+      "en": "Known from one site in the Chorrillo Formation, which the original description places in the lower Maastrichtian; Ibiricu et al. 2025 call Maip probably early Maastrichtian. The Ma values are those PBDB gives, and they span the whole Maastrichtian stage, so the animal probably lived in the older part of this range.",
+      "pl": "Znany z jednego stanowiska w formacji Chorrillo, którą pierwotny opis zalicza do dolnego mastrychtu; Ibiricu i in. 2025 określają wiek Maip jako prawdopodobnie wczesny mastrycht. Wartości w mln lat pochodzą z PBDB i obejmują cały mastrycht, więc zwierzę żyło prawdopodobnie w starszej części tego przedziału."
+    }
+  },
+  "periods": ["cretaceous"],
+  "size": {
+    "lengthM": {
+      "value": [9, 10],
+      "sourceIds": ["aranciaga-rolando-2022"],
+      "note": {
+        "en": "An estimate, not a measurement: the skeleton is very incomplete, so the authors compared its vertebrae with the proportions of Megaraptor, Aerosteon and Murusraptor.",
+        "pl": "To oszacowanie, a nie pomiar: szkielet jest bardzo niekompletny, więc autorzy porównali jego kręgi z proporcjami kręgów Megaraptor, Aerosteon i Murusraptor."
+      }
+    }
+  },
+  "locations": [
+    {
+      "continent": "south-america",
+      "countryCode": "AR",
+      "formation": "Chorrillo",
+      "sourceIds": ["aranciaga-rolando-2022", "pbdb-occs"]
+    }
+  ],
+  "discovery": {
+    "describedBy": "Aranciaga Rolando et al.",
+    "year": 2022,
+    "note": {
+      "en": "Described by Alexis Aranciaga Rolando and five co-authors. The holotype comes from La Anita Farm, about 30 km south-west of El Calafate in Santa Cruz Province.",
+      "pl": "Opisany przez Alexisa Aranciagę Rolando i pięciu współautorów. Holotyp pochodzi z farmy La Anita, około 30 km na południowy zachód od El Calafate w prowincji Santa Cruz."
+    },
+    "sourceIds": ["aranciaga-rolando-2022", "pbdb-taxon"]
+  },
+  "summary": {
+    "text": {
+      "en": "Maip was a meat-eating dinosaur that lived in southern Patagonia, Argentina, near the end of the Cretaceous. It is named after an evil being in Aonikenk mythology that kills with a cold wind. Scientists estimate it was 9 to 10 metres long, which may make it the largest megaraptorid known. Only part of its skeleton has been found, mostly vertebrae and ribs, so its full size is still uncertain.",
+      "pl": "Maip był mięsożernym dinozaurem, który żył w południowej Patagonii w Argentynie pod koniec kredy. Nazwano go na cześć złej istoty z mitologii ludu Aonikenk, która zabija zimnym wiatrem. Naukowcy szacują, że miał 9–10 metrów długości, co może czynić go największym znanym megaraptorydem. Odnaleziono tylko część szkieletu, głównie kręgi i żebra, dlatego jego pełne rozmiary wciąż nie są pewne."
+    },
+    "sourceIds": ["aranciaga-rolando-2022", "ibiricu-2025", "pbdb-occs"]
+  },
+  "funFacts": [
+    {
+      "text": {
+        "en": "Maip lives up to the name 'macrothorax': its describers reconstructed its ribcage as about 1.4 metres across at the widest point.",
+        "pl": "Maip zasłużył na nazwę „macrothorax”: według rekonstrukcji autorów opisu jego klatka piersiowa miała w najszerszym miejscu około 1,4 metra."
+      },
+      "sourceIds": ["aranciaga-rolando-2022"]
+    }
+  ],
+  "famous": false,
+  "images": [
+    {
+      "commonsFile": "File:Maip holotype.jpg",
+      "kind": "fossil",
+      "alt": {
+        "en": "Dark vertebrae, ribs and other bones of Maip laid out in a museum case, with a large ring of ribs on the right.",
+        "pl": "Ciemne kręgi, żebra i inne kości Maip ułożone w muzealnej gablocie, po prawej duży pierścień z żeber."
+      },
+      "note": {
+        "en": "Original specimen at Dinosaur Expo 2023, Japan. Labels mark the ribcage section, one rib and the belly ribs as replicas.",
+        "pl": "Oryginalny okaz na Dinosaur Expo 2023 w Japonii. Podpisy oznaczają przekrój klatki piersiowej, jedno żebro i żebra brzuszne jako repliki."
+      }
+    }
+  ],
+  "uncertain": [
+    {
+      "field": "group",
+      "note": {
+        "en": "Maip is a megaraptorid, but the place of megaraptorans within Tetanurae is debated: they have been classed as carcharodontosaurian allosauroids or as early coelurosaurs, possibly close to tyrannosauroids. Aranciaga Rolando et al. 2022 and Ibiricu et al. 2025 both find them to be coelurosaurs, the sister group of Tyrannosauroidea. It is filed under Tetanurae, which covers these options.",
+        "pl": "Maip jest megaraptorydem, ale miejsce megaraptorów wśród tetanurów jest sporne: zaliczano je do allozauroidów z grupy Carcharodontosauria albo do wczesnych celurozaurów, być może bliskich tyranozauroidom. Zarówno Aranciaga Rolando i in. 2022, jak i Ibiricu i in. 2025 uznają je za celurozaury, grupę siostrzaną Tyrannosauroidea. Zaliczono go do tetanurów, które obejmują wszystkie te możliwości."
+      }
+    },
+    {
+      "field": "timeRange",
+      "note": {
+        "en": "The sources point to the early Maastrichtian, but none we read gives a numeric date for the site; the range used is the whole stage, as in PBDB.",
+        "pl": "Źródła wskazują na wczesny mastrycht, ale żadne z przeczytanych nie podaje liczbowego wieku stanowiska; przyjęty zakres to całe piętro, jak w PBDB."
+      }
+    },
+    {
+      "field": "size.lengthM",
+      "note": {
+        "en": "Estimated from the vertebrae of a very incomplete skeleton by comparison with related species.",
+        "pl": "Oszacowano na podstawie kręgów bardzo niekompletnego szkieletu przez porównanie ze spokrewnionymi gatunkami."
+      }
+    },
+    {
+      "field": "size.massKg",
+      "note": {
+        "en": "No mass estimate found in a source we could verify. News reports give about 5 tonnes, but we did not find that figure in the original description.",
+        "pl": "Nie znaleziono oszacowania masy w źródle, które moglibyśmy zweryfikować. Doniesienia prasowe podają około 5 ton, ale nie znaleźliśmy tej wartości w pierwotnym opisie."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "aranciaga-rolando-2022",
+      "title": "A large Megaraptoridae (Theropoda: Coelurosauria) from Upper Cretaceous (Maastrichtian) of Patagonia, Argentina",
+      "authors": "Aranciaga Rolando, A. M.; Motta, M. J.; Agnolín, F. L.; Manabe, M.; Tsuihiji, T.; Novas, F. E.",
+      "year": 2022,
+      "publisher": "Scientific Reports",
+      "doi": "10.1038/s41598-022-09272-z",
+      "url": "https://doi.org/10.1038/s41598-022-09272-z",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "ibiricu-2025",
+      "title": "Latest Cretaceous megaraptorid theropod dinosaur sheds light on megaraptoran evolution and palaeobiology",
+      "authors": "Ibiricu, L. M.; Lamanna, M. C.; Alvarez, B. N.; Cerda, I. A.; Caglianone, J. L.; Cardozo, N. V.; Luna, M.; Martínez, R. D.",
+      "year": 2025,
+      "publisher": "Nature Communications 16: 8298",
+      "doi": "10.1038/s41467-025-63793-5",
+      "url": "https://doi.org/10.1038/s41467-025-63793-5",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-taxon",
+      "title": "Maip macrothorax (taxon 455624)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Maip%20macrothorax&show=attr,app,parent,class,ecospace",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "pbdb-occs",
+      "title": "Occurrences of Maip (stratigraphy and location)",
+      "publisher": "The Paleobiology Database",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Maip&show=strat,loc",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "lastReviewed": "2026-12-24"
+}
