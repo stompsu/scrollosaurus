@@ -34,8 +34,8 @@
     "endMa": 154.8,
     "sourceIds": ["choiniere-2014", "qin-2019", "pbdb-occs"],
     "note": {
-      "en": "Stage-based: Choiniere et al. (2014) and PBDB give an Oxfordian age, and the Ma values are the ICS v2024/12 Oxfordian boundaries. The true age is probably near the older end. Volcanic tuffs below and above the find are dated to 162.2 ± 0.2 and 159.7 ± 0.3 Ma (Choiniere et al. 2014). Qin et al. (2019), using the older calibration of the same tuffs (161.2 and 158.7 Ma), put the Haplocheirus bed at about 160.1 Ma.",
-      "pl": "Na podstawie piętra: Choiniere i in. (2014) oraz PBDB podają oksford, a wartości w mln lat to granice oksfordu według ICS v2024/12. Rzeczywisty wiek jest prawdopodobnie bliższy starszej granicy. Tufy wulkaniczne poniżej i powyżej znaleziska datowano na 162,2 ± 0,2 i 159,7 ± 0,3 mln lat temu (Choiniere i in. 2014). Qin i in. (2019), korzystając ze starszej kalibracji tych samych tufów (161,2 i 158,7 mln lat temu), szacują wiek warstwy z Haplocheirus na około 160,1 mln lat."
+      "en": "Stage-based: Choiniere et al. (2014) and PBDB give an Oxfordian age, and the Ma values are the ICS v2024/12 Oxfordian boundaries. Volcanic tuffs below and above the find are dated to 162.2 ± 0.2 and 159.7 ± 0.3 Ma (Choiniere et al. 2014), so the animal is older than about 159.7 Ma and the younger end of the range is only the stage boundary. Qin et al. (2019), using the older calibration of the same tuffs (161.2 and 158.7 Ma), put the Haplocheirus bed at about 160.1 Ma.",
+      "pl": "Na podstawie piętra: Choiniere i in. (2014) oraz PBDB podają oksford, a wartości w mln lat to granice oksfordu według ICS v2024/12. Tufy wulkaniczne poniżej i powyżej znaleziska datowano na 162,2 ± 0,2 i 159,7 ± 0,3 mln lat temu (Choiniere i in. 2014), więc zwierzę jest starsze niż około 159,7 mln lat, a młodszy kraniec zakresu to tylko granica piętra. Qin i in. (2019), korzystając ze starszej kalibracji tych samych tufów (161,2 i 158,7 mln lat temu), szacują wiek warstwy z Haplocheirus na około 160,1 mln lat."
     }
   },
   "periods": ["jurassic"],
@@ -114,6 +114,10 @@
       "alt": {
         "en": "Haplocheirus skeleton lying in a slab of rock, seen from the side.",
         "pl": "Szkielet Haplocheirus leżący w płycie skalnej, widziany z boku."
+      },
+      "note": {
+        "en": "Shown at a 2011 exhibition in Tokyo; we could not check whether it is an original or a cast.",
+        "pl": "Pokazany na wystawie w Tokio w 2011 roku; nie udało nam się sprawdzić, czy to oryginał, czy odlew."
       }
     }
   ],

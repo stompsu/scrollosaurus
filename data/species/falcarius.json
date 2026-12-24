@@ -31,8 +31,8 @@
       "pbdb-falcarius"
     ],
     "note": {
-      "en": "Sources disagree. Kirkland et al. (2005) see Falcarius as the earliest known stage in the shift from meat-eating to plant-eating in its group. The Utah Geological Survey says it is not known whether it ate meat, plants or both; the Natural History Museum of Utah calls it a plant eater, and PBDB lists it as a carnivore. Button et al. (2017) write that therizinosaurs in general are widely regarded as omnivores or herbivores.",
-      "pl": "Źródła są rozbieżne. Kirkland i in. (2005) widzą w Falcarius najwcześniejszy znany etap przejścia od mięsożerności do roślinożerności w jego grupie. Służba geologiczna stanu Utah podaje, że nie wiadomo, czy jadł mięso, rośliny, czy jedno i drugie; Natural History Museum of Utah nazywa go roślinożercą, a PBDB wymienia go jako mięsożercę. Button i in. (2017) piszą, że terizinozaury ogólnie są powszechnie uważane za wszystkożerne lub roślinożerne."
+      "en": "Sources disagree. Kirkland et al. (2005) see Falcarius as the earliest known stage in the shift from meat-eating to plant-eating in its group. The Utah Geological Survey said in 2005 that it was not yet known whether it ate meat, plants or both; the Natural History Museum of Utah calls it a plant eater, and PBDB lists it as a carnivore. Button et al. (2017) write that therizinosaurs in general are widely regarded as omnivores or herbivores.",
+      "pl": "Źródła są rozbieżne. Kirkland i in. (2005) widzą w Falcarius najwcześniejszy znany etap przejścia od mięsożerności do roślinożerności w jego grupie. Służba geologiczna stanu Utah podała w 2005 roku, że nie wiadomo jeszcze, czy jadł mięso, rośliny, czy jedno i drugie; Natural History Museum of Utah nazywa go roślinożercą, a PBDB wymienia go jako mięsożercę. Button i in. (2017) piszą, że terizinozaury ogólnie są powszechnie uważane za wszystkożerne lub roślinożerne."
     }
   },
   "timeRange": {
@@ -40,8 +40,8 @@
     "endMa": 132.6,
     "sourceIds": ["pbdb-falcarius-occs", "freimuth-zanno-2026", "freimuth-2026", "joeckel-2023"],
     "note": {
-      "en": "Stage bounds, not a direct date: PBDB gives Berriasian–Valanginian for the Yellow Cat Member of the Cedar Mountain Formation, and the Ma values are the ICS v2024/12 stage boundaries. Joeckel et al. (2023) dated a level in the upper part of the member at another site to 135.10 Ma; Freimuth & Zanno (2026) and Freimuth et al. (2026) take this to mean that the Falcarius quarry, in the lower part, is probably Berriasian–Valanginian.",
-      "pl": "Granice pięter, a nie bezpośrednie datowanie: PBDB podaje berias–walanżyn dla ogniwa Yellow Cat formacji Cedar Mountain, a wartości w mln lat to granice pięter według ICS v2024/12. Joeckel i in. (2023) datowali poziom w górnej części ogniwa na innym stanowisku na 135,10 mln lat temu; Freimuth i Zanno (2026) oraz Freimuth i in. (2026) wnioskują z tego, że stanowisko z Falcarius, leżące w dolnej części, pochodzi prawdopodobnie z beriasu–walanżynu."
+      "en": "Stage bounds, not a direct date: PBDB gives Berriasian–Valanginian for the Yellow Cat Member of the Cedar Mountain Formation, and the Ma values are the ICS v2024/12 stage boundaries. Joeckel et al. (2023) dated a level in the upper part of the member at another site to 135.10 Ma; Freimuth & Zanno (2026) and Freimuth et al. (2026) take this to mean that the Falcarius quarry, in the lower part, is probably Berriasian–Valanginian. If so, Falcarius is older than about 135 Ma, and the younger end of the range is only the stage boundary.",
+      "pl": "Granice pięter, a nie bezpośrednie datowanie: PBDB podaje berias–walanżyn dla ogniwa Yellow Cat formacji Cedar Mountain, a wartości w mln lat to granice pięter według ICS v2024/12. Joeckel i in. (2023) datowali poziom w górnej części ogniwa na innym stanowisku na 135,10 mln lat temu; Freimuth i Zanno (2026) oraz Freimuth i in. (2026) wnioskują z tego, że stanowisko z Falcarius, leżące w dolnej części, pochodzi prawdopodobnie z beriasu–walanżynu. Jeśli tak, Falcarius jest starszy niż około 135 mln lat, a młodszy kraniec zakresu to tylko granica piętra."
     }
   },
   "periods": ["cretaceous"],
@@ -58,8 +58,8 @@
       "value": [84, 100],
       "sourceIds": ["benson-2014", "button-2017"],
       "note": {
-        "en": "84 kg is the estimate of Benson et al. (2014), scaled from limb-bone circumference; its standard error is 0.135 log10(kg). Button et al. (2017) use 100 kg in a study of teeth, without clearly explaining where the figure comes from.",
-        "pl": "84 kg to oszacowanie Bensona i in. (2014), wyliczone na podstawie obwodu kości kończyn; jego błąd standardowy wynosi 0,135 log10(kg). Button i in. (2017) przyjmują 100 kg w badaniu zębów, nie wyjaśniając jasno, skąd pochodzi ta wartość."
+        "en": "84 kg is the estimate of Benson et al. (2014), scaled from limb-bone circumference; its standard error is 0.135 log10(kg). Button et al. (2017) use 100 kg in a study of teeth that may come from young animals, without clearly explaining where the figure comes from.",
+        "pl": "84 kg to oszacowanie Bensona i in. (2014), wyliczone na podstawie obwodu kości kończyn; jego błąd standardowy wynosi 0,135 log10(kg). Button i in. (2017) przyjmują 100 kg w badaniu zębów, które mogą pochodzić od młodych osobników, nie wyjaśniając jasno, skąd pochodzi ta wartość."
       }
     },
     "heightM": {
@@ -90,8 +90,8 @@
   },
   "summary": {
     "text": {
-      "en": "Falcarius was a two-legged dinosaur about 4 metres long that lived in what is now Utah, USA, in the Early Cretaceous. It is one of the earliest members of the therizinosaurs, relatives of meat-eaters that turned towards plants. Its small, leaf-shaped teeth and long neck hint at that change, but scientists disagree about what it ate. Its bones come from a huge bonebed that may hold hundreds or even thousands of animals.",
-      "pl": "Falcarius był dwunożnym dinozaurem o długości około 4 metrów, żyjącym we wczesnej kredzie na terenie dzisiejszego stanu Utah w USA. To jeden z najwcześniejszych terizinozaurów, krewnych mięsożerców, które przestawiały się na rośliny. Wskazują na to jego małe, liściokształtne zęby i długa szyja, ale naukowcy nie są zgodni, co jadł. Jego kości pochodzą z ogromnego złoża, które może kryć szczątki setek, a nawet tysięcy zwierząt."
+      "en": "Falcarius was a two-legged dinosaur about 4 metres long that lived in what is now Utah, USA, in the Early Cretaceous. It is one of the earliest therizinosaurs, a group that came from meat-eating ancestors but turned towards plants. Its small, leaf-shaped teeth and long neck hint at that change, but scientists disagree about what it ate. Its bones come from a huge bonebed that may hold hundreds or even thousands of animals.",
+      "pl": "Falcarius był dwunożnym dinozaurem o długości około 4 metrów, żyjącym we wczesnej kredzie na terenie dzisiejszego stanu Utah w USA. To jeden z najwcześniejszych terizinozaurów – grupy, która wywodziła się od mięsożernych przodków, ale przestawiła się na rośliny. Mogą o tym świadczyć jego małe, liściokształtne zęby i długa szyja, ale naukowcy nie są zgodni, co jadł. Jego kości pochodzą z ogromnego złoża, które może kryć szczątki setek, a nawet tysięcy zwierząt."
     },
     "sourceIds": [
       "kirkland-2005",
@@ -104,8 +104,8 @@
   "funFacts": [
     {
       "text": {
-        "en": "More than 4,500 Falcarius specimens have been collected at the Crystal Geyser Quarry. Most of the animals were not fully grown, and they may have died together in one or a few mass deaths.",
-        "pl": "W Crystal Geyser Quarry zebrano ponad 4500 okazów Falcarius. Większość zwierząt nie była w pełni wyrośnięta, a zginąć mogły razem, w jednym lub kilku masowych pomorach."
+        "en": "More than 4,500 fossils, almost all of them Falcarius, have been collected at the Crystal Geyser Quarry. Most of the animals were not fully grown, and they may have died together in one or a few mass deaths.",
+        "pl": "W Crystal Geyser Quarry zebrano ponad 4500 skamieniałości, niemal wyłącznie Falcarius. Większość zwierząt nie była w pełni wyrośnięta, a zginąć mogły razem, w jednym lub kilku przypadkach masowej śmierci."
       },
       "sourceIds": ["freimuth-zanno-2026"]
     },

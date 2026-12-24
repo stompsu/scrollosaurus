@@ -52,8 +52,8 @@
       "value": [4350, 12800],
       "sourceIds": ["henderson-2013", "sander-2011", "benson-2014"],
       "note": {
-        "en": "Published estimates differ almost threefold: 4,350 kg from a digital model (Henderson 2013); 5,400 and 5,700 kg from scale models and 12,800 kg from a scan of the mounted skeleton (all listed in Sander et al. 2011). For the related species D. sattleri, Benson et al. (2014) calculate about 10,200 kg from the thickness of its limb bones.",
-        "pl": "Opublikowane oszacowania różnią się niemal trzykrotnie: 4350 kg z modelu cyfrowego (Henderson 2013); 5400 i 5700 kg z modeli w skali oraz 12 800 kg ze skanowania zmontowanego szkieletu (wszystkie zestawione w pracy Sander i in. 2011). Dla spokrewnionego gatunku D. sattleri Benson i in. (2014) wyliczają około 10 200 kg na podstawie grubości kości kończyn."
+        "en": "Published estimates differ almost threefold: 4,350 kg from a digital model (Henderson 2013); 5,400 and 5,700 kg from scale models and 12,800 kg from a scan of the mounted skeleton (all listed in Sander et al. 2011). For the related species D. sattleri, the data set of Benson et al. (2014) gives about 10,200 kg, calculated from the thickness of its limb bones.",
+        "pl": "Opublikowane oszacowania różnią się niemal trzykrotnie: 4350 kg z modelu cyfrowego (Henderson 2013); 5400 i 5700 kg z modeli w skali oraz 12 800 kg ze skanowania zmontowanego szkieletu (wszystkie zestawione w pracy Sander i in. 2011). Dla spokrewnionego gatunku D. sattleri zbiór danych Bensona i in. (2014) podaje około 10 200 kg, wyliczone na podstawie grubości kości kończyn."
       }
     }
   },
@@ -73,7 +73,7 @@
   "summary": {
     "text": {
       "en": "Dicraeosaurus was a sauropod from the Late Jurassic of what is now Tanzania. At about 12 metres long it was small for a sauropod, and its neck was short for its body size. Its name means “forked lizard”, after the forked spines on its backbone. It shared its home with the giant Giraffatitan. Its snout shape and tooth wear suggest that it picked plants at mid-height, while Giraffatitan is thought to have fed high in the trees.",
-      "pl": "Dicraeosaurus był zauropodem z późnej jury, żyjącym na terenie dzisiejszej Tanzanii. Przy długości około 12 metrów był jak na zauropoda mały, a szyję miał krótką w stosunku do rozmiarów ciała. Jego nazwa znaczy „rozwidlony jaszczur” i pochodzi od rozwidlonych wyrostków kręgosłupa. Żył obok olbrzymiego Giraffatitan. Kształt pyska i ślady zużycia zębów sugerują, że zjadał rośliny na średniej wysokości, podczas gdy Giraffatitan, jak się uważa, żerował wysoko w koronach drzew."
+      "pl": "Dicraeosaurus był zauropodem z późnej jury, żyjącym na terenie dzisiejszej Tanzanii. Przy długości około 12 metrów był jak na zauropoda mały, a szyję miał krótką w stosunku do rozmiarów ciała. Jego nazwa znaczy „rozwidlony jaszczur” i pochodzi od rozwidlonych wyrostków kręgów. Żył obok olbrzymiego Giraffatitan. Kształt pyska i ślady zużycia zębów sugerują, że zjadał rośliny na średniej wysokości, podczas gdy Giraffatitan, jak się uważa, żerował wysoko w koronach drzew."
     },
     "sourceIds": [
       "nhm",
@@ -108,6 +108,10 @@
       "alt": {
         "en": "Mounted Dicraeosaurus skeleton with tall neck spines and a lowered head, in a museum hall.",
         "pl": "Zmontowany szkielet Dicraeosaurus z wysokimi wyrostkami na szyi i opuszczoną głową, w sali muzealnej."
+      },
+      "note": {
+        "en": "The skull on this mount must be largely a reconstruction: only separate pieces of Dicraeosaurus skulls are known (Whitlock 2011).",
+        "pl": "Czaszka tego szkieletu musi być w dużej mierze rekonstrukcją: znane są tylko oddzielne fragmenty czaszek Dicraeosaurus (Whitlock 2011)."
       }
     }
   ],

@@ -38,10 +38,10 @@
   "size": {
     "lengthM": {
       "value": [14, 14.3],
-      "sourceIds": ["nhm", "isi-museum"],
+      "sourceIds": ["nhm", "isi-museum", "mcphee-2016"],
       "note": {
-        "en": "Museum figures: NHM gives 14 m, and the Geology Museum of the Indian Statistical Institute gives about 47 feet (about 14.3 m). Neither page says how the length was worked out.",
-        "pl": "Dane muzealne: NHM podaje 14 m, a Muzeum Geologiczne Indyjskiego Instytutu Statystycznego około 47 stóp (około 14,3 m). Żadna z tych stron nie wyjaśnia, jak ustalono długość."
+        "en": "Museum figures: NHM gives 14 m, and the Geology Museum of the Indian Statistical Institute gives about 47 feet (about 14.3 m). Neither page says how the length was worked out. The second figure is for the mounted skeleton in that museum, which McPhee et al. (2016) describe as a heavily reconstructed composite.",
+        "pl": "Dane muzealne: NHM podaje 14 m, a Muzeum Geologiczne Indyjskiego Instytutu Statystycznego około 47 stóp (około 14,3 m). Żadna z tych stron nie wyjaśnia, jak ustalono długość. Druga wartość dotyczy szkieletu zmontowanego w tym muzeum, który McPhee i in. (2016) opisują jako złożony z różnych kości i w dużej mierze zrekonstruowany."
       }
     }
   },
@@ -57,15 +57,15 @@
     "describedBy": "Jain et al.",
     "year": 1975,
     "note": {
-      "en": "According to the Geology Museum of the Indian Statistical Institute, the institute's geologists found the fossils in 1958 in the Pranhita–Godavari valley and excavated them in 1960–61. The find coincided with the centenary of Tagore's birth, hence the species name.",
-      "pl": "Według Muzeum Geologicznego Indyjskiego Instytutu Statystycznego geolodzy instytutu znaleźli skamieniałości w 1958 roku w dolinie Pranhita–Godavari, a wydobyli je w latach 1960–61. Odkrycie zbiegło się z setną rocznicą urodzin Tagorego, stąd nazwa gatunkowa."
+      "en": "According to the Geology Museum of the Indian Statistical Institute, the institute's geologists found the fossils in 1958 in the Pranhita–Godavari valley and excavated them in 1960–61. The museum links the species name to the centenary of Tagore's birth, which fell around that time.",
+      "pl": "Według Muzeum Geologicznego Indyjskiego Instytutu Statystycznego geolodzy instytutu znaleźli skamieniałości w 1958 roku w dolinie Pranhita–Godavari, a wydobyli je w latach 1960–61. Muzeum wiąże nazwę gatunkową z setną rocznicą urodzin Tagorego, która przypadała w tym okresie."
     },
     "sourceIds": ["jain-1975", "pbdb-taxon", "isi-museum"]
   },
   "summary": {
     "text": {
-      "en": "Barapasaurus was a large, early long-necked plant-eater from India, about 14 metres long. It is known from around 300 bones, found with big fossil tree trunks. Most were scattered, but they include one partial skeleton and come from several animals. Its teeth were spoon-shaped. The name means \"big leg lizard\", and the species name honours the poet Rabindranath Tagore, because the discovery coincided with the hundredth anniversary of his birth.",
-      "pl": "Barapasaurus był dużym, wczesnym długoszyim roślinożercą z Indii, o długości około 14 metrów. Znamy go z około 300 kości, znalezionych razem z wielkimi skamieniałymi pniami drzew. Większość była rozproszona, ale jest wśród nich jeden częściowy szkielet, a kości należały do kilku zwierząt. Miał łyżkowate zęby. Nazwa oznacza „jaszczur o wielkich nogach”, a nazwa gatunkowa upamiętnia poetę Rabindranatha Tagorego, bo odkrycie zbiegło się z setną rocznicą jego urodzin."
+      "en": "Barapasaurus was a large, early long-necked plant-eater from India, about 14 metres long. It is known from around 300 bones, found with big fossil tree trunks. Most were scattered, but they include one partial skeleton and come from several animals. Its teeth were spoon-shaped. The name means \"big leg lizard\", and the species name honours the poet Rabindranath Tagore, because the hundredth anniversary of his birth fell around the time of the discovery.",
+      "pl": "Barapasaurus był dużym, wczesnym długoszyim roślinożercą z Indii, o długości około 14 metrów. Znamy go z około 300 kości, znalezionych razem z wielkimi skamieniałymi pniami drzew. Większość była rozproszona, ale jest wśród nich jeden częściowy szkielet, a kości należały do kilku zwierząt. Miał łyżkowate zęby. Nazwa oznacza „jaszczur o wielkich nogach”, a nazwa gatunkowa upamiętnia poetę Rabindranatha Tagorego, bo w okresie odkrycia przypadała setna rocznica jego urodzin."
     },
     "sourceIds": ["nhm", "bandyopadhyay-2010", "isi-museum"]
   },
@@ -97,6 +97,13 @@
       "note": {
         "en": "No mass estimate found in a source we could verify.",
         "pl": "Nie znaleziono oszacowania masy w źródle, które moglibyśmy zweryfikować."
+      }
+    },
+    {
+      "field": "size.lengthM",
+      "note": {
+        "en": "Museum figures only, without a method; no measured or calculated length in a scientific paper could be checked.",
+        "pl": "Tylko dane muzealne, bez opisu metody; nie udało się sprawdzić zmierzonej ani obliczonej długości w publikacji naukowej."
       }
     }
   ],
